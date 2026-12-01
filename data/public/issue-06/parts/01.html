@@ -1,0 +1,84 @@
+  <article class="project featured" id="p01">
+    <div class="rank">#01</div>
+    <div class="rec-banner">★ 本期最推荐</div>
+    <section class="identity">
+      <div class="tags">
+        <span class="pill">笔记库</span>
+        <span class="pill">官方 skill</span>
+        <span class="pill">知识管理</span>
+      </div>
+      <div class="identity-row">
+        <div class="avatar">📝</div>
+        <div>
+          <h2 class="pname">obsidian-skills</h2>
+          <p class="pdesc">GitHub 上的开源项目。由 Obsidian 官方维护，教 AI 按 Obsidian 的写法来读、改你的笔记库：包括带双向链接的 Markdown、Bases 表格视图、JSON Canvas 画布，以及从网页提取干净文稿的 Defuddle。它遵循 Agent Skills 规范，可装进 Cursor、Claude Code、ChatGPT、Codex 等支持 skill 的工具。</p>
+          <p class="prepo"><a href="https://github.com/obsidianmd/obsidian-skills" target="_blank" rel="noopener">obsidianmd/obsidian-skills</a></p>
+          <span class="license">开源协议 MIT</span>
+        </div>
+      </div>
+    </section>
+    <div class="metrics">
+      <div class="metric"><div class="label">★ STAR</div><div class="value">55,363</div></div>
+      <div class="metric"><div class="label">↗ 本周新增</div><div class="value">+1,722</div><div class="hint">周榜 · 2026-12-01</div></div>
+      <div class="metric"><div class="label">&lt;/&gt; 语言</div><div class="value sm">Shell</div></div>
+      <div class="metric"><div class="label">⑂ FORKS</div><div class="value">3,930</div></div>
+    </div>
+    <div class="body-grid">
+      <div class="panel soft">
+        <h3>它能做什么</h3>
+        <ul>
+          <li>按 Obsidian Flavored Markdown 的规则写笔记：双向链接（wikilinks）、嵌入、标注块、属性等，避免 AI 写成普通 Markdown 后在软件里显示错乱。</li>
+          <li>创建和编辑 Bases（<code>.base</code>）和 JSON Canvas（<code>.canvas</code>），用表格视图或画布整理笔记之间的关系。</li>
+          <li>用 Obsidian CLI 在命令行里操作笔记库；用 Obsidian Headless 在不打开桌面软件的情况下同步或发布（注意：部分云端环境会把笔记同步到对方的云上）。</li>
+          <li>用 Defuddle 从网页提取干净的 Markdown，少带广告和侧边栏，节省给模型的字数；用 Knap 按模板从 JSON 或 CSV 批量生成笔记。</li>
+        </ul>
+      </div>
+      <div class="right-stack">
+        <div class="panel dark">
+          <h3>最突出的点</h3>
+          <div class="hl-title">官方教 AI 按软件自己的格式来用你的笔记库</div>
+          <p>很多 AI 会把笔记写成通用 Markdown，打开后链接和属性对不上。这是 Obsidian 官方维护的 skill，写法和软件本身一致。Cursor 可在官方市场一键安装，Claude Code、ChatGPT、Codex 等也有对应装法。</p>
+        </div>
+        <div class="panel">
+          <h3>适合谁用</h3>
+          <p>已经在用 Obsidian，或准备用它来管读书笔记、资料库的人。不会写代码也能用：先装好 Obsidian 和这个 skill，然后用平常说话的方式让 AI 改一篇笔记、整理一组卡片。</p>
+        </div>
+      </div>
+    </div>
+    <div class="cons-panel">
+      <h3>缺点与应对</h3>
+      <ol>
+        <li><strong>缺点1：没有 Obsidian，这组 skill 的价值会小很多。</strong>它是为 Obsidian 的格式和命令行准备的，换别的笔记软件对不上。
+          <span class="fix">应对：先确认你愿意用 Obsidian 管笔记。只是想从网页抽干净文稿，可以先看 Defuddle 本身，或看本期的 Firecrawl。</span></li>
+        <li><strong>缺点2：不同工具的安装入口不一样，还要自己选对。</strong>Cursor、Claude Code、ChatGPT 各有市场或命令，抄错一行就会装到别处。
+          <span class="fix">应对：先看 README 里对应当前工具的那一节，装完用一篇不重要的笔记试改，确认链接和属性正常再用于正式资料库。</span></li>
+        <li><strong>缺点3：部分「无界面」用法会把笔记同步到别人的云上。</strong>README 写明：在 Muse 里使用 Obsidian Headless 时，要在 Meta 的云上登录并同步笔记库。
+          <span class="fix">应对：私人笔记优先在自己电脑上的 Obsidian 里处理。用 Headless 或云端环境前，先读官方说明，确认笔记会留在哪。</span></li>
+      </ol>
+    </div>
+    <div class="extend">
+      <!--SLOT:scenes-->
+      <details open>
+        <summary>技术含金量</summary>
+        <div class="inner">
+          <p>价值在于把 Obsidian 特有的语法和文件类型写成一套 AI 可执行的 skill，比只丢一篇「请用 Markdown 写作」的提示更稳。七个 skill 分工清楚：语法、表格视图、画布、命令行、无界面同步、网页抽取、模板生成。遵循 Agent Skills 公开规范，同一套内容可以装进多种工具。</p>
+          <p>维护方是官方组织 obsidianmd，许可证是 MIT。最新版 v1.2.3（GitHub Releases）。未解决的 issue 约 10 个，仓库在 2026-11-26 还有推送。</p>
+        </div>
+      </details>
+      <details open>
+        <summary>技术关联</summary>
+        <div class="inner">
+          <p><strong>① 热门技术取舍：</strong>只想让 AI 记住你们之间的对话：用第一期的 claude-mem。已经有一个 Obsidian 笔记库，希望 AI 按软件自己的格式来改：用 obsidian-skills。两者可以一起用，先装这一个就能开始整理笔记。和本期的 Firecrawl 也可以搭配：Firecrawl 负责把网页收成文稿，再由这个 skill 写进笔记库。</p>
+          <!--SLOT:mine-->
+        </div>
+      </details>
+      <details>
+        <summary>上榜原因 · 许可证与维护风险</summary>
+        <div class="inner">
+          <p><strong>上榜依据：</strong>GitHub Trending 周榜本周 +1,722（2026-12-01 抓取），同时出现在周榜。星数约 5.5 万，由 Obsidian 官方维护，装上就能让 AI 用对笔记格式，对做知识库和内容的人很直接，所以选作本期最推荐。</p>
+          <div class="risk"><strong>风险：</strong>MIT，很宽松。版权页写的是 Steph Ango（@kepano），2026。更新正常（抓取时最新版 v1.2.3）。未解决的 issue 约 10 个。它依赖你本机或云端的 Obsidian 环境；云端无界面用法可能把笔记同步到服务商的云上，用前要看清楚。</div>
+        </div>
+      </details>
+    </div>
+<!--KIT-->
+  </article>

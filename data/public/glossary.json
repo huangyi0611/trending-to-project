@@ -2813,6 +2813,618 @@
       "like": "像按官方说明书一键安装，但仍要确认地址是官方的。",
       "why": "这是 README 提供的一种安装方式；运行前应确认来源是 usemagpie.ai。",
       "src": "magpie README。"
+    },
+    "obsidian-skills": {
+      "what": "GitHub 开源项目，主要用于教 AI 按 Obsidian 的格式读写你的笔记库。",
+      "like": "像给助手一本官方的笔记写法手册。",
+      "why": "普通 Markdown 在 Obsidian 里可能链接和属性显示不对。",
+      "src": "Obsidian 官方组织 obsidianmd 维护，MIT。"
+    },
+    "Firecrawl": {
+      "what": "GitHub 开源项目，主要用于把网页收成干净的 Markdown 或结构化数据，给 AI 使用。",
+      "like": "像一台会去广告、只留下正文的复印机。",
+      "why": "网页原文又长又乱，直接喂给模型会浪费字数还容易读偏。",
+      "src": "Firecrawl 团队开源；主体 AGPL-3.0，SDK 等为 MIT。"
+    },
+    "Firecrawl Cloud": {
+      "what": "Firecrawl 的云端服务，提供搜索、自动浏览、Agent 和 Alexandria 等能力。",
+      "like": "像把复印机放到机房里，由对方帮你跑。",
+      "why": "本机不好做的搜索和大规模抓取，可以交给云端。",
+      "src": "官方产品，使用时页面内容会发到服务方。"
+    },
+    "Firecrawl Local": {
+      "what": "在自己电脑上运行的 Firecrawl，负责抓取、整站爬取和列出网址。",
+      "like": "像把复印机放在自己家里。",
+      "why": "素材和页面处理可以先留在本机。",
+      "src": "用 cargo 从 crates.io 安装，README 有说明。"
+    },
+    "Keyless": {
+      "what": "Firecrawl 提供的免注册试用方式，README 写明每月有固定免费额度。",
+      "like": "像商店的「先试吃，不必先办会员卡」。",
+      "why": "想先看效果时，不必先申请密钥。",
+      "src": "Firecrawl 官方 README（2026-12-01 读取）。"
+    },
+    "Alexandria": {
+      "what": "Firecrawl 云端的资料源库，让助手从公司公告、法院意见、论文等原始出处取数。",
+      "like": "像一本只收录第一手材料的图书馆。",
+      "why": "有时最好的答案在原始文件里，不在转述页面上。",
+      "src": "Firecrawl 云端功能，本机版需登录后才能用。"
+    },
+    "cursor/plugins": {
+      "what": "GitHub 开源项目，主要用于存放 Cursor 官方插件和插件规范。",
+      "like": "像编辑器的官方配件目录和安装说明书。",
+      "why": "有规范可依，装插件或自己做插件才不容易放错位置。",
+      "src": "Cursor 官方仓库；README 写明 MIT。"
+    },
+    "AG-UI": {
+      "what": "GitHub 开源项目，主要用于一套开放协议，把 AI 助手接到网页或应用界面上。",
+      "like": "像给助手和屏幕约定一套统一的手势和暗语。",
+      "why": "不同框架输出方式各不相同，有共同协议才好接到各种界面。",
+      "src": "ag-ui-protocol 组织维护，MIT，协议 1.0 已发布。"
+    },
+    "ffmpeg-skill": {
+      "what": "GitHub 开源项目，主要用于让编程 AI 在本机用 FFmpeg 按规范剪视频并检查成品。",
+      "like": "像给助手一套「先量尺寸、再剪裁、最后验收」的剪辑工具箱。",
+      "why": "直接让 AI 写一条命令，容易猜错参数还没检查就说做完了。",
+      "src": "作者 kajisho5，MIT。"
+    },
+    "chrome-devtools-mcp": {
+      "what": "GitHub 开源项目，主要用于让 AI 通过 MCP 使用 Chrome 开发者工具，查性能和报错。",
+      "like": "像把汽车诊断仪交给助手，让它查看引擎的实时运转。",
+      "why": "只看代码，不容易知道页面慢在哪、控制台报了什么。",
+      "src": "Chrome 开发者工具团队维护，Apache-2.0。"
+    },
+    "Univer": {
+      "what": "GitHub 开源项目，主要用于把表格和文档编辑器嵌进你自己的产品。",
+      "like": "像把一套可嵌入的办公抽屉，装进你自己做的柜子里。",
+      "why": "从零做表格编辑成本很高，嵌入现成 SDK 更快起步。",
+      "src": "梦数（DreamNum）开源核心为 Apache-2.0，商业扩展另行许可。"
+    },
+    "Obsidian Flavored Markdown": {
+      "what": "Obsidian 使用的 Markdown 写法，包含双向链接、嵌入、标注块和属性等扩展。",
+      "like": "像在通用信纸上多印了几栏自家用的格子。",
+      "why": "用普通 Markdown 写，这些格子会对不齐。",
+      "src": "Obsidian 官方文档。"
+    },
+    "wikilinks": {
+      "what": "Obsidian 里用双方括号写出的双向链接。",
+      "like": "像在两张卡片上互写对方的页码。",
+      "why": "笔记之间要能来回跳转，靠这种链接。",
+      "src": "Obsidian 的常用语法。"
+    },
+    "Bases": {
+      "what": "Obsidian 里用表格视图整理笔记的一种文件类型，扩展名是 .base。",
+      "like": "像把一叠卡片排成一张可筛选的表。",
+      "why": "笔记多了以后，要用视图来筛和汇总。",
+      "src": "Obsidian 官方功能。"
+    },
+    "JSON Canvas": {
+      "what": "一种开放的画布文件格式，Obsidian 用来保存节点和连线，扩展名是 .canvas。",
+      "like": "像一张可被软件读懂的示意图底稿。",
+      "why": "画布上的卡片和箭头需要有统一的存法。",
+      "src": "jsoncanvas.org 与 Obsidian。"
+    },
+    "Defuddle": {
+      "what": "GitHub 开源项目，主要用于从网页提取干净的 Markdown，去掉菜单和广告。",
+      "like": "像把报纸上的正文剪下来，留下干净一栏。",
+      "why": "少把杂讯送给模型，能省字数、少读偏。",
+      "src": "作者 kepano，Obsidian 这组 skill 里包含它。"
+    },
+    "Knap": {
+      "what": "GitHub 开源项目，主要用于按模板从 JSON 或 CSV 批量生成 Markdown 文件。",
+      "like": "像用一份模板和一张表，一次性打印出许多卡片。",
+      "why": "大批量笔记用手工复制容易出错。",
+      "src": "Obsidian 官方相关项目 obsidianmd/knap。"
+    },
+    "Obsidian CLI": {
+      "what": "Obsidian 的命令行工具，用来在终端里操作笔记库、插件和主题。",
+      "like": "像给笔记软件配了一套键盘快捷操作。",
+      "why": "AI 和脚本更适合打命令，不一定要点窗口。",
+      "src": "Obsidian 官方文档。"
+    },
+    "Obsidian Headless": {
+      "what": "Obsidian 的无界面用法，可在不打开桌面软件时同步或发布笔记库。",
+      "like": "像让仓库在后台自己运转，不必开店门。",
+      "why": "服务器或云端环境往往没有图形界面。",
+      "src": "Obsidian 官方文档。部分云端环境会把笔记同步到服务商的云上。"
+    },
+    "Muse": {
+      "what": "一个可安装 Agent Skills 的 AI 环境，Obsidian 的 README 把它列为支持方之一。",
+      "like": "像另一间可以使用同一套笔记手册的工作室。",
+      "why": "同一套 skill 可以装进不同工具。",
+      "src": "Obsidian 官方 README 提到；在 Muse 里使用 Headless 时需注意云端同步。"
+    },
+    "Continual Learning": {
+      "what": "cursor/plugins 里的一个插件，用于把对话里的高信号要点逐步写进 AGENTS.md。",
+      "like": "像会把开会决定记到项目备忘录里的助手。",
+      "why": "项目约定只留在聊天里，下次容易忘掉。",
+      "src": "Cursor 官方插件库，作者 Eric Zakariasson。"
+    },
+    "Teaching": {
+      "what": "cursor/plugins 里的一个官方插件，用于技能映射、练习计划和复盘。",
+      "like": "像一份给自己用的课程表和复习本。",
+      "why": "学习过程需要计划，不能只靠零散提问。",
+      "src": "Cursor 官方插件。"
+    },
+    "create-plugin": {
+      "what": "cursor/plugins 里用来按官方规范生成并检查新插件的工具。",
+      "like": "像做配件前先领一套标准模具。",
+      "why": "目录和说明格式不对，插件可能装不上。",
+      "src": "Cursor 官方插件库。"
+    },
+    "plugin.json": {
+      "what": "每个 Cursor 插件目录里的说明文件，用来描述这个插件是什么。",
+      "like": "像配件盒上的名牌和清单。",
+      "why": "编辑器和市场要靠它识别插件。",
+      "src": "Cursor 插件规范。"
+    },
+    "marketplace.json": {
+      "what": "Cursor 插件市场的清单文件，列出这个仓库里有哪些插件。",
+      "like": "像商店门口的货架目录。",
+      "why": "没有总目录，就不容易发现和安装插件。",
+      "src": "Cursor 插件规范。"
+    },
+    "AGENTS.md": {
+      "what": "放在项目里、写给 AI 助手看的约定说明文件。",
+      "like": "像给新同事的入职须知。",
+      "why": "把反复要说的规则写下来，下次就不用从头交代。",
+      "src": "在 Cursor 等 AI 编程工具中常用。"
+    },
+    "CopilotKit": {
+      "what": "一套把 AI 助手接到前端界面的开源工具，AG-UI 的官方脚手架默认会用到它。",
+      "like": "像现成的助手聊天窗零件。",
+      "why": "不必从零画一个对话界面。",
+      "src": "CopilotKit 开源项目；AG-UI README 提到。"
+    },
+    "JSON Schema": {
+      "what": "用 JSON 来描述「一份数据必须长什么样」的规则。",
+      "like": "像表格的表头和填写说明。",
+      "why": "有了规则，不同语言生成的 SDK 才不容易各写各的。",
+      "src": "业界常用规范；AG-UI 1.0 用它约束协议。"
+    },
+    ".NET": {
+      "what": "微软的一套开发平台，AG-UI 也为它生成了 SDK。",
+      "like": "像另一种常用的工业生产线和工具箱。",
+      "why": "有的团队用它写后台或客户端，需要对应的开发包。",
+      "src": "微软；AG-UI 官方 SDK 之一。"
+    },
+    "crates.io": {
+      "what": "Rust 语言的官方软件包登记处。",
+      "like": "像 Rust 工具的官方货架。",
+      "why": "用 cargo 安装软件时，通常从这里取。",
+      "src": "Rust 官方。"
+    },
+    "robots.txt": {
+      "what": "网站放在根目录、告诉自动抓取程序哪些页面可以访问的说明文件。",
+      "like": "像门口贴的「访客须知」。",
+      "why": "遵守它，才不容易违规抓取。",
+      "src": "互联网常见约定；Firecrawl 默认会遵守。"
+    },
+    "AGPL-3.0": {
+      "what": "一种开源许可证，作为网络服务提供给外人时，通常也要公开相应源码。",
+      "like": "像规定「开店用了这套图纸，店里的改动也要公开」。",
+      "why": "使用者要知道对外提供服务时多了一层义务。",
+      "src": "GNU Affero General Public License v3.0。"
+    },
+    "SDK": {
+      "what": "软件开发工具包：一套给开发者嵌入和调用的现成能力。",
+      "like": "像一套可以装进自己产品里的配件箱。",
+      "why": "不必从零实现全部功能。",
+      "src": "软件行业通用说法。"
+    },
+    "Headless": {
+      "what": "无界面运行：不打开可见窗口，只在后台用程序处理内容。",
+      "like": "像厨房在后厨工作，顾客看不到灶台。",
+      "why": "服务器或自动化任务往往没有图形窗口。",
+      "src": "开发常用说法。"
+    },
+    "Chromium": {
+      "what": "开源的浏览器项目，Google Chrome 也基于它。",
+      "like": "像许多浏览器共用的发动机。",
+      "why": "本机抓取或自动化时，常常要用到它来打开网页。",
+      "src": "开源项目；Chrome 基于它。"
+    },
+    "LTS": {
+      "what": "长期支持版：一段时间内持续提供维护和安全更新的软件版本。",
+      "like": "像承诺保养年限更长的车型。",
+      "why": "工具依赖稳定版本，减少中途突然不兼容。",
+      "src": "Node.js 等项目常用的发布策略。"
+    },
+    "Chrome DevTools": {
+      "what": "Chrome 自带的开发者工具，用来看网页结构、网络请求、报错和性能。",
+      "like": "像给网页用的听诊器和放大镜。",
+      "why": "查清页面慢在哪、哪里报错，要看运行中的真实情况。",
+      "src": "Google Chrome 官方功能。"
+    },
+    "CrUX": {
+      "what": "Chrome 用户体验报告，汇总真实用户访问网站时的性能数据。",
+      "like": "像把很多司机的路况反馈汇总成交通报告。",
+      "why": "实验室里测到的速度，和真实用户看到的可能不一样。",
+      "src": "Google Chrome 用户体验报告；可在工具里关闭查询。"
+    },
+    "LCP": {
+      "what": "最大内容绘制：页面主内容出现在屏幕上所需的时间，是一项常用性能指标。",
+      "like": "像计算「店门口最显眼的招牌亮起来要多久」。",
+      "why": "用户会不会觉得页面慢，往往看这块主内容出来的速度。",
+      "src": "Web 性能指标，Chrome 开发者工具会分析它。"
+    },
+    "Webpack": {
+      "what": "一种前端打包工具，把许多文件整理成浏览器能加载的结果。",
+      "like": "像把零件装箱，方便运到客户那里。",
+      "why": "网页项目文件多，需要打包后才能高效加载。",
+      "src": "前端常用工具；Univer 建议使用 Webpack 5。"
+    },
+    "esbuild": {
+      "what": "一种速度快的前端打包工具。",
+      "like": "像一台转速很快的装箱机。",
+      "why": "本地开发和打包希望尽快完成。",
+      "src": "前端常用工具；Univer 文档推荐之一。"
+    },
+    "React 18": {
+      "what": "React 的第 18 个主要版本，是当前常见的网页界面库版本。",
+      "like": "像一套已经广泛使用的积木版本。",
+      "why": "很多组件库会写明至少要这个版本。",
+      "src": "Meta 开源；Univer 界面层建立在 React 上。"
+    },
+    "Facade API": {
+      "what": "给应用调用的一层整齐接口，把内部复杂实现挡在后面。",
+      "like": "像饭店只给你一份菜单，不让你直接进后厨。",
+      "why": "产品代码走稳定接口，内部改动不容易把外面搞乱。",
+      "src": "Univer Web SDK 的用法。"
+    },
+    "Intl.Segmenter": {
+      "what": "浏览器或运行环境里按语言规则切分文字的接口。",
+      "like": "像按不同语言的习惯来断词的尺子。",
+      "why": "处理中文等文字时，需要正确的切分方式。",
+      "src": "JavaScript 国际化和 Univer 运行要求。"
+    },
+    "DreamNum": {
+      "what": "维护 Univer 的公司，中文常称梦数。",
+      "like": "像这套工具背后的厂家。",
+      "why": "要核对许可和维护情况时，需要知道维护方是谁。",
+      "src": "Univer 仓库版权页写明 DreamNum Co., Ltd.。"
+    },
+    "Univer Workspace": {
+      "what": "用 Univer Office SDK 做的开源参考应用，展示如何组成一套办公工作区。",
+      "like": "像家具厂放在展厅里的样板间。",
+      "why": "先看完整例子，再决定怎么嵌进自己的产品。",
+      "src": "相关仓库 dream-num/univer-workspace，许可需单独查看。"
+    },
+    "faster-whisper": {
+      "what": "在本机把语音转成文字的工具，基于 Whisper 的一种更快实现。",
+      "like": "像一台不把录音寄走的听写机。",
+      "why": "字幕和转写可以在本机完成，音频不必上传。",
+      "src": "开源项目；ffmpeg-skill 把安装它作为可选步骤。"
+    },
+    "doctor": {
+      "what": "ffmpeg-skill 用来检查本机 FFmpeg、Python 组件是否齐全的命令。",
+      "like": "像剪辑开始前的设备体检。",
+      "why": "缺了滤镜或编码组件，有的工具会不能用。",
+      "src": "ffmpeg-skill 的 README。"
+    },
+    "SPEC": {
+      "what": "ffmpeg-skill 里「从同一份参数定义生成文档、命令和 MCP 接口」的做法。",
+      "like": "像一份既当说明书、又当模具的图纸。",
+      "why": "文档里的参数和真正能用的参数必须一致。",
+      "src": "作者在 README 中的说明。"
+    },
+    "Node 16+": {
+      "what": "需要 16 或更新的 Node 版本。",
+      "like": "像规定最低要用哪一年的工具箱。",
+      "why": "太旧的版本可能跑不起来安装脚本。",
+      "src": "ffmpeg-skill README：npx 安装器需要 Node 16+。"
+    },
+    "Python 3.9+": {
+      "what": "需要 3.9 或更新的 Python 版本。",
+      "like": "像规定最低要用哪一版计算器。",
+      "why": "示例代码按这个版本来写，更旧可能装不上。",
+      "src": "AG-UI 官方最小示例的要求。"
+    },
+    "Python 3.11+": {
+      "what": "需要 3.11 或更新的 Python 版本。",
+      "like": "像规定以后要换到更新的计算器。",
+      "why": "旧版本以后可能不再被支持。",
+      "src": "ffmpeg-skill 说明 5.0.0 将要求 3.11+。"
+    },
+    "FFmpeg 6.1+": {
+      "what": "需要 6.1 或更新的 FFmpeg。",
+      "like": "像规定剪辑机必须够新，旧款零件对不上。",
+      "why": "更旧的版本会被拒绝，部分滤镜也需要较新构建。",
+      "src": "ffmpeg-skill README。"
+    },
+    "Node.js 18.17": {
+      "what": "Node.js 18.17 或更新，Univer 无界面运行的最低要求。",
+      "like": "像规定后台加工至少要用这一版机器。",
+      "why": "更旧的运行环境可能缺少需要的能力。",
+      "src": "Univer README 的 Runtime compatibility。"
+    },
+    "Node.js 22.18": {
+      "what": "Node.js 22.18 或更新，开发 Univer 本仓库时的要求。",
+      "like": "像规定进厂改装要用更新的设备。",
+      "why": "开发这个大仓库和只在产品里嵌入开源包，要求不一样。",
+      "src": "Univer README 的 Runtime compatibility。"
+    },
+    "v1.2.3": {
+      "what": "obsidian-skills 在本期读取时的最新发行版号。",
+      "like": "像商品包装上的批次号。",
+      "why": "要对着版本看说明和更新内容。",
+      "src": "GitHub Releases，2026-12-01 读取。"
+    },
+    "v2.11.0": {
+      "what": "Firecrawl 在本期读取时的最新发行版号。",
+      "like": "像商品包装上的批次号。",
+      "why": "要对着版本看说明和更新内容。",
+      "src": "GitHub Releases，2026-12-01 读取。"
+    },
+    "v4.38.0": {
+      "what": "ffmpeg-skill 在本期读取时的最新发行版号。",
+      "like": "像商品包装上的批次号。",
+      "why": "要对着版本看说明和更新内容。",
+      "src": "GitHub Releases，2026-12-01 读取。"
+    },
+    "v1.14.0": {
+      "what": "chrome-devtools-mcp 在本期读取时的最新发行版号。",
+      "like": "像商品包装上的批次号。",
+      "why": "要对着版本看说明和更新内容。",
+      "src": "发行标签 chrome-devtools-mcp-v1.14.0，2026-12-01 读取。"
+    },
+    "v1.6.2": {
+      "what": "Univer 在本期读取时的最新发行版号。",
+      "like": "像商品包装上的批次号。",
+      "why": "要对着版本看说明和更新内容。",
+      "src": "GitHub Releases，2026-12-01 读取。"
+    },
+    "release/2026-11-27": {
+      "what": "AG-UI 在本期读取时的最新发行标签。",
+      "like": "像某一天封存的版本贴纸。",
+      "why": "用来对应那一次发布的内容。",
+      "src": "GitHub Releases，2026-12-01 读取。"
+    },
+    "claude plugin marketplace add obsidianmd/obsidian-skills": {
+      "what": "在 Claude Code 里添加 obsidian-skills 的插件市场。",
+      "like": "像一条按说明书执行的安装或检查指令。",
+      "why": "按官方文档原样使用，才不容易装错。",
+      "src": "各项目 README（2026-12-01 读取）。"
+    },
+    "claude plugin install obsidian@obsidian-skills": {
+      "what": "从该市场安装 Obsidian 插件。",
+      "like": "像一条按说明书执行的安装或检查指令。",
+      "why": "按官方文档原样使用，才不容易装错。",
+      "src": "各项目 README（2026-12-01 读取）。"
+    },
+    "/plugin marketplace add obsidianmd/obsidian-skills": {
+      "what": "在 Claude Code 会话里添加 obsidian-skills 市场。",
+      "like": "像一条按说明书执行的安装或检查指令。",
+      "why": "按官方文档原样使用，才不容易装错。",
+      "src": "各项目 README（2026-12-01 读取）。"
+    },
+    "/plugin install obsidian@obsidian-skills": {
+      "what": "在会话里安装 Obsidian 插件。",
+      "like": "像一条按说明书执行的安装或检查指令。",
+      "why": "按官方文档原样使用，才不容易装错。",
+      "src": "各项目 README（2026-12-01 读取）。"
+    },
+    "codex plugin marketplace add obsidianmd/obsidian-skills": {
+      "what": "在 Codex 里添加 obsidian-skills 插件市场。",
+      "like": "像一条按说明书执行的安装或检查指令。",
+      "why": "按官方文档原样使用，才不容易装错。",
+      "src": "各项目 README（2026-12-01 读取）。"
+    },
+    "npx skills add https://github.com/obsidianmd/obsidian-skills": {
+      "what": "用 npx skills 把这组 skill 装进支持的 AI 工具。",
+      "like": "像一条按说明书执行的安装或检查指令。",
+      "why": "按官方文档原样使用，才不容易装错。",
+      "src": "各项目 README（2026-12-01 读取）。"
+    },
+    "xcode-select --install": {
+      "what": "在 macOS 上安装命令行编译工具，编译 Rust 等软件时会用到。",
+      "like": "像一条按说明书执行的安装或检查指令。",
+      "why": "按官方文档原样使用，才不容易装错。",
+      "src": "各项目 README（2026-12-01 读取）。"
+    },
+    "cargo install firecrawl-local": {
+      "what": "用 Rust 的 cargo 把 Firecrawl Local 装到本机。",
+      "like": "像一条按说明书执行的安装或检查指令。",
+      "why": "按官方文档原样使用，才不容易装错。",
+      "src": "各项目 README（2026-12-01 读取）。"
+    },
+    "firecrawl-local init": {
+      "what": "探测本机的 AI 工具并为它们写入 Firecrawl Local 的 MCP 配置，会先备份原文件。",
+      "like": "像一条按说明书执行的安装或检查指令。",
+      "why": "按官方文档原样使用，才不容易装错。",
+      "src": "各项目 README（2026-12-01 读取）。"
+    },
+    "npx -y firecrawl-cli@latest scrape https://firecrawl.dev": {
+      "what": "用官方命令行在本机或云端抓取一页示例，先看效果。",
+      "like": "像一条按说明书执行的安装或检查指令。",
+      "why": "按官方文档原样使用，才不容易装错。",
+      "src": "各项目 README（2026-12-01 读取）。"
+    },
+    "npx -y firecrawl-cli@latest init --all --browser": {
+      "what": "为找到的 AI 工具写入 Firecrawl 云端命令行和浏览器相关配置。",
+      "like": "像一条按说明书执行的安装或检查指令。",
+      "why": "按官方文档原样使用，才不容易装错。",
+      "src": "各项目 README（2026-12-01 读取）。"
+    },
+    "npx create-ag-ui-app@latest": {
+      "what": "生成一个已接好 AG-UI 的示例应用。",
+      "like": "像一条按说明书执行的安装或检查指令。",
+      "why": "按官方文档原样使用，才不容易装错。",
+      "src": "各项目 README（2026-12-01 读取）。"
+    },
+    "uvicorn": {
+      "what": "运行 Python 网页服务的常用程序，AG-UI 示例用它启动服务。",
+      "like": "像把 Python 写的服务真正开门营业的店员。",
+      "why": "写好的服务还要有程序来监听和应答。",
+      "src": "各项目 README（2026-12-01 读取）。"
+    },
+    "@ag-ui/client": {
+      "what": "AG-UI 的 TypeScript 客户端开发包。",
+      "like": "像前端用来接听助手事件的听筒。",
+      "why": "按官方文档原样使用，才不容易装错。",
+      "src": "各项目 README（2026-12-01 读取）。"
+    },
+    "npx ffmpeg-skill setup": {
+      "what": "为找到的 AI 工具安装 ffmpeg-skill，必要时安装 FFmpeg，再运行检查。",
+      "like": "像一条按说明书执行的安装或检查指令。",
+      "why": "按官方文档原样使用，才不容易装错。",
+      "src": "各项目 README（2026-12-01 读取）。"
+    },
+    "npx ffmpeg-skill": {
+      "what": "把 ffmpeg-skill 安装到默认的 skill 目录（通常是 Claude Code）。",
+      "like": "像一条按说明书执行的安装或检查指令。",
+      "why": "按官方文档原样使用，才不容易装错。",
+      "src": "各项目 README（2026-12-01 读取）。"
+    },
+    "npx ffmpeg-skill --cursor": {
+      "what": "把 ffmpeg-skill 安装到 Cursor 的 skill 目录。",
+      "like": "像一条按说明书执行的安装或检查指令。",
+      "why": "按官方文档原样使用，才不容易装错。",
+      "src": "各项目 README（2026-12-01 读取）。"
+    },
+    "npx ffmpeg-skill doctor": {
+      "what": "检查本机 FFmpeg 和相关组件是否齐全。",
+      "like": "像一条按说明书执行的安装或检查指令。",
+      "why": "按官方文档原样使用，才不容易装错。",
+      "src": "各项目 README（2026-12-01 读取）。"
+    },
+    "--no-ffmpeg": {
+      "what": "告诉 setup 不要自动调用系统包管理器去安装 FFmpeg。",
+      "like": "像一条按说明书执行的安装或检查指令。",
+      "why": "按官方文档原样使用，才不容易装错。",
+      "src": "各项目 README（2026-12-01 读取）。"
+    },
+    "brew install ffmpeg-full": {
+      "what": "在 macOS 上用 Homebrew 安装组件比较齐全的 FFmpeg。",
+      "like": "像一条按说明书执行的安装或检查指令。",
+      "why": "按官方文档原样使用，才不容易装错。",
+      "src": "各项目 README（2026-12-01 读取）。"
+    },
+    "chrome-devtools-mcp@latest": {
+      "what": "用 npx 启动的 Chrome 开发者工具 MCP 服务，并使用最新版。",
+      "like": "像永远取最新一版的诊断仪。",
+      "why": "按官方文档原样使用，才不容易装错。",
+      "src": "各项目 README（2026-12-01 读取）。"
+    },
+    "--no-usage-statistics": {
+      "what": "关闭 chrome-devtools-mcp 默认开启的使用统计。",
+      "like": "像关上默认打开的「把使用情况寄回厂家」开关。",
+      "why": "按官方文档原样使用，才不容易装错。",
+      "src": "各项目 README（2026-12-01 读取）。"
+    },
+    "--no-performance-crux": {
+      "what": "关闭性能分析时向 CrUX 查询真实用户数据。",
+      "like": "像这次体检先不调取路上的真实路况。",
+      "why": "按官方文档原样使用，才不容易装错。",
+      "src": "各项目 README（2026-12-01 读取）。"
+    },
+    "/plugin marketplace add ChromeDevTools/chrome-devtools-mcp": {
+      "what": "在 Claude Code 里添加该项目的插件市场。",
+      "like": "像一条按说明书执行的安装或检查指令。",
+      "why": "按官方文档原样使用，才不容易装错。",
+      "src": "各项目 README（2026-12-01 读取）。"
+    },
+    "/plugin install chrome-devtools-mcp@chrome-devtools-plugins": {
+      "what": "安装包含 MCP 和全部 skill 的 Chrome 开发者工具插件。",
+      "like": "像一条按说明书执行的安装或检查指令。",
+      "why": "按官方文档原样使用，才不容易装错。",
+      "src": "各项目 README（2026-12-01 读取）。"
+    },
+    "pnpm add @univerjs/presets @univerjs/preset-sheets-core": {
+      "what": "安装 Univer 开源表格示例需要的两个包。",
+      "like": "像一条按说明书执行的安装或检查指令。",
+      "why": "按官方文档原样使用，才不容易装错。",
+      "src": "各项目 README（2026-12-01 读取）。"
+    },
+    "@univerjs/presets": {
+      "what": "Univer 的开源预设包，用来创建编辑器实例。",
+      "like": "像一套已经搭配好的家具组合。",
+      "why": "按官方文档原样使用，才不容易装错。",
+      "src": "各项目 README（2026-12-01 读取）。"
+    },
+    "@univerjs/preset-sheets-core": {
+      "what": "Univer 开源的表格核心预设。",
+      "like": "像只需表格功能时的核心套装。",
+      "why": "按官方文档原样使用，才不容易装错。",
+      "src": "各项目 README（2026-12-01 读取）。"
+    },
+    "@univerjs/*": {
+      "what": "Univer 开源包的命名前缀，同一项目里这些包应锁在同一版本。",
+      "like": "像工具箱里一件有名字的零件。",
+      "why": "按官方文档原样使用，才不容易装错。",
+      "src": "各项目 README（2026-12-01 读取）。"
+    },
+    "createUniver": {
+      "what": "Univer 官方示例里用来创建编辑器实例的函数。",
+      "like": "像按下「在这个盒子里生成编辑器」的按钮。",
+      "why": "按官方文档原样使用，才不容易装错。",
+      "src": "各项目 README（2026-12-01 读取）。"
+    },
+    "univer.dispose()": {
+      "what": "卸载页面组件时释放 Univer 实例，避免继续占用资源。",
+      "like": "像离开房间时把电器关掉。",
+      "why": "按官方文档原样使用，才不容易装错。",
+      "src": "各项目 README（2026-12-01 读取）。"
+    },
+    "Advisor": {
+      "what": "cursor/plugins 里的一个官方插件，在重大决定或卡住时向更强的模型征求意见。",
+      "like": "像遇到难题时先咨询一位更资深的同事。",
+      "why": "单独一个模型可能看漏风险，关键节点多听一个判断。",
+      "src": "Cursor 官方插件库。"
+    },
+    "CSV": {
+      "what": "一种用逗号分隔字段的纯文本表格格式。",
+      "like": "像一张用逗号隔开每一格的简易表。",
+      "why": "从表格软件导出数据、再批量生成笔记时常用它。",
+      "src": "通用文件格式。"
+    },
+    "map": {
+      "what": "Firecrawl 里列出一个网站有哪些网址的能力。",
+      "like": "像先画一张馆藏目录，再决定借哪几本。",
+      "why": "整站抓取前，先知道有哪些页面。",
+      "src": "Firecrawl README。"
+    },
+    "mcp.json": {
+      "what": "Cursor 插件里用来声明 MCP 服务的配置文件。",
+      "like": "像写明「这个配件要接哪一台外部仪器」的说明卡。",
+      "why": "插件如果要接外部服务，需要一份标准配置。",
+      "src": "Cursor 插件规范。"
+    },
+    "open_issues_count": {
+      "what": "GitHub 接口返回的未解决问题数量，通常也包括未关闭的 PR。",
+      "like": "像柜台上「还没处理完的单据」计数。",
+      "why": "用来粗略判断项目还有多少待处理事项。",
+      "src": "GitHub API。"
+    },
+    "Orchestrate": {
+      "what": "cursor/plugins 里的一个官方插件，用于把大任务分给多个云端代理并行处理。",
+      "like": "像把一项大工程拆给几组工人同时做。",
+      "why": "大任务单靠一个助手可能又慢又乱。",
+      "src": "Cursor 官方插件库。"
+    },
+    "Redis": {
+      "what": "一种把数据放在内存里、读写很快的数据库，常用来做队列和缓存。",
+      "like": "像厨房里专门放「马上要用」食材的操作台。",
+      "why": "自建完整抓取服务时，常用它来排队和暂存。",
+      "src": "开源项目；Firecrawl 自建说明会提到。"
+    },
+    "rules": {
+      "what": "Cursor 插件里的规则文件，用来约束 AI 在这个项目中的写法。",
+      "like": "像贴在工位上的操作守则。",
+      "why": "把反复要遵守的规则写成文件，助手才不容易忘掉。",
+      "src": "Cursor 插件规范。"
+    },
+    "obsidian-markdown": {
+      "what": "obsidian-skills 里负责按 Obsidian 的 Markdown 语法读写笔记的那一个 skill。",
+      "like": "像专门管「怎么写卡片正文」的那本分册。",
+      "why": "语法对了，链接和属性才会显示正常。",
+      "src": "obsidian-skills 官方列表。"
+    },
+    "GitHub Pages": {
+      "what": "GitHub 提供的静态网站托管，可用仓库里的网页直接生成网址。",
+      "like": "像把文件夹里的网页挂到一个公开橱窗。",
+      "why": "方便用手机打开并分享页面。",
+      "src": "GitHub 官方产品。"
     }
   },
   "aliases": {
@@ -2979,7 +3591,45 @@
     "x64-setup.exe": "Windows",
     "nod-arm64.dmg": "Nod",
     "nod-x64.dmg": "Nod",
-    "ChatGPT Pro": "ChatGPT Plus"
+    "ChatGPT Pro": "ChatGPT Plus",
+    "obsidianmd/obsidian-skills": "obsidian-skills",
+    "firecrawl/firecrawl": "Firecrawl",
+    "firecrawl": "Firecrawl",
+    "firecrawl-local": "Firecrawl Local",
+    "Firecrawl Keyless": "Keyless",
+    "ag-ui-protocol/ag-ui": "AG-UI",
+    "ag-ui-protocol": "AG-UI",
+    "kajisho5/ffmpeg-skill": "ffmpeg-skill",
+    "ChromeDevTools/chrome-devtools-mcp": "chrome-devtools-mcp",
+    "dream-num/univer": "Univer",
+    "Univer Office SDK": "Univer",
+    ".base": "Bases",
+    ".canvas": "JSON Canvas",
+    "Webpack 5": "Webpack",
+    "梦数": "DreamNum",
+    "Node.js 18.17+": "Node.js 18.17",
+    "Node.js 22.18+": "Node.js 22.18",
+    "chrome-devtools-mcp-v1.14.0": "v1.14.0",
+    "ffmpeg-full": "brew install ffmpeg-full",
+    "Steph Ango": "obsidian-skills",
+    "@kepano": "obsidian-skills",
+    "kepano": "Defuddle",
+    "kajisho5": "ffmpeg-skill",
+    "What runs where": "Firecrawl Local",
+    "crawl": "Firecrawl",
+    "Interact": "Firecrawl Cloud",
+    "Server SDK": "Univer",
+    "Web SDK": "Univer",
+    "AI SDK": "Univer",
+    "Univer CLI": "Univer",
+    "Freemium": "Univer",
+    "fastapi": "FastAPI",
+    "Shorts": "YouTube Shorts",
+    "@univerjs": "@univerjs/*",
+    "Pages": "GitHub Pages",
+    "Cloud": "Firecrawl Cloud",
+    "Requirements": "ffmpeg-skill",
+    "setup": "npx ffmpeg-skill setup"
   },
   "nowrap": [
     "skills",

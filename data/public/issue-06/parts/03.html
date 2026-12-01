@@ -1,0 +1,83 @@
+  <article class="project" id="p03">
+    <div class="rank">#03</div>
+    <section class="identity">
+      <div class="tags">
+        <span class="pill">官方插件</span>
+        <span class="pill">Cursor</span>
+        <span class="pill">写代码</span>
+      </div>
+      <div class="identity-row">
+        <div class="avatar">🧩</div>
+        <div>
+          <h2 class="pname">cursor/plugins</h2>
+          <p class="pdesc">GitHub 上的开源项目。Cursor 官方放出的插件库和规范：每个插件是仓库里的一个目录，带自己的 plugin.json 说明，里面可以有 skill、规则和 MCP 配置。既有官方自己做的插件（教学、持续学习、代码审查、语音等），也有第三方接入的邮箱和云盘类插件。</p>
+          <p class="prepo"><a href="https://github.com/cursor/plugins" target="_blank" rel="noopener">cursor/plugins</a></p>
+          <span class="license">开源协议 MIT（以 README 为准）</span>
+        </div>
+      </div>
+    </section>
+    <div class="metrics">
+      <div class="metric"><div class="label">★ STAR</div><div class="value">20,647</div></div>
+      <div class="metric"><div class="label">↗ 今日新增</div><div class="value">+247</div><div class="hint">日榜 · 2026-12-01</div></div>
+      <div class="metric"><div class="label">&lt;/&gt; 语言</div><div class="value sm">TypeScript</div></div>
+      <div class="metric"><div class="label">⑂ FORKS</div><div class="value">2,430</div></div>
+    </div>
+    <div class="body-grid">
+      <div class="panel soft">
+        <h3>它能做什么</h3>
+        <ul>
+          <li>在 Cursor 里安装官方或列表中的插件，给编辑器加上某一项能力，例如持续把对话要点写进 AGENTS.md、做更严的分支审查、或给应用加上语音。</li>
+          <li>用 create-plugin 按官方规范搭一个新插件，并检查格式是否合格。</li>
+          <li>查阅每个插件自己的 README 和 CHANGELOG，看它解决什么问题、作者是谁、属于哪一类。</li>
+          <li>仓库里还有教学（Teaching）、顾问（Advisor）、并行云端代理（Orchestrate）等面向团队和流程的插件，可按需挑选，不必一次全装。</li>
+        </ul>
+      </div>
+      <div class="right-stack">
+        <div class="panel dark">
+          <h3>最突出的点</h3>
+          <div class="hl-title">先有一份官方清单和规范，再决定装哪一个</div>
+          <p>很多人不知道 Cursor 插件该从哪装、目录该怎么放。这个仓库把官方插件和写法放在一起，你先在市场里装一个现成的，真有需要再按规范自己做。当天就能先试一个，不必先读完整份规范。</p>
+        </div>
+        <div class="panel">
+          <h3>适合谁用</h3>
+          <p>已经在用 Cursor 写代码或做内容的人。不会写插件也能用：打开 Cursor 的插件市场，先装一个官方插件试试。想给自己的工作流做插件，再对照仓库里的目录结构和 create-plugin。</p>
+        </div>
+      </div>
+    </div>
+    <div class="cons-panel">
+      <h3>缺点与应对</h3>
+      <ol>
+        <li><strong>缺点1：这是一份插件合集，不是装上就能解决所有问题的单一工具。</strong>每个插件能力不同，装错或装太多会干扰日常使用。
+          <span class="fix">应对：先从和你当前任务最接近的一个开始，例如只要「记住项目约定」就先看 Continual Learning。用几天觉得有帮助，再加第二个。</span></li>
+        <li><strong>缺点2：根目录没有 LICENSE 文件，许可证写在 README 里。</strong>GitHub 的许可证字段目前是空的，以 README 的 MIT 说明为准。
+          <span class="fix">应对：引用或再分发前，再核对本期读取时的 README 和各插件目录里是否另有 LICENSE。第三方目录（如邮箱、云盘）以该目录自己的许可为准。</span></li>
+        <li><strong>缺点3：连接邮箱、云盘、日历的插件会触及私人数据。</strong>授权范围大了，AI 就可能读到不该读的邮件或文件。
+          <span class="fix">应对：先只用本地开发类插件。要接第三方账号时，在官方授权页看清权限，能关的就关；密钥只在本机或官方授权流程里填写，不要贴到聊天或写进仓库。</span></li>
+      </ol>
+    </div>
+    <div class="extend">
+      <!--SLOT:scenes-->
+      <details open>
+        <summary>技术含金量</summary>
+        <div class="inner">
+          <p>价值在于把 Cursor 插件的目录约定公开：根目录的 marketplace.json 列出全部插件，每个插件有自己的 plugin.json、skills、rules、mcp.json。这让人和 AI 都能按同一张地图来装、改和检查插件。</p>
+          <p>仓库由 Cursor 官方维护，2026-11-30 仍有推送。没有 GitHub Releases。未解决的 issue 约 732 个，里面既有插件问题，也有规范讨论，数量偏多，遇到故障要先对一下是哪一个插件。</p>
+        </div>
+      </details>
+      <details open>
+        <summary>技术关联</summary>
+        <div class="inner">
+          <p><strong>① 热门技术取舍：</strong>只想给某一种 AI 工具装一组做事方法：用第二期的 anthropics/skills 或对应工具自己的市场。主要在 Cursor 里工作，想按官方规范装插件或做一个自己的：用 cursor/plugins。先装现成的一个就够开始，不必同时研究所有插件规范。</p>
+          <!--SLOT:mine-->
+        </div>
+      </details>
+      <details>
+        <summary>上榜原因 · 许可证与维护风险</summary>
+        <div class="inner">
+          <p><strong>上榜依据：</strong>GitHub Trending 日榜今日 +247（2026-12-01 抓取）。星数约 2.1 万，是 Cursor 官方插件和规范的集中入口，对每天在这个编辑器里工作的人很实用。</p>
+          <div class="risk"><strong>风险：</strong>README 写明 MIT，但仓库根目录未见 LICENSE 文件，GitHub 许可证字段为空。第三方插件目录可能另有许可。未解决的 issue 约 732 个，没有正式 Release 版本号，更新以仓库提交为准。接第三方账号前先看权限。</div>
+        </div>
+      </details>
+    </div>
+<!--KIT-->
+  </article>

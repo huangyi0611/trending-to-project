@@ -1,0 +1,83 @@
+  <article class="project" id="p07">
+    <div class="rank">#07</div>
+    <section class="identity">
+      <div class="tags">
+        <span class="pill">表格编辑器</span>
+        <span class="pill">SDK</span>
+        <span class="pill">嵌入</span>
+      </div>
+      <div class="identity-row">
+        <div class="avatar">📊</div>
+        <div>
+          <h2 class="pname">Univer</h2>
+          <p class="pdesc">GitHub 上的开源项目。一套把办公编辑能力嵌进你自己产品的 SDK：可以从开源的表格和文档编辑器起步，再用同一套内容模型给人和 AI 使用。本仓库提供 Web SDK 的核心，许可证是 Apache-2.0。协同服务、部分高级插件和商业 AI 扩展另行授权，不要把商业能力当成开源部分。</p>
+          <p class="prepo"><a href="https://github.com/dream-num/univer" target="_blank" rel="noopener">dream-num/univer</a></p>
+          <span class="license">开源协议 Apache-2.0（商业扩展另行许可）</span>
+        </div>
+      </div>
+    </section>
+    <div class="metrics">
+      <div class="metric"><div class="label">★ STAR</div><div class="value">32,254</div></div>
+      <div class="metric"><div class="label">↗ 本周新增</div><div class="value">+975</div><div class="hint">周榜 · 2026-12-01</div></div>
+      <div class="metric"><div class="label">&lt;/&gt; 语言</div><div class="value sm">TypeScript</div></div>
+      <div class="metric"><div class="label">⑂ FORKS</div><div class="value">2,844</div></div>
+    </div>
+    <div class="body-grid">
+      <div class="panel soft">
+        <h3>它能做什么</h3>
+        <ul>
+          <li>在你的网页里嵌入一个开源表格编辑器：单元格样式、合并单元格、冻结窗格、撤销重做等。官方快速开始用 Vite，安装 <code>@univerjs/presets</code> 和 <code>@univerjs/preset-sheets-core</code> 即可跑通示例，不必购买商业许可。</li>
+          <li>用同一套内容模型做无界面（Headless）处理：不一定要画出编辑器，也能在程序里改表、计算和保存。</li>
+          <li>界面层建立在 React 上，支持 React 18 和 19；无界面运行需要 Node.js 18.17 或更新。开发本仓库本身需要 Node.js 22.18 或更新。</li>
+          <li>另外还有 Univer CLI、给不同 Agent 环境用的集成仓库，以及 Univer SDK Skills，帮助 AI 按官方方式接入。这些是相关仓库，安装方式以各自 README 为准。</li>
+        </ul>
+      </div>
+      <div class="right-stack">
+        <div class="panel dark">
+          <h3>最突出的点</h3>
+          <div class="hl-title">先在自己的页面里嵌进能用的表格，数据和权限还留在你这边</div>
+          <p>很多产品需要「像电子表格一样改数据」，自己从零做成本很高。Univer 把开源的表格和文档编辑器做成可嵌入的 SDK，示例不依赖商业许可。协同、导入导出完整办公文件、部分演示和画布能力，要另外看商业说明。</p>
+        </div>
+        <div class="panel">
+          <h3>适合谁用</h3>
+          <p>想在自己的网页或后台里提供表格、文档编辑的开发者。需要会前端打包工具（官方示例用 Vite 和 pnpm）。不会写代码的人可以先看官方展示和文档，了解它能嵌进产品；真要接入，需要开发者来做。</p>
+        </div>
+      </div>
+    </div>
+    <div class="cons-panel">
+      <h3>缺点与应对</h3>
+      <ol>
+        <li><strong>缺点1：开源部分和商业部分要分清。</strong>本仓库是 Web SDK 核心（Apache-2.0）。商业 Web 插件、Server SDK、商业 AI 扩展单独授权；免费试用可能带水印和功能限制。
+          <span class="fix">应对：先只使用 README 标明的开源包跑通表格示例。需要协同、完整导入导出或高级模块时，对照官方功能对比和价目，不要把商业能力写进「已经开源」的说明里。</span></li>
+        <li><strong>缺点2：要嵌入产品，对前端工程有要求。</strong>需要打包工具、对齐 <code>@univerjs/*</code> 各包版本，部分运行环境还要补 <code>Intl.Segmenter</code>。
+          <span class="fix">应对：按官方安装指南用 Vite 或 esbuild、Webpack 5。各包锁在同一版本。组件卸载时调用 <code>univer.dispose()</code>，避免页面切走后还占着资源。</span></li>
+        <li><strong>缺点3：体积和复杂度都偏高。</strong>它是一套办公 SDK，不是一个轻量表格插件。未解决的 issue 约 202 个，功能面很宽，排错可能花时间。
+          <span class="fix">应对：只嵌入你真正需要的预设（比如先只要表格核心）。先在单独的示例页跑通，再考虑放进正式产品。合并和上线必须你自己确认。</span></li>
+      </ol>
+    </div>
+    <div class="extend">
+      <!--SLOT:scenes-->
+      <details open>
+        <summary>技术含金量</summary>
+        <div class="inner">
+          <p>开源核心包含内容模型、插件与依赖管理、命令系统、公式和渲染引擎、给应用调用的 Facade API，以及表格和文档编辑。人和 Agent 可以走同一套接口，由你的应用负责模型和工具编排。官方举例说明：在不依赖商业 AI SDK 的情况下，也能完成编辑、计算和保存。</p>
+          <p>由梦数（DreamNum）维护，最新版 v1.6.2。未解决的 issue 约 202 个，仓库当天仍有推送。商业扩展和参考应用（如 Univer Workspace）各有自己的许可，使用前要分开看。</p>
+        </div>
+      </details>
+      <details open>
+        <summary>技术关联</summary>
+        <div class="inner">
+          <p><strong>① 热门技术取舍：</strong>只需要自己用一份云端或本地表格，不一定要嵌进产品：继续用你已经熟悉的表格软件即可。要把可编辑的表格放进自己的网页，并且数据和权限由你的产品掌管：用 Univer 的开源预设做起步。先跑通官方表格示例，再决定要不要加协同等商业模块。它和本期的 AG-UI 也可以同时出现在一个产品里，职责不同，不必绑在一起装。</p>
+          <!--SLOT:mine-->
+        </div>
+      </details>
+      <details>
+        <summary>上榜原因 · 许可证与维护风险</summary>
+        <div class="inner">
+          <p><strong>上榜依据：</strong>GitHub Trending 周榜本周 +975（2026-12-01 抓取）。星数约 3.2 万，开源示例当天就能在页面里嵌出表格，对要把编辑能力做进产品的人有直接参考价值。</p>
+          <div class="risk"><strong>风险：</strong>本仓库开源部分为 Apache-2.0，可用于商业应用（以许可证文本为准）。商业插件、Server SDK 和商业 AI 扩展另行许可，免费试用可能有水印和限制。由 DreamNum 维护，更新正常（抓取时最新版 v1.6.2）。未解决的 issue 约 202 个。接入时注意包版本对齐和运行环境（React、Node 版本、Intl.Segmenter）。</div>
+        </div>
+      </details>
+    </div>
+<!--KIT-->
+  </article>

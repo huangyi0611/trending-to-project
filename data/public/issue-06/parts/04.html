@@ -1,0 +1,83 @@
+  <article class="project" id="p04">
+    <div class="rank">#04</div>
+    <section class="identity">
+      <div class="tags">
+        <span class="pill">界面协议</span>
+        <span class="pill">前端</span>
+        <span class="pill">Agent</span>
+      </div>
+      <div class="identity-row">
+        <div class="avatar">🔌</div>
+        <div>
+          <h2 class="pname">AG-UI</h2>
+          <p class="pdesc">GitHub 上的开源项目。一套开放的事件协议，用来把 AI 助手接到用户正在看的界面上：网页、手机、终端或 Slack 都能用同一套事件流。助手一边输出文字，一边可能调用工具、更新共用状态、停下来等人确认，或再开一个子助手。协议 1.0 已冻结，有正式的 JSON Schema，TypeScript、Python 和 .NET 的 SDK 从这份说明生成。</p>
+          <p class="prepo"><a href="https://github.com/ag-ui-protocol/ag-ui" target="_blank" rel="noopener">ag-ui-protocol/ag-ui</a></p>
+          <span class="license">开源协议 MIT</span>
+        </div>
+      </div>
+    </section>
+    <div class="metrics">
+      <div class="metric"><div class="label">★ STAR</div><div class="value">22,288</div></div>
+      <div class="metric"><div class="label">↗ 本周新增</div><div class="value">+947</div><div class="hint">周榜 · 2026-12-01</div></div>
+      <div class="metric"><div class="label">&lt;/&gt; 语言</div><div class="value sm">TypeScript</div></div>
+      <div class="metric"><div class="label">⑂ FORKS</div><div class="value">2,109</div></div>
+    </div>
+    <div class="body-grid">
+      <div class="panel soft">
+        <h3>它能做什么</h3>
+        <ul>
+          <li>让后台的 Agent 按统一格式往界面推事件：开始运行、输出一段文字、调用工具、等人确认、运行结束。前端不必为每一种框架单独接线。</li>
+          <li>用官方命令 <code>npx create-ag-ui-app@latest</code> 生成示例应用：默认前端是 CopilotKit 加 Next.js，或一个终端客户端，再接到你选的 Agent 框架。</li>
+          <li>也可以自己写一个约 30 行的示例：Python 3.9+ 的 FastAPI 服务推送事件，TypeScript 客户端（需要 Node.js 20+）接收并打印。</li>
+          <li>1.0 与 0.x 可双向兼容：旧的 Agent 能配新客户端，新的 Agent 也能配旧客户端。</li>
+        </ul>
+      </div>
+      <div class="right-stack">
+        <div class="panel dark">
+          <h3>最突出的点</h3>
+          <div class="hl-title">先约定「助手怎么跟界面说话」，再换框架也不用重接一遍</div>
+          <p>不同框架的输出方式各写各的，接到网页上往往要单独做一套。AG-UI 把这件事收成一套事件。协议 1.0 已经稳定，文档和示例齐全，适合开始把 Agent 放进自己的产品界面。</p>
+        </div>
+        <div class="panel">
+          <h3>适合谁用</h3>
+          <p>已经有一个 Agent，想把它出现在网页或应用里的开发者。不会写代码的人可以先看文档和示例视频，了解「事件流」是什么；真要接到产品里，需要能跑 Node 或 Python，并看懂前端项目。</p>
+        </div>
+      </div>
+    </div>
+    <div class="cons-panel">
+      <h3>缺点与应对</h3>
+      <ol>
+        <li><strong>缺点1：这是协议和工具包，不是装上就能用的完整产品。</strong>脚手架能跑通示例，接到你自己的业务还要写对接代码。
+          <span class="fix">应对：先跑官方脚手架或 30 行示例，确认事件能在界面上出现。再决定是否接到正式产品。合并和上线必须你自己确认。</span></li>
+        <li><strong>缺点2：官方脚手架默认会调用 OpenAI。</strong>README 要求在运行前自己设置 OpenAI 的密钥环境变量。
+          <span class="fix">应对：密钥只放本机环境变量或本地配置，不要写进代码、不要贴到聊天里。也可以按文档改用你已有的模型接口。</span></li>
+        <li><strong>缺点3：生态仍在扩展，集成列表会变。</strong>未解决的 issue 约 645 个，不同框架的对接完整度可能不一样。
+          <span class="fix">应对：先看官方文档里的集成列表和 1.0 规范。选已经标明支持、且示例能跑通的框架。遇到缺口，以仓库 issue 和文档为准，不要假定所有框架行为完全一致。</span></li>
+      </ol>
+    </div>
+    <div class="extend">
+      <!--SLOT:scenes-->
+      <details open>
+        <summary>技术含金量</summary>
+        <div class="inner">
+          <p>Agent 的工作方式和普通「请求-等待-返回」不同：它会流式输出、中途调用工具、共享状态、暂停等人。AG-UI 用双向事件流把这些动作标准化。1.0 规范已冻结，并用 JSON Schema 约束，TypeScript、Python、.NET 的 SDK 从同一份说明生成，减少各语言各写一套的偏差。</p>
+          <p>示例服务端直接用 FastAPI，对本来就用 Python 做后台的人比较友好。最新发布标签为 release/2026-11-27。未解决的 issue 约 645 个，仓库当天仍有推送。</p>
+        </div>
+      </details>
+      <details open>
+        <summary>技术关联</summary>
+        <div class="inner">
+          <p><strong>① 热门技术取舍：</strong>只在编辑器或命令行里用 AI 写代码：不必上这套协议。要把 Agent 嵌进自己的网页或 App，并且希望以后换框架时界面侧少改一遍：用 AG-UI。先跑通官方示例，再考虑接到正式产品。它和本期的 Univer 也可以一起出现在产品里：一个负责助手对话，一个负责表格编辑。</p>
+          <!--SLOT:mine-->
+        </div>
+      </details>
+      <details>
+        <summary>上榜原因 · 许可证与维护风险</summary>
+        <div class="inner">
+          <p><strong>上榜依据：</strong>GitHub Trending 周榜本周 +947（2026-12-01 抓取）。星数约 2.2 万，协议 1.0 已发布，对想把 Agent 做到产品界面里的独立开发者有明确路径。</p>
+          <div class="risk"><strong>风险：</strong>MIT，很宽松。由 ag-ui-protocol 组织维护，近期有 1.0 发布（标签 release/2026-11-27）。未解决的 issue 约 645 个。默认示例依赖外部模型接口，密钥管理要自己做好。接入生产前，先确认你用的框架已在官方集成列表里，并自己验收。</div>
+        </div>
+      </details>
+    </div>
+<!--KIT-->
+  </article>

@@ -1,0 +1,83 @@
+  <article class="project" id="p06">
+    <div class="rank">#06</div>
+    <section class="identity">
+      <div class="tags">
+        <span class="pill">调试</span>
+        <span class="pill">性能</span>
+        <span class="pill">MCP</span>
+      </div>
+      <div class="identity-row">
+        <div class="avatar">🛠️</div>
+        <div>
+          <h2 class="pname">chrome-devtools-mcp</h2>
+          <p class="pdesc">GitHub 上的开源项目。由 Chrome 开发者工具团队维护，让编程 AI 通过 MCP 或命令行使用 Chrome DevTools：打开页面、看网络请求、读控制台报错、做性能分析并给出建议。官方支持 Google Chrome 和 Chrome for Testing。</p>
+          <p class="prepo"><a href="https://github.com/ChromeDevTools/chrome-devtools-mcp" target="_blank" rel="noopener">ChromeDevTools/chrome-devtools-mcp</a></p>
+          <span class="license">开源协议 Apache-2.0</span>
+        </div>
+      </div>
+    </section>
+    <div class="metrics">
+      <div class="metric"><div class="label">★ STAR</div><div class="value">59,981</div></div>
+      <div class="metric"><div class="label">↗ 本周新增</div><div class="value">+1,006</div><div class="hint">周榜 · 2026-12-01</div></div>
+      <div class="metric"><div class="label">&lt;/&gt; 语言</div><div class="value sm">TypeScript</div></div>
+      <div class="metric"><div class="label">⑂ FORKS</div><div class="value">4,838</div></div>
+    </div>
+    <div class="body-grid">
+      <div class="panel soft">
+        <h3>它能做什么</h3>
+        <ul>
+          <li>让 AI 控制一台正在运行的 Chrome：打开网址、截图、查看网络请求和控制台信息（含带源码映射的堆栈）。</li>
+          <li>记录性能追踪，并整理成可执行的改进建议。也可以用自带 skill 查无障碍问题、Cookie 和登录状态、最大内容绘制（LCP）、内存泄漏等。</li>
+          <li>作为 MCP 服务接入 Cursor、Claude、Antigravity、Copilot 等；也可以安装命令行，不经过 MCP 直接操作浏览器。</li>
+          <li>Claude Code、Codex、Gemini CLI 等可用插件方式一次装上 MCP 和全部 skill。配置示例是用 npx 启动 <code>chrome-devtools-mcp@latest</code>。</li>
+        </ul>
+      </div>
+      <div class="right-stack">
+        <div class="panel dark">
+          <h3>最突出的点</h3>
+          <div class="hl-title">让 AI 看到浏览器里真实发生了什么，再谈修法和性能</div>
+          <p>只看代码，不容易知道页面慢在哪、控制台报了什么。这是 Chrome 官方把开发者工具交给 AI 用的入口。第五期让位过，本周仍在周榜；它和第三期的 agent-browser 不是同一个软件：一个侧重调试和性能，一个侧重按编号点页面。</p>
+        </div>
+        <div class="panel">
+          <h3>适合谁用</h3>
+          <p>在做网页或网站，想让 AI 帮你看报错、检查加载速度的人。需要本机有 Node 的长期支持版（LTS）、npm，以及较新的 Chrome。不会写代码也可以：让 AI 按官方「第一句提示词」先检查一个公开页面的性能，看它能否打开浏览器并给出说明。</p>
+        </div>
+      </div>
+    </div>
+    <div class="cons-panel">
+      <h3>缺点与应对</h3>
+      <ol>
+        <li><strong>缺点1：浏览器里的内容会对 AI 工具可见。</strong>README 写明：它会让 MCP 客户端检查、调试和修改浏览器或开发者工具里的数据。
+          <span class="fix">应对：不要在这台被接管的 Chrome 里打开网银、邮箱或含验证码、隐私数据的页面。先用公开的测试页跑通。</span></li>
+        <li><strong>缺点2：默认会向 Google 发送使用统计；性能工具还可能向 CrUX 接口查询真实用户数据。</strong>统计默认开启，可用参数或环境变量关闭。
+          <span class="fix">应对：启动时加上 <code>--no-usage-statistics</code>；不需要实地数据时加上 <code>--no-performance-crux</code>。这两项和 Chrome 浏览器自己的统计是分开的，关掉浏览器统计不会自动关掉这里的统计。</span></li>
+        <li><strong>缺点3：官方只保证支持 Google Chrome 和 Chrome for Testing。</strong>其他基于 Chromium 的浏览器或许能用，但不保证行为一致。
+          <span class="fix">应对：按 README 使用官方支持的 Chrome。skill 要和 MCP 或命令行的版本一起更新，旧 skill 可能还在教已经改过的参数。</span></li>
+      </ol>
+    </div>
+    <div class="extend">
+      <!--SLOT:scenes-->
+      <details open>
+        <summary>技术含金量</summary>
+        <div class="inner">
+          <p>它把 Chrome DevTools 的能力通过 MCP 和命令行暴露给 AI：自动化部分使用 Puppeteer，并会等待操作结果，减少「点了但页面还没准备好」。附带的 skill 把常见诊断（无障碍、Cookie、LCP、内存泄漏）写成可重复的步骤，比只说「帮我看看这个网站」更可核对。</p>
+          <p>由 ChromeDevTools 组织维护，最新版 v1.14.0（发行标签 chrome-devtools-mcp-v1.14.0）。未解决的 issue 约 110 个，2026-11-30 仍有推送。需要 Node LTS 和较新的 Chrome。</p>
+        </div>
+      </details>
+      <details open>
+        <summary>技术关联</summary>
+        <div class="inner">
+          <p><strong>① 热门技术取舍：</strong>主要想让 AI 按步骤点击、填写，验证一条流程能否走通：用第三期的 agent-browser。主要想查性能、网络请求和控制台报错：用 chrome-devtools-mcp。两者可以一起装，先装这一个就能开始做性能检查。不要在被接管的浏览器里处理登录后的私人数据。</p>
+          <!--SLOT:mine-->
+        </div>
+      </details>
+      <details>
+        <summary>上榜原因 · 许可证与维护风险</summary>
+        <div class="inner">
+          <p><strong>上榜依据：</strong>GitHub Trending 周榜本周 +1,006（2026-12-01 抓取）。星数约 6.0 万，由 Chrome 官方维护，和第三期 agent-browser 定位不同，故本期收入。</p>
+          <div class="risk"><strong>风险：</strong>Apache-2.0，对商业使用也比较常见。官方维护，更新正常（抓取时最新版 v1.14.0）。未解决的 issue 约 110 个。默认开启使用统计，性能分析可能访问 CrUX。浏览器内容会对 MCP 客户端可见，测试时要用公开页面。</div>
+        </div>
+      </details>
+    </div>
+<!--KIT-->
+  </article>

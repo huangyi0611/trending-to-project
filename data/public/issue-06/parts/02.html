@@ -1,0 +1,83 @@
+  <article class="project" id="p02">
+    <div class="rank">#02</div>
+    <section class="identity">
+      <div class="tags">
+        <span class="pill">网页抓取</span>
+        <span class="pill">Markdown</span>
+        <span class="pill">数据</span>
+      </div>
+      <div class="identity-row">
+        <div class="avatar">🔥</div>
+        <div>
+          <h2 class="pname">Firecrawl</h2>
+          <p class="pdesc">GitHub 上的开源项目。把网页收成干净的 Markdown 或结构化数据，给 AI 使用。可以搜、抓单页、整站爬取、列出网站地图。本机可跑 Firecrawl Local；需要搜索、Alexandria 资料库或自动浏览时，再用 Firecrawl Cloud。官方还提供每月 1,000 次的 Keyless 免费额度，不必先注册。</p>
+          <p class="prepo"><a href="https://github.com/firecrawl/firecrawl" target="_blank" rel="noopener">firecrawl/firecrawl</a></p>
+          <span class="license">开源协议 AGPL-3.0（SDK 等为 MIT）</span>
+        </div>
+      </div>
+    </section>
+    <div class="metrics">
+      <div class="metric"><div class="label">★ STAR</div><div class="value">213,825</div></div>
+      <div class="metric"><div class="label">↗ 今日新增</div><div class="value">+794</div><div class="hint">日榜 · 2026-12-01</div></div>
+      <div class="metric"><div class="label">&lt;/&gt; 语言</div><div class="value sm">TypeScript</div></div>
+      <div class="metric"><div class="label">⑂ FORKS</div><div class="value">11,373</div></div>
+    </div>
+    <div class="body-grid">
+      <div class="panel soft">
+        <h3>它能做什么</h3>
+        <ul>
+          <li>把一个网址收成干净 Markdown、HTML、链接列表；云端还可以要结构化 JSON、摘要和截图。</li>
+          <li>按站点做 crawl（整站爬取）或 map（列出网址），也可以一次抓一批页面。本机还能解析 PDF 和办公文档。</li>
+          <li>云端提供 Search、Interact（在页面上点击和浏览）、Agent（你描述要找什么，它自己去搜和打开页面），以及 Alexandria（从公司公告、法院意见、论文等原始资料源取数）。</li>
+          <li>可用命令行、SDK 或 MCP 接到 AI 工具。Firecrawl Local 用 <code>firecrawl-local init</code> 可写入 Claude Code、Cursor、Gemini CLI、Codex 等的配置（会先备份原文件）。</li>
+        </ul>
+      </div>
+      <div class="right-stack">
+        <div class="panel dark">
+          <h3>最突出的点</h3>
+          <div class="hl-title">先给 AI 一份干净文稿，少把广告和菜单一起喂进去</div>
+          <p>网页原文又长又乱，模型会浪费字数，还容易读偏。Firecrawl 专门做「收成干净文稿」。不会装本机环境时，官方 Keyless 或一条 npx 命令就能先试一页；想留在自己电脑上，再用 Firecrawl Local。</p>
+        </div>
+        <div class="panel">
+          <h3>适合谁用</h3>
+          <p>需要让 AI 读网页、做资料调研、把公开页面收进知识库的人。先用 Keyless 或命令行抓一页即可上手；要本机长期跑，再装 Firecrawl Local（需要 Rust 和 C 编译器）。</p>
+        </div>
+      </div>
+    </div>
+    <div class="cons-panel">
+      <h3>缺点与应对</h3>
+      <ol>
+        <li><strong>缺点1：本机版和云端版能力不一样。</strong>Search、Interact、Agent、Alexandria 主要在云端；本机默认在本地抓不下的页面时，还可能回退到云端。
+          <span class="fix">应对：先看 README 里的「What runs where」表。只想留在本机，按文档设置关闭云端回退。密钥只放本机配置，不要写进代码或贴到聊天里。</span></li>
+        <li><strong>缺点2：主体许可证是 AGPL-3.0。</strong>自己改过再作为网络服务提供给外人时，通常要公开相应源码。SDK 和部分界面组件是 MIT，两套规则不要混用。
+          <span class="fix">应对：只当自己用的抓取工具，风险较小；若要改源码并对外提供服务，先请人看过许可证。商业使用以仓库说明为准。</span></li>
+        <li><strong>缺点3：抓取必须遵守网站规则。</strong>README 写明：用户有责任遵守网站的隐私政策和使用条款；默认会遵守 robots.txt。
+          <span class="fix">应对：不要去抓明确禁止的内容，也不要抓需要登录的私人页面后到处传播。重要结论要点开原文核对。</span></li>
+      </ol>
+    </div>
+    <div class="extend">
+      <!--SLOT:scenes-->
+      <details open>
+        <summary>技术含金量</summary>
+        <div class="inner">
+          <p>它把「打开网页 → 处理动态内容 → 输出干净文稿」收成一套接口，并分清本机和云端各做什么。本机版从 crates.io 安装，用你电脑上已有的 Chrome 或 Chromium 渲染需要 JavaScript 的页面；没有浏览器时，静态页仍可抓，需要浏览器的页面会给出警告。</p>
+          <p>完整自建服务器还要 Docker、Redis、PostgreSQL 和浏览器服务，对个人来说偏重。多数人用 Local 或 Cloud 就够。最新版 v2.11.0。未解决的 issue 约 850 个，仓库当天仍在更新，体量大、讨论也多。</p>
+        </div>
+      </details>
+      <details open>
+        <summary>技术关联</summary>
+        <div class="inner">
+          <p><strong>① 热门技术取舍：</strong>只想听社区近 30 天在讨论什么：用第五期的 last30days。只要把指定网页收成干净文稿：用 Firecrawl。两者可以叠加，先装这一个就能开始收资料。和本期的 obsidian-skills 也能接：抓下来的 Markdown 再写进笔记库。和第三期的 agent-browser 不是同一个软件：一个负责收文稿，一个负责按编号点页面。</p>
+          <!--SLOT:mine-->
+        </div>
+      </details>
+      <details>
+        <summary>上榜原因 · 许可证与维护风险</summary>
+        <div class="inner">
+          <p><strong>上榜依据：</strong>GitHub Trending 日榜今日 +794（2026-12-01 抓取）。星数约 21.4 万，当天就能用 Keyless 或命令行抓出第一页，对独立开发者做调研和知识库很直接。</p>
+          <div class="risk"><strong>风险：</strong>主体 AGPL-3.0，SDK 等为 MIT，对外提供改过的网络服务时要特别留意。由 Firecrawl 团队维护，更新快（抓取时最新版 v2.11.0，当天仍有推送）。未解决的 issue 约 850 个，数量偏多，使用中遇到问题要自己在 issue 列表里查一下。云端调用会把网址和页面内容发给服务方，不需要时就用本机并关闭云端回退。</div>
+        </div>
+      </details>
+    </div>
+<!--KIT-->
+  </article>

@@ -1,0 +1,83 @@
+  <article class="project" id="p05">
+    <div class="rank">#05</div>
+    <section class="identity">
+      <div class="tags">
+        <span class="pill">本地剪辑</span>
+        <span class="pill">FFmpeg</span>
+        <span class="pill">Agent Skill</span>
+      </div>
+      <div class="identity-row">
+        <div class="avatar">🎬</div>
+        <div>
+          <h2 class="pname">ffmpeg-skill</h2>
+          <p class="pdesc">GitHub 上的开源项目。给编程用的 AI 配一套本地视频工具：用 FFmpeg 做剪切、字幕、画幅、响度、平台导出等，并且在完成后检查结果。素材留在你的电脑上，不走云端，也不需要 API key。README 写明提供 41 个工具，并带一份机器可读的约定和 MCP 服务。</p>
+          <p class="prepo"><a href="https://github.com/kajisho5/ffmpeg-skill" target="_blank" rel="noopener">kajisho5/ffmpeg-skill</a></p>
+          <span class="license">开源协议 MIT</span>
+        </div>
+      </div>
+    </section>
+    <div class="metrics">
+      <div class="metric"><div class="label">★ STAR</div><div class="value">13,059</div></div>
+      <div class="metric"><div class="label">↗ 本月新增</div><div class="value">+8,776</div><div class="hint">月榜 · 2026-12-01</div></div>
+      <div class="metric"><div class="label">&lt;/&gt; 语言</div><div class="value sm">Python</div></div>
+      <div class="metric"><div class="label">⑂ FORKS</div><div class="value">1,039</div></div>
+    </div>
+    <div class="body-grid">
+      <div class="panel soft">
+        <h3>它能做什么</h3>
+        <ul>
+          <li>让 AI 按固定流程处理视频：先探测文件真实信息，再按带名字的参数剪切或调整，最后检查时长、尺寸和音频是否符合目标。</li>
+          <li>常见能力包括：按时间段裁剪、改成 9:16 竖版、加字幕、去静音、统一响度、按 TikTok / Reels / Shorts 等模板导出，并生成一份本地 HTML 审查页。</li>
+          <li>一条命令 <code>npx ffmpeg-skill setup</code> 可为它能找到的 AI 工具安装 skill，必要时再帮你装 FFmpeg，最后跑 doctor 做检查。</li>
+          <li>可选的本地语音转写（例如 faster-whisper）只在本机进行，音频不外传。不装转写引擎时，其他剪辑功能仍可用。</li>
+        </ul>
+      </div>
+      <div class="right-stack">
+        <div class="panel dark">
+          <h3>最突出的点</h3>
+          <div class="hl-title">先量后剪，再检查，素材不用上传</div>
+          <p>让 AI「直接写一条 FFmpeg 命令」很容易猜错帧率、选错编码，还没打开成品就说做完了。这个 skill 要求先探测真实文件，再用带参数的工具，并在写完后检查。全部在本机运行，适合不想把原片传到云上的人。</p>
+        </div>
+        <div class="panel">
+          <h3>适合谁用</h3>
+          <p>有访谈、录屏、口播等素材，想让 AI 在自己电脑上剪成短视频的人。需要先能运行 Node 和 Python，并装好功能比较完整的 FFmpeg。只想用现成桌面软件点几下，可以继续用第五期介绍的 AutoClip。</p>
+        </div>
+      </div>
+    </div>
+    <div class="cons-panel">
+      <h3>缺点与应对</h3>
+      <ol>
+        <li><strong>缺点1：对 FFmpeg 的组件要求比较细。</strong>需要 FFmpeg 6.1 或更新，并且带齐字幕、响度、防抖等滤镜。Homebrew 的普通安装包可能缺其中几项，doctor 会报不全。
+          <span class="fix">应对：先跑 <code>npx ffmpeg-skill doctor</code>。macOS 可按 README 考虑 <code>brew install ffmpeg-full</code>。看 doctor 的分工具结果，不要只看总的 ok。</span></li>
+        <li><strong>缺点2：41 个工具里，只有 12 个核心工具承诺在 5.0 之前保持稳定，其余标为 beta。</strong>次要工具的参数以后可能改名或去掉。
+          <span class="fix">应对：常用剪切、画幅、导出等先走核心工具。要把流程写进自己的项目时，钉住带版本号的发行版，不要跟随 main 分支。</span></li>
+        <li><strong>缺点3：它和第五期的 AutoClip 不是同一个软件。</strong>这个 skill 面向「让编程 AI 调用一组本地工具」；AutoClip 是带桌面界面的剪辑软件，定位不同。
+          <span class="fix">应对：更习惯图形界面，就用 AutoClip 桌面版。已经在用 Cursor 或 Claude Code，并希望素材完全留在本机、按平台模板导出，再用 ffmpeg-skill。</span></li>
+      </ol>
+    </div>
+    <div class="extend">
+      <!--SLOT:scenes-->
+      <details open>
+        <summary>技术含金量</summary>
+        <div class="inner">
+          <p>它给每个工具准备了机器可读的约定（作者称为 SPEC）：参数、输出和需要哪些 FFmpeg 组件都写清楚，MCP 接口也从同一份约定生成，避免「文档里的参数」和「真正能用的参数」对不上。工具通过参数构造命令，不接受调用者直接塞进一段滤镜字符串，也不经 shell 拼接，减少误操作。</p>
+          <p>默认会保护源文件：输出路径如果指向已声明的输入，会被拒绝；覆盖已有输出需要明确的覆盖参数。最新版 v4.38.0。未解决的 issue 约 17 个，仓库当天仍有推送。Python 3.10 已标为弃用，5.0.0 将要求 3.11 或更新。</p>
+        </div>
+      </details>
+      <details open>
+        <summary>技术关联</summary>
+        <div class="inner">
+          <p><strong>① 热门技术取舍：</strong>想要带窗口的桌面剪辑软件：用第五期的 AutoClip。想让编程 AI 在本机按规范调用 FFmpeg，并且检查成品：用 ffmpeg-skill。两者可以并存，先选一个与你工作方式更接近的即可。第一期的 hyperframes 更偏「用 HTML 做出视频」，和「处理你已经拍好的素材」不是同一条路。</p>
+          <!--SLOT:mine-->
+        </div>
+      </details>
+      <details>
+        <summary>上榜原因 · 许可证与维护风险</summary>
+        <div class="inner">
+          <p><strong>上榜依据：</strong>GitHub Trending 月榜本月 +8,776，同时出现在周榜（2026-12-01 抓取；周榜新增未在页面上单独解析到数字，故只写月榜）。星数约 1.3 万，本机运行、不用密钥，对要发短视频的独立开发者很实用。</p>
+          <div class="risk"><strong>风险：</strong>MIT，很宽松。作者 kajisho5 维护，更新快（抓取时最新版 v4.38.0，当天仍有推送）。未解决的 issue 约 17 个。FFmpeg 组件是否齐全取决于你怎么安装；Homebrew 普通包可能缺滤镜。核心工具与 beta 工具的稳定承诺不同，写进固定流程时请钉版本。</div>
+        </div>
+      </details>
+    </div>
+<!--KIT-->
+  </article>

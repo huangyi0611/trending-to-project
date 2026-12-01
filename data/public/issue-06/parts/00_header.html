@@ -1,0 +1,52 @@
+  <body>
+<div class="page">
+
+  <header class="issue-header">
+    <div>
+      <h1>GitHub 热榜拆解 / 第六期<span class="branch-tag">个人项目适配与技术精进</span><span class="branch-tag plus-tag">复制给 AI · 公开版</span></h1>
+      <div class="date">2026年12月1日 · 北京时间</div>
+      <p class="issue-meta">
+        怎么选的：从 GitHub Trending 日榜、周榜、月榜里挑（2026-12-01 上午约 10:30 抓取，北京时间），避开第一到五期推过的仓库，再去掉和独立开发关系不大的（红队攻击包、交易策略、手表表盘解锁、底层推理组件、下载器）。已经讲过、功能接近的（hallmark、t3code、superpowers、DeepTutor、impeccable、security-audit-skill、claude-mem 等）不再重复。chrome-devtools-mcp 第五期因和 agent-browser 接近而让位，本周仍在周榜；它更侧重性能分析和调试，和「按编号点页面」不是同一件事，所以本期收入。本期主线是「先把本机笔记交给 AI 用对，再把网页读成干净文稿」：用官方的 Obsidian skill 管笔记库，用 Firecrawl 把网页收成 Markdown；另外还有 Cursor 官方插件库、把 Agent 接到应用界面的协议、本机视频剪辑、Chrome 开发者工具，以及把表格编辑器嵌进自己产品的 SDK。
+      </p>
+      <div class="hint-line">选中或点按蓝色词条可看释义</div>
+    </div>
+  </header>
+
+
+  <section class="toolmap" id="toolmap" aria-label="独立开发者 GitHub 工具地图">
+    <div class="toolmap-hd">
+      <div>
+        <h2>独立开发者 GitHub 工具地图</h2>
+        <p class="sub">做一个产品，从想法到发布分 8 步。每个开源项目放在它负责的那一步：黑色是本期（点了跳到卡片），浅灰是往期（点了去 GitHub）。</p>
+      </div>
+    </div>
+    <div class="steps3">
+      <span><b>1</b>看地图：找到你卡在哪一步</span>
+      <span><b>2</b>看难度星：挑一个今天能装上的</span>
+      <span><b>3</b>复制提示词：交给 AI 带你做</span>
+    </div>
+    <div class="flow" id="flow"></div>
+    <div class="map-legend">
+      <span><i style="background:#c45c26"></i>本期最推荐</span>
+      <span><i style="background:#111"></i>本期项目 · 星数=上手难度</span>
+      <span><i style="background:#dcdce0"></i>往期项目（标期号）</span>
+    </div>
+    <div class="map-advice" id="map-advice">
+      <strong>非程序员三步上手：</strong>① 先装 <a href="#p01">obsidian-skills</a>（2 星，约 10–20 分钟）。如果你已经在用或准备用 Obsidian，按官方方式把它装进 Cursor 或其他 AI 工具，让 AI 帮你改一篇笔记。② 再试用 <a href="#p02">Firecrawl</a>：用官方的 Keyless 额度或一条 npx 命令先抓一页，看看干净文稿长什么样（2 星，约 10–20 分钟）。③ 要发短视频，用 <a href="#p05">ffmpeg-skill</a> 的 setup（2 星，约 15–25 分钟）在本机剪，素材不用上传。<a href="#p07">Univer</a> 和 <a href="#p04">AG-UI</a> 等你要把能力嵌进产品时再装；<a href="#p06">chrome-devtools-mcp</a> 适合查网页性能和报错；<a href="#p03">cursor/plugins</a> 适合已经在用 Cursor 的人，先装一个官方插件试试。
+    </div>
+  </section>
+
+  <nav class="toc">
+    <h2>本期目录 · 共 7 项</h2>
+    <ol>
+      <li><a href="#toolmap">独立开发者 GitHub 工具地图</a></li>
+      <li><a href="#p01">obsidian-skills</a><span class="rec-tag">本期最推荐</span><span class="diff-mini" title="上手难度">★★</span><span class="time-mini">约 10–20 分钟</span></li>
+      <li><a href="#p02">Firecrawl</a><span class="diff-mini" title="上手难度">★★</span><span class="time-mini">约 10–20 分钟</span></li>
+      <li><a href="#p03">cursor/plugins</a><span class="diff-mini" title="上手难度">★★</span><span class="time-mini">约 10 分钟</span></li>
+      <li><a href="#p04">AG-UI</a><span class="diff-mini" title="上手难度">★★★</span><span class="time-mini">约 30–60 分钟</span></li>
+      <li><a href="#p05">ffmpeg-skill</a><span class="diff-mini" title="上手难度">★★</span><span class="time-mini">约 15–25 分钟</span></li>
+      <li><a href="#p06">chrome-devtools-mcp</a><span class="diff-mini" title="上手难度">★★</span><span class="time-mini">约 10–15 分钟</span></li>
+      <li><a href="#p07">Univer</a><span class="diff-mini" title="上手难度">★★★</span><span class="time-mini">约 30–45 分钟</span></li>
+    </ol>
+  </nav>
+  <!--SLOT:connect-->
