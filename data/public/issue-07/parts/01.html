@@ -1,0 +1,84 @@
+  <article class="project featured" id="p01">
+    <div class="rank">#01</div>
+    <div class="rec-banner">★ 本期最推荐</div>
+    <section class="identity">
+      <div class="tags">
+        <span class="pill">生成式界面</span>
+        <span class="pill">iOS 原生界面</span>
+        <span class="pill">前端</span>
+      </div>
+      <div class="identity-row">
+        <div class="avatar">🧩</div>
+        <div>
+          <h2 class="pname">OpenUI</h2>
+          <p class="pdesc">GitHub 上的开源项目。让 AI 的回复直接变成可以点、可以填的界面：表格、图表、表单、卡片。你先登记允许使用的组件，AI 用一种叫 OpenUI Lang 的简洁写法来描述界面，页面一边接收一边画出来。同一份描述可以画在 React、Vue、Svelte、Angular 网页上，也能画在 Swift 界面框架（iOS）和 Jetpack Compose（Android）里，还能变成 Slack、Teams 等聊天软件里的交互卡片。</p>
+          <p class="prepo"><a href="https://github.com/thesysdev/openui" target="_blank" rel="noopener">thesysdev/openui</a></p>
+          <span class="license">开源协议 MIT</span>
+        </div>
+      </div>
+    </section>
+    <div class="metrics">
+      <div class="metric"><div class="label">★ STAR</div><div class="value">22,463</div></div>
+      <div class="metric"><div class="label">↗ 本周新增</div><div class="value">+5,893</div><div class="hint">周榜 · 2026-12-11</div></div>
+      <div class="metric"><div class="label">&lt;/&gt; 语言</div><div class="value sm">TypeScript</div></div>
+      <div class="metric"><div class="label">⑂ FORKS</div><div class="value">1,747</div></div>
+    </div>
+    <div class="body-grid">
+      <div class="panel soft">
+        <h3>它能做什么</h3>
+        <ul>
+          <li>把你允许的组件列成一份清单，再由这份清单自动生成给模型的说明。模型只能用清单里的组件，画不出你没登记的东西。</li>
+          <li>用 OpenUI Lang 描述界面。README 的测试里，它比两种用 JSON 描述界面的写法少用约一半以上的 token（模型计费和阅读的字数单位），最多少 67%。</li>
+          <li>一条命令 <code>npx @openuidev/cli@latest create --name genui-chat-app</code> 生成一个带流式显示的示例聊天应用。生成项目本身不需要账号和密钥。</li>
+          <li>Swift 界面框架包在 2026-12-07 发布首个版本 1.3.0，可以在 iOS 和 macOS 应用里原生画出模型写的界面。另有 Agent Skill，帮编程 AI 搭建和调试这类应用。</li>
+        </ul>
+      </div>
+      <div class="right-stack">
+        <div class="panel dark">
+          <h3>最突出的点</h3>
+          <div class="hl-title">AI 回答从一段文字，变成一块能点的界面</div>
+          <p>常见的 AI 助手只会回文字。OpenUI 让 AI 按你的组件库拼出表格、图表和表单，用户可以直接在里面操作。组件由你定，所以风格不会跑偏；写法比 JSON 短，显示更快，也更省钱。对做 iOS 应用的人来说，它已经有 iOS 原生版本，这一点很少见。</p>
+        </div>
+        <div class="panel">
+          <h3>适合谁用</h3>
+          <p>想在自己的产品里加一个「会画界面的 AI 助手」的开发者，尤其是做网页或 iOS 应用的人。不会写代码的人，可以先打开官网的 Playground（在线试用页），看看 AI 怎样一边回答一边画出界面。</p>
+        </div>
+      </div>
+    </div>
+    <div class="cons-panel">
+      <h3>缺点与应对</h3>
+      <ol>
+        <li><strong>缺点1：iOS 原生版本要求很高，而且刚发布。</strong>Swift 界面框架包的说明写明需要 iOS 17+、macOS 14+，以及 Swift 6.4（Xcode 27+）。1.3.0 是 2026-12-07 的首个版本，还没有主题和排版辅助。
+          <span class="fix">应对：先确认自己的 Xcode 版本。版本不够时，先在网页示例里理解它的思路，等工具链升级后再试 iOS。正式应用接入前，先在单独的分支里试验。</span></li>
+        <li><strong>缺点2：要先设计好组件库，前期有准备成本。</strong>AI 只能用你登记的组件，组件太少，界面会单调；组件太多，说明会变长。
+          <span class="fix">应对：从官方自带的组件库开始，挑两三个场景（例如列表、图表、表单）试效果，再逐步换成自己的组件。</span></li>
+        <li><strong>缺点3：真正跑起来要接一个模型，命令行工具默认会统计使用情况。</strong>生成示例不需要密钥，但要让 AI 回答，就得配置模型服务的密钥。CLI 说明里写了可以用 <code>--no-telemetry</code> 关闭统计。
+          <span class="fix">应对：密钥只放在本机的 <code>.env</code> 文件里，不要写进代码或贴到聊天里。在意统计的话，运行命令时加上关闭选项。</span></li>
+      </ol>
+    </div>
+    <div class="extend">
+      <!--SLOT:scenes-->
+      <details open>
+        <summary>技术含金量</summary>
+        <div class="inner">
+          <p>核心是一套和框架无关的解析层 <code>@openuidev/lang-core</code>：负责解析 OpenUI Lang、从组件库生成提示、处理流式输出。各平台的渲染器都建立在它上面，Swift 界面框架版的解析器就是它的移植。组件的参数用 Zod（一种描述数据格式的库）提前定义，模型输出不符合格式时容易发现。</p>
+          <p>仓库按包拆分，发布频繁：近期发布包括 <code>@openuidev/server@0.9.0</code>（2026-12-11 凌晨，北京时间）。仓库 README 的使用者名单里有 Productboard 等团队。未解决的 issue 约 100 个，另有约 146 个待处理的 PR。</p>
+        </div>
+      </details>
+      <details open>
+        <summary>技术关联</summary>
+        <div class="inner">
+          <p><strong>① 热门技术取舍：</strong>想先定下产品的视觉风格：用本期的 awesome-design-md。想让 AI 在对话里直接画出可交互的界面：用 OpenUI。两者可以配合：先用 DESIGN.md 定好组件该长什么样，再让 OpenUI 按这些组件画。第六期的 AG-UI 是把 Agent 接到界面的通信协议，OpenUI 负责界面本身怎么描述和渲染，两者关注的层次不同，也可以一起用。</p>
+          <!--SLOT:mine-->
+        </div>
+      </details>
+      <details>
+        <summary>上榜原因 · 许可证与维护风险</summary>
+        <div class="inner">
+          <p><strong>上榜依据：</strong>GitHub Trending 周榜排第 1，本周 +5,893（2026-12-11 抓取）。星数约 2.2 万，MIT 许可，有 Swift 界面框架渲染器，和独立开发者做产品界面直接相关，所以选作本期最推荐。</p>
+          <div class="risk"><strong>风险：</strong>MIT，很宽松。由 Thesys 团队维护，更新很频繁，包的版本号各不相同，升级时要看对应包的更新记录。Swift 界面框架版要求 Xcode 27+，门槛高。README 特别声明：OpenUI 没有任何官方加密货币，打着这个名字的代币与项目无关。</div>
+        </div>
+      </details>
+    </div>
+<!--KIT-->
+  </article>

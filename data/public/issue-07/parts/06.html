@@ -1,0 +1,84 @@
+  <article class="project" id="p06">
+    <div class="rank">#06</div>
+    <section class="identity">
+      <div class="tags">
+        <span class="pill">桌面 AI 同事</span>
+        <span class="pill">审批控制</span>
+        <span class="pill">local-first</span>
+      </div>
+      <div class="identity-row">
+        <div class="avatar">🧑‍💻</div>
+        <div>
+          <h2 class="pname">OpenWorker</h2>
+          <p class="pdesc">GitHub 上的开源项目。一个在你电脑上运行的 AI 同事：帮你调研、写文档、审查代码，也能连接 GitHub、Slack、邮箱、日历等工具去办事。它会在执行动作前请你批准，并记录每一步是谁批准的。另有一套 harness SDK（开发工具包），可以把同样的 Agent 能力装进你自己的应用。仓库在吴恩达（Andrew Ng）的账号下。</p>
+          <p class="prepo"><a href="https://github.com/andrewyng/openworker" target="_blank" rel="noopener">andrewyng/openworker</a></p>
+          <span class="license">开源协议 MIT</span>
+        </div>
+      </div>
+    </section>
+    <div class="metrics">
+      <div class="metric"><div class="label">★ STAR</div><div class="value">22,928</div></div>
+      <div class="metric"><div class="label">↗ 本周新增</div><div class="value">+2,909</div><div class="hint">周榜 · 2026-12-11</div></div>
+      <div class="metric"><div class="label">&lt;/&gt; 语言</div><div class="value sm">Python</div></div>
+      <div class="metric"><div class="label">⑂ FORKS</div><div class="value">3,376</div></div>
+    </div>
+    <div class="body-grid">
+      <div class="panel soft">
+        <h3>它能做什么</h3>
+        <ul>
+          <li>把笔记、文件和调研材料整理成简报、文档、表格和报告。</li>
+          <li>审查安全风险：扫描代码和依赖，检查云配置。它提出的代码修复会先重新扫描，再交给你批准。</li>
+          <li>定时做重复工作，比如每天早上的简报、每周报告，并留下记录供你查看。</li>
+          <li>自带模型：可以连接 OpenAI、Anthropic、Gemini 等云端模型，也可以用 Ollama、LM Studio 等本地模型。</li>
+          <li>审批分几层：危险且不可撤回的操作永远要人来决定；普通操作默认要批准，之后可以逐步放宽成固定规则，随时可以收回。</li>
+        </ul>
+      </div>
+      <div class="right-stack">
+        <div class="panel dark">
+          <h3>最突出的点</h3>
+          <div class="hl-title">AI 每做一步，都说得清是谁批准的</div>
+          <p>让 AI 替你操作电脑，最担心它擅自删改或发送。OpenWorker 默认先请示，危险操作始终由人决定；每一次调用工具都会记下是自动批准、你批准，还是被拒绝。README 还说明，AI 不能给自己加权限，提示词也无法绕过这些关卡。</p>
+        </div>
+        <div class="panel">
+          <h3>适合谁用</h3>
+          <p>想让 AI 帮忙整理资料、写简报、处理日常事务，又希望每一步可控的人，包括非程序员。macOS（Apple 芯片，macOS 12+）和 Windows 有安装包。开发者还可以用它的 SDK，给自己的应用加 Agent 能力。</p>
+        </div>
+      </div>
+    </div>
+    <div class="cons-panel">
+      <h3>缺点与应对</h3>
+      <ol>
+        <li><strong>缺点1：桌面应用还处于公开测试阶段。</strong>README 写明是 open beta。Windows 安装包尚未签名，安装时系统会弹出 SmartScreen 警告。
+          <span class="fix">应对：从官方下载地址安装。先在一个只放练习文件的文件夹里试用，熟悉审批提示后再交给它正式资料。</span></li>
+        <li><strong>缺点2：需要自己准备模型。</strong>要填一个云端模型的密钥，或者在本机运行 Ollama 等本地模型。
+          <span class="fix">应对：密钥在应用的设置里填写，由应用保存在本机。不要把密钥贴进对话。</span></li>
+        <li><strong>缺点3：从源码运行门槛较高。</strong>需要 Python 3.10+、Node 20+，桌面外壳还需要 Rust 工具链。
+          <span class="fix">应对：普通使用直接下载安装包。只有想改代码或用 SDK 开发时，才需要准备这些环境。</span></li>
+      </ol>
+    </div>
+    <div class="extend">
+      <!--SLOT:scenes-->
+      <details open>
+        <summary>技术含金量</summary>
+        <div class="inner">
+          <p>桌面应用的引擎用 Python 写，基于同一个账号下的 aisuite（统一多家模型接口的 Python 库）。给开发者的 SDK 则用 Rust 引擎，可以嵌入桌面或网页应用。会话里的命令和文件操作可以放进 NVIDIA OpenShell 沙箱：每个 Agent 一个 Linux 容器，里面只有本次会话的文件夹，没有密钥，网络也只放行允许的地址。</p>
+          <p>最新的应用版本 v0.3.1 发布于 2026-10-05（北京时间），最近一次推送在 2026-12-10。未解决的 issue 约 229 个，另有约 263 个待处理的 PR。</p>
+        </div>
+      </details>
+      <details open>
+        <summary>技术关联</summary>
+        <div class="inner">
+          <p><strong>① 热门技术取舍：</strong>想让 AI 按步骤写代码、先问清需求：用第二期的 superpowers。想要一个带审批和记录的桌面 AI 同事，处理调研、文档和日常事务：用 OpenWorker。本期的 Orca 专门管理多个编程 AI，OpenWorker 面向更广的办公任务，两者用途不同。</p>
+          <!--SLOT:mine-->
+        </div>
+      </details>
+      <details>
+        <summary>上榜原因 · 许可证与维护风险</summary>
+        <div class="inner">
+          <p><strong>上榜依据：</strong>GitHub Trending 周榜本周 +2,909（2026-12-11 抓取）。星数约 2.3 万，MIT 许可，有现成安装包，审批设计对担心 AI 乱操作的人很有参考价值。</p>
+          <div class="risk"><strong>风险：</strong>MIT。公开测试阶段，功能和界面可能变化。连接邮箱、日历等账号时，要看清授权范围。README 说明应用本身在本机运行，只有连接第三方工具时的登录授权会经过一个小型云服务。</div>
+        </div>
+      </details>
+    </div>
+<!--KIT-->
+  </article>

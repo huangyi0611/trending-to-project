@@ -1,0 +1,109 @@
+{
+  "issue": "07",
+  "title": "GitHub 热榜拆解 · 个人项目适配与技术精进 / 第七期 · 2026年12月11日",
+  "date": "2026-12-11",
+  "summary": "让 AI 直接交出可交互的界面，再用一份设计说明管住风格。另外还有会归纳的 Agent 记忆、同时管多个编程 AI 的桌面应用、能讲故事的交互图、自带审批的桌面 AI 同事，以及提交前扫描密钥的工具。",
+  "lead": "thesysdev/openui",
+  "projects": [
+    "OpenUI",
+    "awesome-design-md",
+    "Hindsight",
+    "Orca",
+    "Archify",
+    "OpenWorker",
+    "Infisical"
+  ],
+  "kit_note_suffix": "前置条件来自仓库 README（2026-12-11 读取）；难度和耗时是估计。",
+  "kit_labels": {
+    "mine_title": "① 给你的项目用",
+    "mine_sub_public": "连接你的项目后生成",
+    "generic_title": "② 通用版",
+    "generic_sub": "谁都能用"
+  },
+  "cards": {
+    "p01": {
+      "stars": 3,
+      "time": "约 20–40 分钟（生成示例应用并看到第一块 AI 画出的界面）；接入 iOS 应用会再花时间",
+      "prereq": "需要 Node.js：仓库 package.json 写明 ^20.19.0 或 >=22.12.0。生成示例：<code>npx @openuidev/cli@latest create --name genui-chat-app</code>。CLI 说明写明生成项目不需要账号和密钥；要让 AI 真正回答，之后需要配置模型服务的密钥。示例默认用 Next.js。Swift 界面框架包用 Swift Package Manager 添加，地址 https://github.com/thesysdev/openui，从 1.3.0 起；要求 iOS 17+、macOS 14+、Swift 6.4（Xcode 27+）。",
+      "note": "有一点前端基础时，示例较快跑通；换成自己的组件库、接进正式产品，会多花时间。",
+      "generic": "我想看看 AI 怎样把回答直接画成可以点击的界面。请参考 GitHub 项目 thesysdev/openui，一步步带我：\n1. 用大白话说明 OpenUI 能做什么，以及「先登记允许的组件，AI 只能用这些组件画界面」是什么意思。\n2. 检查我电脑上的 Node.js 版本是否符合要求。然后帮我用官方命令生成示例聊天应用。每一步等我回复「好了」再继续。\n3. 如果示例需要模型密钥才能回答，只告诉我在本机哪个配置文件里填写，不要让我把密钥贴到聊天里，也不要写进代码。\n4. 跑起来后，让我问一个适合用表格或图表回答的问题，观察界面怎样一边生成一边出现。\n5. 如果我想在 iOS 应用里用，先确认我的 Xcode 版本是否满足 Swift 界面框架包的要求，并建议先在单独的分支试验。\n把示例发布到网上、合并到正式项目之前，先停下来问我。",
+      "scene_tags": [
+        "前端",
+        "UI设计",
+        "工程框架"
+      ]
+    },
+    "p02": {
+      "stars": 1,
+      "time": "约 5–10 分钟（挑一份 DESIGN.md，让 AI 做一个页面）",
+      "prereq": "不用安装任何软件。打开仓库，进入 design-md 文件夹，挑一个品牌，下载它的 DESIGN.md，放进你的项目根目录。同目录的 preview.html 和 preview-dark.html 可以直接用浏览器打开，先看风格。然后告诉你用的 AI 工具：「按这份 DESIGN.md 做一个页面」。",
+      "note": "挑风格和打开预览很快；整理出一份属于自己品牌的 DESIGN.md 会多花时间。",
+      "generic": "我不是程序员。我想让 AI 做出来的页面风格统一、好看。听说 GitHub 项目 VoltAgent/awesome-design-md 收集了很多品牌的 DESIGN.md 设计说明。请一步步带我：\n1. 用大白话说明 DESIGN.md 是什么，它和 AGENTS.md 有什么分工。\n2. 问我喜欢哪种风格，推荐两三份合适的 DESIGN.md，并告诉我怎么打开对应的 preview.html 看效果。\n3. 教我把选中的 DESIGN.md 放进一个练习文件夹，再写一句提示，让 AI 按它做一个简单页面。\n4. 页面做好后，带我对照设计说明检查颜色、字体和间距。\n5. 提醒我：这些文件整理自公开网站，适合学习风格；如果用于对外发布的产品，要换成自己的颜色、字体和品牌元素。\n不要让我把任何密钥贴到聊天里；发布到网上之前先问我。",
+      "scene_tags": [
+        "UI设计",
+        "前端",
+        "实用 skills"
+      ]
+    },
+    "p03": {
+      "stars": 3,
+      "time": "约 30–60 分钟（用 Docker 起服务，存入并取回几条测试记忆）",
+      "prereq": "推荐用 Docker 启动：README 的命令会开放 8888 端口（接口）和 9999 端口（管理界面），并需要配置一个大模型服务的密钥，也可以换成 Ollama 等本地模型。客户端：<code>pip install hindsight-client -U</code>（Python），或 <code>npm install @vectorize-io/hindsight-client</code>（Node.js）。不想单独起服务时，可用 Python 内嵌方式 <code>pip install hindsight-all -U</code>。Python 包要求 Python 3.11 或更新。",
+      "note": "已经装好 Docker 时，起服务较快；第一次配置模型和理解记忆库的用法会多花时间。",
+      "generic": "我想给一个 AI 助手加上长期记忆，让它记住用户的偏好和以前聊过的事。请参考 GitHub 项目 hindsightai/hindsight，一步步带我：\n1. 用大白话说明 存入、取回、反思这三步 分别做什么，以及它和普通的聊天记录搜索有什么区别。\n2. 检查我电脑上有没有 Docker。按 README 推荐的方式在本机启动服务。每一步等我回复「好了」再继续。\n3. 模型密钥只告诉我在本机哪里配置，不要让我贴到聊天里。也可以告诉我怎么换成 Ollama 本地模型。\n4. 用几条虚构的测试内容，演示存入、取回和反思，并打开管理界面让我看看记忆库里有什么。\n5. 提醒我：涉及真实用户的数据前，先确认存放位置和隐私要求。\n接入正式产品或部署到服务器之前，先停下来问我。",
+      "scene_tags": [
+        "后端",
+        "记忆和上下文",
+        "工程框架"
+      ]
+    },
+    "p04": {
+      "stars": 2,
+      "time": "约 15–30 分钟（装好桌面应用，建两个 worktree 各跑一个任务）",
+      "prereq": "下载桌面安装包：README 提供 macOS Apple 芯片、macOS Intel、Windows 等版本；macOS 也可以用 <code>brew install --cask stablyai/orca/orca</code>。需要你已经在用 Claude Code、Codex 等编程 AI，并登录了自己的账号。项目需要是 Git 仓库，才能使用并行 worktree。手机 App 可选，在 iOS App Store 或 Google Play 下载。",
+      "note": "安装桌面应用很快；第一次理解 worktree 和审查流程会多花一点时间。",
+      "generic": "我在用编程 AI 写代码，想同时推进几件事，又不想让它们互相改乱。请参考 GitHub 项目 stablyai/orca，一步步带我：\n1. 用大白话说明 Orca 能做什么，以及 worktree 为什么能让多个 AI 并行工作。\n2. 按我的电脑系统，告诉我从官方下载页或 Homebrew 安装桌面应用。每一步等我回复「好了」再继续。\n3. 在一个练习用的 Git 仓库里，建两个 worktree，分别交给 AI 做一个很小的改动。\n4. 带我查看 diff，在某一行写一条意见发回给 AI，体验审查流程。\n5. 如果我想用 Slack 派活或手机 App，先带我读官方的安全说明，确认谁能派活。\n不要让我把任何密钥贴到聊天里；合并代码、推送到远程或发布上线之前，必须由我确认。",
+      "scene_tags": [
+        "工程框架",
+        "写代码",
+        "前端"
+      ]
+    },
+    "p05": {
+      "stars": 2,
+      "time": "约 10–20 分钟（装好 skill，画出第一张交互图）",
+      "prereq": "需要 Node.js 18 或更新（仓库 package.json 写明 >=18），以及 Cursor、Claude Code、Codex CLI、OpenCode 等编程 AI。最简单的装法：把这句话发给你的 AI：「Install Archify for me by reading https://raw.githubusercontent.com/tt-a1i/archify/main/llms.txt」。也可以自己运行 <code>npx -y skills@latest add https://archify.si --skill archify --skill archify-pr --agent cursor --global --copy --yes</code>，把 cursor 换成你用的工具。",
+      "note": "装好以后，用一句话就能出图；要让图准确反映代码库，需要 AI 先读懂代码。",
+      "generic": "我想把一个想法或一个项目画成能点击的图，方便自己理解和讲给别人听。请参考 GitHub 项目 tt-a1i/archify，一步步带我：\n1. 用大白话说明 Archify 能画哪些图，输出的 HTML 文件有什么特点。\n2. 检查我电脑上的 Node.js 版本。按 README 的方式把它装进我用的 AI 工具。每一步等我回复「好了」再继续。\n3. 先用一句简单的描述画一张图，比如「浏览器请求接口，接口先查缓存」。打开生成的 HTML，带我点击节点、追踪路径。\n4. 如果我想讲给别人听，教我给图加上讲解故事，并导出视频或长图。\n5. 提醒我：图的准确性取决于 AI 的理解，重要内容要对照原始资料。\n不要让我把任何密钥贴到聊天里；把图发布到网上之前先问我。",
+      "scene_tags": [
+        "实用 skills",
+        "写需求",
+        "UI设计"
+      ]
+    },
+    "p06": {
+      "stars": 2,
+      "time": "约 15–30 分钟（装好桌面应用，用一个练习文件夹完成第一份简报）",
+      "prereq": "下载桌面安装包：macOS 需要 Apple 芯片和 macOS 12+，Windows 需要 Windows 10/11（x64）。打开应用后，在设置里添加一个模型密钥，或连接 Ollama 等本地模型。从源码运行才需要 Python 3.10+、Node 20+，桌面外壳还需要 Rust 工具链。开发自己的应用可以用 <code>npm install @openworkerai/harness-sdk</code>。",
+      "note": "用安装包上手较快；Windows 安装时可能遇到签名警告，需要自己确认来源。",
+      "generic": "我不是程序员。我想让一个 AI 助手帮我整理资料、写简报，但希望它在改文件或发送内容前先问我。请参考 GitHub 项目 andrewyng/openworker，一步步带我：\n1. 用大白话说明 OpenWorker 桌面应用能做什么，以及它的审批和记录是怎么工作的。\n2. 按我的电脑系统，告诉我从官方地址下载安装。如果出现系统安全警告，帮我判断原因。每一步等我回复「好了」再继续。\n3. 带我在设置里配置模型。密钥只在应用设置里填写，不要让我贴到聊天里。\n4. 按 README 的第一个任务：准备一个只放练习笔记的文件夹，让它写一份简报，并在写入前等我批准。\n5. 如果以后要连接邮箱、日历等账号，先告诉我授权范围，等我同意再连接。\n删除文件、对外发送或发布内容之前，必须由我确认。",
+      "scene_tags": [
+        "想法",
+        "实用 skills",
+        "工程框架"
+      ]
+    },
+    "p07": {
+      "stars": 2,
+      "time": "约 10–20 分钟（装好命令行工具，扫描一个仓库并看懂结果）",
+      "prereq": "只做扫描：安装 Infisical CLI。macOS 用 <code>brew install infisical/get-cli/infisical</code>，也可用 <code>npm install -g @infisical/cli</code>。扫描整个 Git 历史用 <code>infisical scan --verbose</code>；安装提交前检查用 <code>infisical scan install --pre-commit-hook</code>。要在本机运行整套平台，需要 Git 和 Docker。",
+      "note": "扫描一个仓库很快；如果发现泄露，更换密钥和清理历史会多花时间。",
+      "generic": "我担心代码里不小心写进了密钥。请参考 GitHub 项目 Infisical/infisical 的密钥扫描功能，一步步带我：\n1. 用大白话说明为什么密钥不能写进代码，以及扫描能检查哪些地方。\n2. 按我的电脑系统，告诉我怎么安装 Infisical 命令行工具。每一步等我回复「好了」再继续。\n3. 在我指定的一个本地仓库里扫描当前文件和 Git 历史。\n4. 如果发现问题，只告诉我出现在哪个文件、哪一行、属于哪种类型，不要在回复里重复完整的密钥内容。再告诉我应该去哪里更换这个密钥。\n5. 问我要不要安装提交前检查，并说明它会改动仓库里的哪些配置。\n清理 Git 历史、强制推送或更换线上密钥之前，必须由我确认。",
+      "scene_tags": [
+        "后端",
+        "工程框架",
+        "测试审查安全"
+      ]
+    }
+  }
+}

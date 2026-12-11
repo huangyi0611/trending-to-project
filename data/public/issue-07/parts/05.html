@@ -1,0 +1,84 @@
+  <article class="project" id="p05">
+    <div class="rank">#05</div>
+    <section class="identity">
+      <div class="tags">
+        <span class="pill">交互图表</span>
+        <span class="pill">架构图</span>
+        <span class="pill">Agent Skill</span>
+      </div>
+      <div class="identity-row">
+        <div class="avatar">🗺️</div>
+        <div>
+          <h2 class="pname">Archify</h2>
+          <p class="pdesc">GitHub 上的开源项目。一个给编程 AI 用的 skill：你用一句话描述想法、方案或代码库，它画出可以点击、可以追踪路径的交互图，或者一张「先给结论」的单页解答。输出是一个独立的 HTML 文件，发给别人也能直接打开、交互。</p>
+          <p class="prepo"><a href="https://github.com/tt-a1i/archify" target="_blank" rel="noopener">tt-a1i/archify</a></p>
+          <span class="license">开源协议 Apache-2.0</span>
+        </div>
+      </div>
+    </section>
+    <div class="metrics">
+      <div class="metric"><div class="label">★ STAR</div><div class="value">107,491</div></div>
+      <div class="metric"><div class="label">↗ 本周新增</div><div class="value">+4,584</div><div class="hint">周榜 · 2026-12-11</div></div>
+      <div class="metric"><div class="label">&lt;/&gt; 语言</div><div class="value sm">JavaScript</div></div>
+      <div class="metric"><div class="label">⑂ FORKS</div><div class="value">7,437</div></div>
+    </div>
+    <div class="body-grid">
+      <div class="panel soft">
+        <h3>它能做什么</h3>
+        <ul>
+          <li>画 10 种图：架构图、流程图、时序图等。点击节点看详情，追踪某个节点的上游和下游。</li>
+          <li>读代码库画架构图，并做「架构诊断」：找出循环依赖、耦合过紧的模块、复杂度高的地方，每一项都能跳到对应代码。</li>
+          <li>给图加上讲解故事：页面出现时间线和字幕，还能导出 1080p、60 帧的 Story video（讲解视频）。</li>
+          <li>PR walkthrough（改动讲解）：让 AI 解释一个 PR 或分支，在图上标出改了哪些部分。</li>
+          <li>回答复杂问题时生成单页解答：先给结论，再一个问题一块，附步骤、表格和图表，可以导出长图。</li>
+        </ul>
+      </div>
+      <div class="right-stack">
+        <div class="panel dark">
+          <h3>最突出的点</h3>
+          <div class="hl-title">图不只是画出来，还会自己检查、能讲故事</div>
+          <p>AI 画的图常常节点错位、连线乱接。Archify 在生成后会按规则检查布局和结构，检查不过就不替换上一版合格的文件。做好的图还能加时间线和字幕，导出成讲解视频，适合拿去给别人讲清楚一个系统或一个方案。</p>
+        </div>
+        <div class="panel">
+          <h3>适合谁用</h3>
+          <p>想看懂一个项目结构、想给方案配图、想给读者或同事讲清流程的人。需要电脑上有 Node.js 18 或更新，以及 Cursor、Claude Code、Codex 等编程 AI。看图的人不需要安装任何东西。</p>
+        </div>
+      </div>
+    </div>
+    <div class="cons-panel">
+      <h3>缺点与应对</h3>
+      <ol>
+        <li><strong>缺点1：默认会附带一个 PR 讲解 skill。</strong>准备 PR 时，它可能主动提出画改动图。
+          <span class="fix">应对：不需要的话，按 README 在 AI 的全局规则文件里加上关闭提示的设置，或者卸载这个附带 skill。</span></li>
+        <li><strong>缺点2：会联网检查新版本。</strong>README 说明它可能请求一个固定的版本清单，用来提示有新版本；服务器能看到普通的网络信息，例如 IP 和时间。
+          <span class="fix">应对：在意的话，按 README 的说明关闭更新检查。</span></li>
+        <li><strong>缺点3：它不能自由绘图，也不能自动解析 Mermaid（一种用文字画图的语法）。</strong>README 写明这些不在当前范围内。
+          <span class="fix">应对：需要随意排版的插画式图表，用第五期的 diagram-design。需要可交互、可检查、能导出讲解视频的技术图，用 Archify。</span></li>
+      </ol>
+    </div>
+    <div class="extend">
+      <!--SLOT:scenes-->
+      <details open>
+        <summary>技术含金量</summary>
+        <div class="inner">
+          <p>流程是：AI 先把描述写成结构化的 JSON，再由内置的校验和布局规则检查，最后渲染成 HTML。只有检查通过的文件才会替换目标文件，失败时保留上一版。README 强调交互只使用作者写明的节点和关系，不会凭空编造结构。</p>
+          <p>最新版 v3.3.5（2026-12-06 发布，北京时间）。README 显示它在 skills.sh 上的安装量超过 20 万。未解决的 issue 约 184 个。</p>
+        </div>
+      </details>
+      <details open>
+        <summary>技术关联</summary>
+        <div class="inner">
+          <p><strong>① 热门技术取舍：</strong>想要风格统一、适合发布的说明图：用第五期的 diagram-design。想要能点击探索、能诊断代码库、能导出讲解视频的图：用 Archify。两者可以按用途分开用。做需求时，先用 Archify 把流程画出来，和别人对齐，再开始写代码。</p>
+          <!--SLOT:mine-->
+        </div>
+      </details>
+      <details>
+        <summary>上榜原因 · 许可证与维护风险</summary>
+        <div class="inner">
+          <p><strong>上榜依据：</strong>GitHub Trending 周榜本周 +4,584（2026-12-11 抓取）。星数约 10.7 万，输出是单文件 HTML，和做内容、讲方案的需求很贴近。</p>
+          <div class="risk"><strong>风险：</strong>Apache-2.0，宽松。个人作者维护，更新频繁。README 里有赞助商推广内容，使用时可以忽略。图的准确性取决于 AI 对描述或代码的理解，重要结论要对照原始资料。</div>
+        </div>
+      </details>
+    </div>
+<!--KIT-->
+  </article>

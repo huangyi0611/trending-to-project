@@ -1,0 +1,52 @@
+  <body>
+<div class="page">
+
+  <header class="issue-header">
+    <div>
+      <h1>GitHub 热榜拆解 / 第七期<span class="branch-tag">个人项目适配与技术精进</span><span class="branch-tag plus-tag">复制给 AI · 公开版</span></h1>
+      <div class="date">2026年12月11日 · 北京时间</div>
+      <p class="issue-meta">
+        怎么选的：从 GitHub Trending 日榜、周榜、月榜里挑（2026-12-11 上午 10:26 抓取，北京时间），避开第一到六期推过的仓库。去掉和独立开发关系不大的：本地大模型推理引擎（magnitude、Strata、basalt、omlx、llama.cpp）、渗透测试和红队工具（ARTEX、Claude-BugHunter、Decepticon）、比特币、副业合集、模型改造（heretic）等。月榜大部分是往期讲过的项目，本期主要从日榜和周榜选。本期主线是「让 AI 直接交出界面，并用一份设计说明管住风格」：OpenUI 让 AI 按你登记的组件画出可交互的界面，还带 Swift 界面框架渲染器；awesome-design-md 收集了 134 份大厂网站的 DESIGN.md。另外还有会学习的 Agent 记忆、同时管多个编程 AI 的桌面应用、能讲故事的交互图、自带审批的桌面 AI 同事，以及扫描代码里密钥的工具。
+      </p>
+      <div class="hint-line">选中或点按蓝色词条可看释义</div>
+    </div>
+  </header>
+
+
+  <section class="toolmap" id="toolmap" aria-label="独立开发者 GitHub 工具地图">
+    <div class="toolmap-hd">
+      <div>
+        <h2>独立开发者 GitHub 工具地图</h2>
+        <p class="sub">做一个产品，从想法到发布分 8 步。每个开源项目放在它负责的那一步：黑色是本期（点了跳到卡片），浅灰是往期（点了去 GitHub）。</p>
+      </div>
+    </div>
+    <div class="steps3">
+      <span><b>1</b>看地图：找到你卡在哪一步</span>
+      <span><b>2</b>看难度星：挑一个今天能装上的</span>
+      <span><b>3</b>复制提示词：交给 AI 带你做</span>
+    </div>
+    <div class="flow" id="flow"></div>
+    <div class="map-legend">
+      <span><i style="background:#c45c26"></i>本期最推荐</span>
+      <span><i style="background:#111"></i>本期项目 · 星数=上手难度</span>
+      <span><i style="background:#dcdce0"></i>往期项目（标期号）</span>
+    </div>
+    <div class="map-advice" id="map-advice">
+      <strong>非程序员三步上手：</strong>① 先试 <a href="#p02">awesome-design-md</a>（1 星，约 5–10 分钟）。挑一份喜欢的品牌 DESIGN.md 放进练习文件夹，让 AI 照着做一个页面，看看风格怎么被管住。② 再看 <a href="#p01">OpenUI</a> 的在线 Playground，或让 AI 用一条 npx 命令生成示例聊天应用，看看 AI 回复怎样变成表格和图表（3 星，约 20–40 分钟）。③ 想看懂一个项目的结构，用 <a href="#p05">Archify</a> 让 AI 画一张交互图（2 星，约 10–20 分钟）。<a href="#p04">Orca</a> 和 <a href="#p06">OpenWorker</a> 是装好就能用的桌面应用；<a href="#p07">Infisical</a> 适合在提交代码前扫一遍密钥；<a href="#p03">Hindsight</a> 适合给自己的 AI 应用加长期记忆，需要先跑起 Docker。
+    </div>
+  </section>
+
+  <nav class="toc">
+    <h2>本期目录 · 共 7 项</h2>
+    <ol>
+      <li><a href="#toolmap">独立开发者 GitHub 工具地图</a></li>
+      <li><a href="#p01">OpenUI</a><span class="rec-tag">本期最推荐</span><span class="diff-mini" title="上手难度">★★★</span><span class="time-mini">约 20–40 分钟</span></li>
+      <li><a href="#p02">awesome-design-md</a><span class="diff-mini" title="上手难度">★</span><span class="time-mini">约 5–10 分钟</span></li>
+      <li><a href="#p03">Hindsight</a><span class="diff-mini" title="上手难度">★★★</span><span class="time-mini">约 30–60 分钟</span></li>
+      <li><a href="#p04">Orca</a><span class="diff-mini" title="上手难度">★★</span><span class="time-mini">约 15–30 分钟</span></li>
+      <li><a href="#p05">Archify</a><span class="diff-mini" title="上手难度">★★</span><span class="time-mini">约 10–20 分钟</span></li>
+      <li><a href="#p06">OpenWorker</a><span class="diff-mini" title="上手难度">★★</span><span class="time-mini">约 15–30 分钟</span></li>
+      <li><a href="#p07">Infisical</a><span class="diff-mini" title="上手难度">★★</span><span class="time-mini">约 10–20 分钟</span></li>
+    </ol>
+  </nav>
+  <!--SLOT:connect-->

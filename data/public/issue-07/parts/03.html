@@ -1,0 +1,83 @@
+  <article class="project" id="p03">
+    <div class="rank">#03</div>
+    <section class="identity">
+      <div class="tags">
+        <span class="pill">Agent 记忆</span>
+        <span class="pill">长期记忆</span>
+        <span class="pill">后端</span>
+      </div>
+      <div class="identity-row">
+        <div class="avatar">🧠</div>
+        <div>
+          <h2 class="pname">Hindsight</h2>
+          <p class="pdesc">GitHub 上的开源项目。给 AI Agent 装一个会学习的长期记忆：把对话和资料存进「记忆库」，之后按问题取回相关记忆，还能把零散记忆整理成结论。它的三个基本操作是 存入、取回和反思这三个操作。背后的公司原名 Vectorize，现已改名为 Hindsight AI。</p>
+          <p class="prepo"><a href="https://github.com/hindsightai/hindsight" target="_blank" rel="noopener">hindsightai/hindsight</a></p>
+          <span class="license">开源协议 MIT</span>
+        </div>
+      </div>
+    </section>
+    <div class="metrics">
+      <div class="metric"><div class="label">★ STAR</div><div class="value">69,722</div></div>
+      <div class="metric"><div class="label">↗ 今日新增</div><div class="value">+2,235</div><div class="hint">日榜 · 2026-12-11</div></div>
+      <div class="metric"><div class="label">&lt;/&gt; 语言</div><div class="value sm">Python</div></div>
+      <div class="metric"><div class="label">⑂ FORKS</div><div class="value">8,449</div></div>
+    </div>
+    <div class="body-grid">
+      <div class="panel soft">
+        <h3>它能做什么</h3>
+        <ul>
+          <li>把记忆分成几类：世界事实、亲身经历、由多条记忆归纳出的「观察」，以及更上层的「心智模型」。README 称这种分法借鉴了人的记忆方式。</li>
+          <li>取回时，它同时用四种方式找记忆：语义相似、关键词、实体关系图、时间范围，再合并排序，挑出最相关的几条。</li>
+          <li>「心智模型」是对某个固定问题的长期答案，比如「这个用户喜欢什么」。后台会随着新记忆自动改写，读取时只查一次数据库，不用每次重新推理。</li>
+          <li>可以用 Docker 在本机起服务；也有 Python 内嵌方式，不用单独起服务。另有包装器，替换两行代码就能给现有的模型调用自动加上记忆。</li>
+        </ul>
+      </div>
+      <div class="right-stack">
+        <div class="panel dark">
+          <h3>最突出的点</h3>
+          <div class="hl-title">记忆会自己归纳，越用越像「懂你」</div>
+          <p>很多记忆工具只是把聊天记录存起来，下次再搜出来。Hindsight 会在后台把相关事实合并成带证据的结论，还会维护一份随时可读的「长期答案」。README 说它在 LongMemEval（一个长期记忆测试）上取得了领先成绩，并称结果被弗吉尼亚理工大学的研究团队和华盛顿邮报复现过。</p>
+        </div>
+        <div class="panel">
+          <h3>适合谁用</h3>
+          <p>在做 AI 助手、客服机器人或个人助理，希望它记住用户偏好和过往经历的开发者。也适合给编程 AI 加项目记忆：README 提供了给 Claude Code、Codex、Cursor 等工具安装的方式。需要能运行 Docker，或会用 pip 安装 Python 包。</p>
+        </div>
+      </div>
+    </div>
+    <div class="cons-panel">
+      <h3>缺点与应对</h3>
+      <ol>
+        <li><strong>缺点1：存记忆和整理记忆都要调用大模型。</strong>README 的启动示例需要配置模型服务的密钥，也可以换成 Ollama 等本地模型。
+          <span class="fix">应对：先用少量测试数据估算调用次数和费用。密钥只放在本机环境变量或配置里，不要写进代码。</span></li>
+        <li><strong>缺点2：要跑一个服务和数据库。</strong>存储用 PostgreSQL 加 pgvector（Postgres 的向量检索扩展），Docker 方式最省事，但也要先装 Docker。
+          <span class="fix">应对：本机试用先用官方推荐的 Docker 命令。只想在 Python 脚本里试，可以用内嵌方式 <code>pip install hindsight-all -U</code>。</span></li>
+        <li><strong>缺点3：公司刚改名，包名和地址还新旧并存。</strong>Node.js 客户端包名仍是 <code>@vectorize-io/hindsight-client</code>，Go 客户端路径里也有旧名字。
+          <span class="fix">应对：安装时照 README 当前写的名字复制，不要凭印象改。升级前看一下发布说明。</span></li>
+      </ol>
+    </div>
+    <div class="extend">
+      <!--SLOT:scenes-->
+      <details open>
+        <summary>技术含金量</summary>
+        <div class="inner">
+          <p>它把「记住」拆成保存、检索、反思三步，检索时并行跑多种策略再融合排序，这是信息检索里常见的稳妥做法。新加的 decision model（判断模型）是一个 0.8B 参数的小模型，专门回答「这条事实是不是新的」这类小判断，减少对大模型的调用。</p>
+          <p>提供 Python、Node.js、Go 客户端和命令行工具，README 列出 60 多个集成。最新版 v1.3.2（2026-12-11 发布，北京时间）。Python 包要求 Python 3.11 或更新。未解决的 issue 约 190 个。</p>
+        </div>
+      </details>
+      <details open>
+        <summary>技术关联</summary>
+        <div class="inner">
+          <p><strong>① 热门技术取舍：</strong>只想让编程 AI 记住之前的开发过程：用第一期的 claude-mem，装上就能用。想给自己的 AI 产品加一个会归纳、能反思的记忆服务：用 Hindsight，代价是要跑服务和模型。第一期的 context-mode 解决的是对话太长的问题，和长期记忆可以搭配。</p>
+          <!--SLOT:mine-->
+        </div>
+      </details>
+      <details>
+        <summary>上榜原因 · 许可证与维护风险</summary>
+        <div class="inner">
+          <p><strong>上榜依据：</strong>GitHub Trending 日榜今日 +2,235（2026-12-11 抓取），是当天新增最多的仓库之一。星数约 7.0 万，MIT 许可，适合想给 AI 应用加长期记忆的开发者。</p>
+          <div class="risk"><strong>风险：</strong>MIT。由 Hindsight AI 维护，更新频繁。除了开源自建，还有按用量收费的托管云服务，注意区分。存入记忆的内容会经过模型处理，涉及用户隐私的数据要先确认存放位置和处理方式。</div>
+        </div>
+      </details>
+    </div>
+<!--KIT-->
+  </article>

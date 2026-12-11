@@ -3425,6 +3425,294 @@
       "like": "像把文件夹里的网页挂到一个公开橱窗。",
       "why": "方便用手机打开并分享页面。",
       "src": "GitHub 官方产品。"
+    },
+    "OpenUI": {
+      "what": "GitHub 开源项目，主要用于让 AI 的回复直接变成可以点击、填写的界面，比如表格、图表和表单。",
+      "like": "像给 AI 一盒指定的积木，它只能用这些积木搭出界面。",
+      "why": "AI 只回文字时，用户还要自己读；直接给出界面，看和操作都更快。",
+      "src": "Thesys 团队开源，MIT。"
+    },
+    "OpenUI Lang": {
+      "what": "OpenUI 设计的一种简洁写法，用来描述 AI 要画的界面。",
+      "like": "像点菜时只报菜名和份数，不用把整本菜单抄一遍。",
+      "why": "比用 JSON 描述界面更短，生成更快，也更省费用。",
+      "src": "出自 OpenUI README。"
+    },
+    "awesome-design-md": {
+      "what": "GitHub 开源项目，主要用于收集 134 份从知名网站整理出来的 DESIGN.md 设计说明，放进项目后让 AI 按这个风格做界面。",
+      "like": "像一本各品牌装修风格的样板册。",
+      "why": "想让 AI 做出统一、好看的页面时，不用自己从零写设计规范。",
+      "src": "VoltAgent 维护，MIT。"
+    },
+    "Hindsight": {
+      "what": "GitHub 开源项目，主要用于给 AI Agent 加上会归纳、能反思的长期记忆。",
+      "like": "像一个会整理笔记、还会总结规律的助理。",
+      "why": "AI 默认记不住上次聊过的事，有长期记忆才能越用越懂你。",
+      "src": "Hindsight AI（原 Vectorize）开源，MIT。"
+    },
+    "Orca": {
+      "what": "GitHub 开源项目，主要用于在一个桌面应用里同时管理多个编程 AI，每个任务放在独立的工作文件夹里。",
+      "like": "像一个项目经理，给每个工人分一间独立的工作室。",
+      "why": "多个 AI 同时改代码时，避免互相覆盖，也方便统一审查。",
+      "src": "stablyai 开源，MIT。"
+    },
+    "Archify": {
+      "what": "GitHub 开源项目，主要用于让 AI 把想法、方案或代码库画成可以点击的交互图或单页解答，输出为一个 HTML 文件。",
+      "like": "像一位会画图、还会检查图有没有画错的讲解员。",
+      "why": "看图比读大段文字更容易理解结构和流程。",
+      "src": "Apache-2.0。"
+    },
+    "OpenWorker": {
+      "what": "GitHub 开源项目，主要用于一个在本机运行的桌面 AI 同事，帮你调研、写文档、审查代码，并在执行动作前请你批准。",
+      "like": "像一位做事之前先请示的助理。",
+      "why": "让 AI 操作电脑时，能看清它做了什么、是谁批准的。",
+      "src": "仓库在吴恩达（Andrew Ng）账号下，MIT，公开测试阶段。"
+    },
+    "Infisical": {
+      "what": "GitHub 开源项目，主要用于集中管理密钥和配置，并能扫描代码和 Git 历史里泄露的密钥。",
+      "like": "像一个带报警器的钥匙柜。",
+      "why": "密钥一旦写进代码或提交到公开仓库，就可能被人盗用。",
+      "src": "Infisical 公司维护，开源核心为 MIT，ee 目录为企业许可。"
+    },
+    "Swift 界面框架": {
+      "what": "苹果推出的界面开发框架，用 Swift 语言写 iPhone、Mac 等设备上的界面。",
+      "like": "像苹果官方提供的一套界面拼装件。",
+      "why": "用它写的界面能直接用上苹果系统的样式和交互。",
+      "src": "Apple 于 2019 年发布。"
+    },
+    "Swift": {
+      "what": "苹果推出的编程语言，用来开发 iPhone、Mac 等设备上的应用。",
+      "like": "像苹果生态里通用的施工语言。",
+      "why": "写苹果平台的应用，大多用它。",
+      "src": "Apple 于 2014 年发布。"
+    },
+    "Swift 6.4": {
+      "what": "Swift 语言的一个版本号。OpenUI 的 iOS 界面包要求 Swift 6.4。",
+      "like": "像软件要求的最低系统版本。",
+      "why": "版本不够时，项目可能无法编译。",
+      "src": "出自 OpenUI 的 Swift 界面框架包说明。"
+    },
+    "Xcode 27+": {
+      "what": "要求 Xcode 27 或更新版本。",
+      "like": "像要求用新款工作台。",
+      "why": "新版本的语言特性，旧版工具不支持。",
+      "src": "出自 OpenUI 的 Swift 界面框架包说明。"
+    },
+    "Vue": {
+      "what": "一个流行的网页前端框架，用来搭建网页界面。",
+      "like": "像一套网页界面的搭建工具。",
+      "why": "把页面拆成组件，方便复用和维护。",
+      "src": "开源项目，作者尤雨溪。"
+    },
+    "Svelte": {
+      "what": "一个网页前端框架，在打包时就把组件转换成高效的网页代码。",
+      "like": "像提前把零件组装好再交付。",
+      "why": "运行时负担小，页面更轻。",
+      "src": "开源项目。"
+    },
+    "Angular": {
+      "what": "Google 维护的网页前端框架。",
+      "like": "像一套规矩齐全的网页工程框架。",
+      "why": "适合结构要求严格的大型网页应用。",
+      "src": "Google 维护，开源。"
+    },
+    "Jetpack Compose": {
+      "what": "Google 推出的 Android 界面开发工具包。",
+      "like": "像安卓版的界面拼装件。",
+      "why": "用较少的代码写 Android 界面。",
+      "src": "Google 推出。"
+    },
+    "Teams": {
+      "what": "微软的团队聊天和协作软件。",
+      "like": "像公司里的线上会议室。",
+      "why": "团队在里面沟通、开会、共享文件。",
+      "src": "Microsoft。"
+    },
+    "Playground": {
+      "what": "OpenUI 官网提供的在线试用页，可以直接看 AI 怎样画出界面。",
+      "like": "像商场里的体验台。",
+      "why": "不用安装，先看看效果再决定用不用。",
+      "src": "出自 OpenUI README。"
+    },
+    "Zod": {
+      "what": "一个 TypeScript 库，用来定义数据应该长什么样，并检查数据是否符合。",
+      "like": "像快递验收时对照的规格单。",
+      "why": "模型输出不符合格式时，能及时发现。",
+      "src": ""
+    },
+    "Thesys": {
+      "what": "开发 OpenUI 的公司。",
+      "like": "",
+      "why": "",
+      "src": "出自 OpenUI 仓库。"
+    },
+    "Productboard": {
+      "what": "一个产品管理软件，用来收集客户反馈、规划产品。",
+      "like": "",
+      "why": "",
+      "src": "列在 OpenUI 的使用者名单里。"
+    },
+    "package.json": {
+      "what": "Node.js 项目的说明文件，记录项目名称、依赖的包和命令。",
+      "like": "像一张项目物料清单。",
+      "why": "安装依赖、运行命令都靠它。",
+      "src": "npm 生态的标准文件。"
+    },
+    "Swift Package Manager": {
+      "what": "Swift 官方的依赖管理工具，用来把别人写好的代码包加进项目。",
+      "like": "像给项目添置外部零件的采购单。",
+      "why": "不用手动复制代码，也能统一版本。",
+      "src": "Apple。"
+    },
+    "Linear": {
+      "what": "一个团队任务和项目管理工具，界面风格简洁。",
+      "like": "",
+      "why": "",
+      "src": "这里作为设计风格的例子出现。"
+    },
+    "Stripe": {
+      "what": "一家提供在线收款服务的公司。",
+      "like": "",
+      "why": "",
+      "src": "这里作为设计风格的例子出现。"
+    },
+    "Airbnb": {
+      "what": "一个在线短租平台。",
+      "like": "",
+      "why": "",
+      "src": "这里作为设计风格的例子出现。"
+    },
+    "VoltAgent": {
+      "what": "维护 awesome-design-md 的团队。",
+      "like": "",
+      "why": "",
+      "src": "出自该仓库。"
+    },
+    "design-md": {
+      "what": "awesome-design-md 仓库里存放各品牌 DESIGN.md 的文件夹。",
+      "like": "像样板册的目录柜。",
+      "why": "",
+      "src": "出自该仓库。"
+    },
+    "preview.html": {
+      "what": "每个品牌附带的预览网页，展示色板、字号、按钮和卡片的样子。",
+      "like": "像样板间。",
+      "why": "挑风格时不用读完整份设计说明。",
+      "src": "出自 awesome-design-md README。"
+    },
+    "Vectorize": {
+      "what": "Hindsight 背后公司的原名，现已改名为 Hindsight AI。",
+      "like": "",
+      "why": "",
+      "src": "出自 Hindsight README。"
+    },
+    "LongMemEval": {
+      "what": "一个测试 AI 长期记忆能力的公开评测。",
+      "like": "像记忆力考试。",
+      "why": "用来比较不同记忆方案记得准不准。",
+      "src": "学术评测。"
+    },
+    "retain": {
+      "what": "Hindsight 的存入操作，把新信息保存进记忆库。",
+      "like": "像把资料放进档案柜。",
+      "why": "",
+      "src": "出自 Hindsight README。"
+    },
+    "reflect": {
+      "what": "Hindsight 的反思操作，深入分析已有记忆，得出新的结论。",
+      "like": "像翻看日记后总结经验。",
+      "why": "",
+      "src": "出自 Hindsight README。"
+    },
+    "hindsight-client": {
+      "what": "Hindsight 的 Python 客户端包，用来在代码里存入和取回记忆。",
+      "like": "",
+      "why": "",
+      "src": "出自 Hindsight README。"
+    },
+    "hindsight-all": {
+      "what": "Hindsight 的 Python 内嵌包，不用单独启动服务就能使用。",
+      "like": "",
+      "why": "",
+      "src": "出自 Hindsight README。"
+    },
+    "Design Mode": {
+      "what": "Orca 的设计模式：在内置浏览器里点一个页面元素，复制它的代码和样式。",
+      "like": "像用手指着说「就是这里」。",
+      "why": "能把要改的位置准确告诉 AI。",
+      "src": "出自 Orca README。"
+    },
+    "Orca Bots": {
+      "what": "Orca 的机器人功能：在 Slack、Linear 或 GitHub 里派活，由你自己的编程 AI 去修。",
+      "like": "像在聊天群里给助手下任务。",
+      "why": "",
+      "src": "出自 Orca README。"
+    },
+    "SSH": {
+      "what": "一种加密的远程登录方式，用来连接另一台电脑或服务器。",
+      "like": "像一把远程开门的钥匙。",
+      "why": "人不在那台机器前，也能操作它。",
+      "src": ""
+    },
+    "Story video": {
+      "what": "Archify 的讲解视频：给图加上时间线和字幕，再导出成视频。",
+      "like": "像带旁白的幻灯片播放。",
+      "why": "讲给别人听时，一步步展示更容易懂。",
+      "src": "出自 Archify README。"
+    },
+    "archify-pr": {
+      "what": "Archify 附带的 skill，在准备 PR 时提供改动讲解图。",
+      "like": "",
+      "why": "",
+      "src": "出自 Archify README。"
+    },
+    "llms.txt": {
+      "what": "写给 AI 阅读的网站说明文件。",
+      "like": "像给 AI 看的导览手册。",
+      "why": "AI 读完就知道该怎么安装或使用。",
+      "src": ""
+    },
+    "aisuite": {
+      "what": "一个 Python 库，用统一的方式调用多家公司的大模型。",
+      "like": "像一个能插多种插头的转换器。",
+      "why": "换模型时少改代码。",
+      "src": "吴恩达（Andrew Ng）账号下的开源项目。"
+    },
+    "OpenShell": {
+      "what": "NVIDIA 的沙箱工具，把 AI 运行的命令关在隔离的容器里。",
+      "like": "像一间只放了必要工具的隔离操作间。",
+      "why": "AI 出错或被误导时，碰不到密钥和其他文件。",
+      "src": "NVIDIA 开源。"
+    },
+    "SmartScreen": {
+      "what": "Windows 的安全检查功能，对来源不明或未签名的程序弹出警告。",
+      "like": "像门口的安检。",
+      "why": "提醒你确认软件来源。",
+      "src": "Microsoft。"
+    },
+    "harness SDK": {
+      "what": "OpenWorker 提供的开发工具包，用来把 Agent 能力装进自己的应用。",
+      "like": "",
+      "why": "",
+      "src": "出自 OpenWorker README。"
+    },
+    "ee": {
+      "what": "Infisical 仓库里存放企业版功能的目录名，需要商业许可。",
+      "like": "像商场里的会员专区。",
+      "why": "",
+      "src": "出自 Infisical LICENSE。"
+    },
+    "Honey Tokens": {
+      "what": "诱饵密钥：放在真密钥旁边的假密钥，一旦被使用就报警。",
+      "like": "像故意放的假钞，用来抓小偷。",
+      "why": "能及早发现有人在翻你的密钥。",
+      "src": "出自 Infisical README。"
+    },
+    "pre-commit hook": {
+      "what": "Git 的提交前检查：每次提交代码前自动运行一段检查。",
+      "like": "像出门前的例行检查。",
+      "why": "能在提交前拦住含密钥等问题。",
+      "src": "Git 自带功能。"
     }
   },
   "aliases": {
@@ -3629,7 +3917,42 @@
     "Pages": "GitHub Pages",
     "Cloud": "Firecrawl Cloud",
     "Requirements": "ffmpeg-skill",
-    "setup": "npx ffmpeg-skill setup"
+    "setup": "npx ffmpeg-skill setup",
+    "thesysdev/openui": "OpenUI",
+    "VoltAgent/awesome-design-md": "awesome-design-md",
+    "hindsightai/hindsight": "Hindsight",
+    "stablyai/orca": "Orca",
+    "tt-a1i/archify": "Archify",
+    "andrewyng/openworker": "OpenWorker",
+    "Infisical/infisical": "Infisical",
+    "preview-dark.html": "preview.html",
+    "Swift Package Manager": "Swift Package Manager",
+    "npx @openuidev/cli@latest create --name genui-chat-app": "OpenUI",
+    "--no-telemetry": "OpenUI",
+    "@openuidev/lang-core": "OpenUI Lang",
+    "@openuidev/server@0.9.0": "OpenUI",
+    "pip install hindsight-client -U": "hindsight-client",
+    "npm install @vectorize-io/hindsight-client": "hindsight-client",
+    "@vectorize-io/hindsight-client": "hindsight-client",
+    "pip install hindsight-all -U": "hindsight-all",
+    "brew install --cask stablyai/orca/orca": "Orca",
+    "npx -y skills@latest add https://archify.si --skill archify --skill archify-pr --agent cursor --global --copy --yes": "Archify",
+    "npm install @openworkerai/harness-sdk": "harness SDK",
+    "@openworkerai/harness-sdk": "harness SDK",
+    "infisical scan --verbose": "Infisical",
+    "infisical scan install --pre-commit-hook": "Infisical",
+    "brew install infisical/get-cli/infisical": "Infisical",
+    "npm install -g @infisical/cli": "Infisical",
+    "Infisical CLI": "Infisical",
+    "ee/": "ee",
+    "PR walkthrough": "Archify",
+    "Andrew Ng": "OpenWorker",
+    "v1.3.2": "Hindsight",
+    "v1.4.304": "Orca",
+    "v3.3.5": "Archify",
+    "v0.3.1": "OpenWorker",
+    "v0.167.23": "Infisical",
+    "https://raw.githubusercontent.com/tt-a1i/archify/main/llms.txt": "llms.txt"
   },
   "nowrap": [
     "skills",
@@ -3680,7 +4003,16 @@
     "Apple 芯片",
     "Intel Mac",
     "ChatGPT Plus",
-    "PRE-SUBMISSION-CHECKLIST.md"
+    "PRE-SUBMISSION-CHECKLIST.md",
+    "magnitude",
+    "Strata",
+    "basalt",
+    "omlx",
+    "llama.cpp",
+    "ARTEX",
+    "Claude-BugHunter",
+    "Decepticon",
+    "heretic"
   ],
   "stop": [
     "设计系统",

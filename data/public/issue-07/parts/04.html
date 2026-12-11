@@ -1,0 +1,84 @@
+  <article class="project" id="p04">
+    <div class="rank">#04</div>
+    <section class="identity">
+      <div class="tags">
+        <span class="pill">Agent IDE</span>
+        <span class="pill">多智能体</span>
+        <span class="pill">桌面应用</span>
+      </div>
+      <div class="identity-row">
+        <div class="avatar">🐋</div>
+        <div>
+          <h2 class="pname">Orca</h2>
+          <p class="pdesc">GitHub 上的开源项目。一个桌面应用，用来同时管理多个编程 AI，比如你自己订阅的 Claude Code 或 Codex。每个任务可以放进单独的 worktree（同一个项目的独立工作文件夹），几个 AI 并排干活，互不覆盖。还能在 Slack 里派活、在手机上查看进度、逐行审查 AI 改过的代码。</p>
+          <p class="prepo"><a href="https://github.com/stablyai/orca" target="_blank" rel="noopener">stablyai/orca</a></p>
+          <span class="license">开源协议 MIT</span>
+        </div>
+      </div>
+    </section>
+    <div class="metrics">
+      <div class="metric"><div class="label">★ STAR</div><div class="value">173,089</div></div>
+      <div class="metric"><div class="label">↗ 本周新增</div><div class="value">+18,651</div><div class="hint">周榜 · 2026-12-11</div></div>
+      <div class="metric"><div class="label">&lt;/&gt; 语言</div><div class="value sm">TypeScript</div></div>
+      <div class="metric"><div class="label">⑂ FORKS</div><div class="value">11,114</div></div>
+    </div>
+    <div class="body-grid">
+      <div class="panel soft">
+        <h3>它能做什么</h3>
+        <ul>
+          <li>并行 worktree：把不同任务分到隔离的文件夹，多个 AI 同时修改，互不影响。</li>
+          <li>编排多个 Agent：把一个大任务交给一个 AI，它拆分工作，在各自的工作区启动多个 AI，再把结果汇总给你。</li>
+          <li>Orca Bots：在 Slack、Linear 或 GitHub 里让机器人修一个 bug，回来时可能已经有一个测试过的 PR。它用的是你自己的 Claude Code 或 Codex。</li>
+          <li>Design Mode（设计模式）：在 Orca 内置浏览器里点一个页面元素，复制它的 HTML、样式和选择器，粘贴到 AI 的对话里，方便精确描述要改哪里。</li>
+          <li>审查 AI 的改动：看 diff（改动对比），在具体某一行留言，把意见发回给 AI 修改。手机 App 会在 AI 需要你时提醒你。</li>
+        </ul>
+      </div>
+      <div class="right-stack">
+        <div class="panel dark">
+          <h3>最突出的点</h3>
+          <div class="hl-title">一个人，同时带几个编程 AI 干活</div>
+          <p>同时开几个 AI 写代码，最怕它们改到同一批文件。Orca 给每个任务一个独立 worktree，再提供拆任务、汇总、审查的界面。对做设计的人，Design Mode 很实用：点一下页面元素，就能把准确的位置告诉 AI。</p>
+        </div>
+        <div class="panel">
+          <h3>适合谁用</h3>
+          <p>已经在用 Claude Code、Codex 等编程 AI，并且常常同时推进几件事的开发者。下载安装包就能用，macOS 也可以用 Homebrew 安装。没有用过编程 AI 的人，先熟悉一个 AI 工具，再考虑同时管多个。</p>
+        </div>
+      </div>
+    </div>
+    <div class="cons-panel">
+      <h3>缺点与应对</h3>
+      <ol>
+        <li><strong>缺点1：要先有编程 AI 的订阅或账号。</strong>Orca 本身开源免费，但它调度的是你自己的 Claude Code、Codex 等工具。
+          <span class="fix">应对：先确认你已经在用其中一个工具，再安装 Orca。多个 AI 同时跑，也会消耗更多订阅额度。</span></li>
+        <li><strong>缺点2：未处理的 issue 和 PR 非常多。</strong>抓取时未解决的 issue 约 7,480 个，另有约 5,255 个待处理的 PR。
+          <span class="fix">应对：遇到问题先搜索已有 issue，看是否有人提过、是否已修复。版本更新很快，先升级再判断。</span></li>
+        <li><strong>缺点3：机器人可以从 Slack 等外部聊天工具派活。</strong>接上之后，聊天里的指令会驱动你电脑上的 AI 改代码。
+          <span class="fix">应对：先读官方的 Bots 安全说明，限定谁能派活。合并代码和发布上线，始终由你自己确认。</span></li>
+      </ol>
+    </div>
+    <div class="extend">
+      <!--SLOT:scenes-->
+      <details open>
+        <summary>技术含金量</summary>
+        <div class="inner">
+          <p>它把 Git worktree 变成了多 AI 协作的基本单位，并在上面加了任务拆分、远程运行和审查流程。README 说明可以连接远程服务器或 SSH 主机，电脑睡眠时 AI 也能继续运行。还支持在旁边打开 iOS 模拟器或 Android 模拟器，让 AI 自己点按和检查。</p>
+          <p>最新版 v1.4.304（2026-12-10 发布，北京时间），版本号增长很快，说明迭代频繁。仓库里有 skills 目录和移动端代码。</p>
+        </div>
+      </details>
+      <details open>
+        <summary>技术关联</summary>
+        <div class="inner">
+          <p><strong>① 热门技术取舍：</strong>只想给每个任务开一个独立文件夹：用第三期的 worktrunk，它是命令行工具。想要一个带界面的总控台，同时看多个 AI、在手机上跟进、逐行审查：用 Orca。第二期的 t3code 侧重从手机或网页遥控电脑上的编程 AI，Orca 更侧重多个 AI 并行和审查。</p>
+          <!--SLOT:mine-->
+        </div>
+      </details>
+      <details>
+        <summary>上榜原因 · 许可证与维护风险</summary>
+        <div class="inner">
+          <p><strong>上榜依据：</strong>GitHub Trending 周榜本周 +18,651（2026-12-11 抓取），是本周新增最多的仓库。星数约 17.3 万，MIT 许可，桌面安装包直接可用。</p>
+          <div class="risk"><strong>风险：</strong>MIT。由 stablyai 维护，更新非常频繁。issue 数量很大，说明用户多、反馈也多。远程运行和机器人派活会扩大 AI 能接触的范围，开启前要看清权限。</div>
+        </div>
+      </details>
+    </div>
+<!--KIT-->
+  </article>

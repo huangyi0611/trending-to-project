@@ -1,0 +1,83 @@
+  <article class="project" id="p02">
+    <div class="rank">#02</div>
+    <section class="identity">
+      <div class="tags">
+        <span class="pill">设计规范</span>
+        <span class="pill">DESIGN.md</span>
+        <span class="pill">UI设计</span>
+      </div>
+      <div class="identity-row">
+        <div class="avatar">🎨</div>
+        <div>
+          <h2 class="pname">awesome-design-md</h2>
+          <p class="pdesc">GitHub 上的开源项目。收集了 134 份从知名网站整理出来的 DESIGN.md（用纯文本写的设计规范），包括 Apple、Linear、Notion、Stripe、Airbnb 等品牌。把其中一份复制到你的项目根目录，告诉 AI「照这个风格做一个页面」，AI 生成的界面就会贴近这份设计语言。</p>
+          <p class="prepo"><a href="https://github.com/VoltAgent/awesome-design-md" target="_blank" rel="noopener">VoltAgent/awesome-design-md</a></p>
+          <span class="license">开源协议 MIT</span>
+        </div>
+      </div>
+    </section>
+    <div class="metrics">
+      <div class="metric"><div class="label">★ STAR</div><div class="value">138,738</div></div>
+      <div class="metric"><div class="label">↗ 本周新增</div><div class="value">+6,790</div><div class="hint">周榜 · 2026-12-11</div></div>
+      <div class="metric"><div class="label">&lt;/&gt; 语言</div><div class="value sm">未标注</div></div>
+      <div class="metric"><div class="label">⑂ FORKS</div><div class="value">15,120</div></div>
+    </div>
+    <div class="body-grid">
+      <div class="panel soft">
+        <h3>它能做什么</h3>
+        <ul>
+          <li>提供现成的设计规范文件。每份按 Google Stitch 的 DESIGN.md 格式写，并扩展成 9 个部分：视觉氛围、颜色及用途、字体规则、组件样式、布局原则、阴影层次、该做和不该做、响应式规则、给 AI 的提示指南。</li>
+          <li>每个品牌附带 <code>preview.html</code> 和 <code>preview-dark.html</code>，打开就能看到色板、字号层级、按钮和卡片的样子，挑风格时不用读完整份文件。</li>
+          <li>用法只有两步：复制一份 DESIGN.md 到项目根目录，然后告诉 AI 使用它。README 说明它也能直接给 Google Stitch 使用。</li>
+          <li>README 把分工说得很清楚：<code>AGENTS.md</code> 告诉编程 AI 怎么做项目，DESIGN.md 告诉它项目该长什么样。</li>
+        </ul>
+      </div>
+      <div class="right-stack">
+        <div class="panel dark">
+          <h3>最突出的点</h3>
+          <div class="hl-title">一份文本文件，就能让 AI 做出统一风格的界面</div>
+          <p>让 AI 做页面，常见的结果是千篇一律，或者每次风格都不一样。DESIGN.md 把颜色、字体、间距、组件状态写成 AI 最容易读的 Markdown。不会写代码的人也能挑一份喜欢的风格，交给 AI 试做。</p>
+        </div>
+        <div class="panel">
+          <h3>适合谁用</h3>
+          <p>想让 AI 生成的页面更好看、更统一的人，包括设计师、独立开发者和刚开始用 AI 做页面的非程序员。不用安装任何东西，下载文件就能用。</p>
+        </div>
+      </div>
+    </div>
+    <div class="cons-panel">
+      <h3>缺点与应对</h3>
+      <ol>
+        <li><strong>缺点1：内容是从公开网站整理出来的，可能有偏差或过时。</strong>许可证说明写明，这些文件按「原样」提供，不保证准确。
+          <span class="fix">应对：把它当作风格参考。重要的颜色和字体，对照品牌官网再确认一次。</span></li>
+        <li><strong>缺点2：照搬知名品牌的外观，可能带来品牌和商标上的问题。</strong>仓库声明不拥有任何网站的视觉形象。
+          <span class="fix">应对：学习它的结构和写法，换成自己的颜色、字体和品牌元素，做出自己的 DESIGN.md。对外发布的产品尤其要注意。</span></li>
+        <li><strong>缺点3：它只是一组文件，本身不会生成界面。</strong>效果取决于你用的 AI 工具和提示写得清不清楚。
+          <span class="fix">应对：提示里写明「严格按 DESIGN.md 的颜色、字体和间距」，生成后对照 preview.html 检查。</span></li>
+      </ol>
+    </div>
+    <div class="extend">
+      <!--SLOT:scenes-->
+      <details open>
+        <summary>技术含金量</summary>
+        <div class="inner">
+          <p>价值在于把「设计规范」变成 AI 能直接读的文本，并且每份都按同一结构整理，方便比较不同品牌。第 9 部分「给 AI 的提示指南」附了颜色速查和现成提示，拿来就能改。</p>
+          <p>仓库没有发布版本，也没有标注主要语言（内容基本是 Markdown 和预览网页）。最近一次推送在 2026-12-07（北京时间）。未解决的 issue 约 306 个，其中不少是请求新增某个网站的 DESIGN.md。</p>
+        </div>
+      </details>
+      <details open>
+        <summary>技术关联</summary>
+        <div class="inner">
+          <p><strong>① 热门技术取舍：</strong>想要一套让 AI 遵守的设计审美规则：看第一期的 impeccable。想直接拿一份品牌风格说明给 AI：用 awesome-design-md。第四期的 stitch-skills 里也有生成和提取 DESIGN.md 的 skill，可以用来给自己的产品写一份专属版本。和本期的 OpenUI 配合时，DESIGN.md 管风格，OpenUI 管 AI 能画哪些组件。</p>
+          <!--SLOT:mine-->
+        </div>
+      </details>
+      <details>
+        <summary>上榜原因 · 许可证与维护风险</summary>
+        <div class="inner">
+          <p><strong>上榜依据：</strong>GitHub Trending 周榜本周 +6,790（2026-12-11 抓取）。星数约 13.9 万，不用安装，对重视视觉的独立开发者和非程序员都很友好。</p>
+          <div class="risk"><strong>风险：</strong>MIT。由 VoltAgent 维护。内容依赖各品牌网站的公开样式，网站改版后文件可能滞后。商用时注意品牌外观的权利问题，学习写法，保留自己的品牌。</div>
+        </div>
+      </details>
+    </div>
+<!--KIT-->
+  </article>
