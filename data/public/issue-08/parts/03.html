@@ -1,0 +1,83 @@
+  <article class="project" id="p03">
+    <div class="rank">#03</div>
+    <section class="identity">
+      <div class="tags">
+        <span class="pill">文件夹即流程</span>
+        <span class="pill">记忆和上下文</span>
+        <span class="pill">实用 skills</span>
+      </div>
+      <div class="identity-row">
+        <div class="avatar">🗂️</div>
+        <div>
+          <h2 class="pname">icm-architect</h2>
+          <p class="pdesc">GitHub 上的开源项目。一个 skill，把一件重复要做的事（一个流程、一个想法或一个问题）整理成一套 ICM 工作文件夹；也能把已有的文件夹、仓库或笔记库重新整理成这种结构。ICM 是一种方法：用文件夹的编号表示步骤顺序，用层级决定 AI 在每一步看哪些资料，用普通的 Markdown 文件记录进度。这样一个人打开任意文件夹，就能看出事情做到了哪一步。</p>
+          <p class="prepo"><a href="https://github.com/RinDig/icm-architect" target="_blank" rel="noopener">RinDig/icm-architect</a></p>
+          <span class="license">开源协议 MIT</span>
+        </div>
+      </div>
+    </section>
+    <div class="metrics">
+      <div class="metric"><div class="label">★ STAR</div><div class="value">12,780</div></div>
+      <div class="metric"><div class="label">↗ 本周新增</div><div class="value">+3,050</div><div class="hint">周榜 · 2026-12-16</div></div>
+      <div class="metric"><div class="label">&lt;/&gt; 语言</div><div class="value sm">Python</div></div>
+      <div class="metric"><div class="label">⑂ FORKS</div><div class="value">1,078</div></div>
+    </div>
+    <div class="body-grid">
+      <div class="panel soft">
+        <h3>它能做什么</h3>
+        <ul>
+          <li>新建模式：从你对工作的描述里找出已有的步骤、检查点和哪些内容固定、哪些每次都变，然后搭出最小够用的文件夹结构。</li>
+          <li>整理模式：检查已有文件夹，把每个文件分成目录、约定、生产、成品或废弃几类，先给出迁移方案等你同意，再移动并检查。</li>
+          <li>每一步结束都有一个检查点，可以是人、脚本或小模型，错误在进入下一步之前就被发现。</li>
+          <li>附带几个可选的 Python 3 小脚本，只用标准库：检查链接和输入路径、把工作文件夹画成交互图、生成索引、核对引用是否和原文一致。</li>
+        </ul>
+      </div>
+      <div class="right-stack">
+        <div class="panel dark">
+          <h3>最突出的点</h3>
+          <div class="hl-title">不用写调度程序，靠文件夹就能让 AI 按步骤做事</div>
+          <p>让 AI 完成多步骤任务，常见做法是写一套程序来安排先后顺序。ICM 换了思路：01、02、03 这样的文件夹编号就是顺序，每一步只读需要的文件，进度写在 Markdown 里。它还会做「走查测试」：让一个没有记忆的 AI 只看文件，看它能不能弄清自己在哪、该做什么、做到哪了。</p>
+        </div>
+        <div class="panel">
+          <h3>适合谁用</h3>
+          <p>有一套重复流程（比如做内容、做研究、整理资料）想交给 AI 按步骤完成的人。产出是普通文件夹和 Markdown，人和 AI 都能直接打开看。</p>
+        </div>
+      </div>
+    </div>
+    <div class="cons-panel">
+      <h3>缺点与应对</h3>
+      <ol>
+        <li><strong>缺点1：近期更新较少。</strong>最近一次推送在 2026-10-24（北京时间），仓库没有发布版本。
+          <span class="fix">应对：方法本身是文件夹和文本，不依赖频繁更新。使用前看一眼 issue 里有没有未解决的问题。</span></li>
+        <li><strong>缺点2：整理已有文件夹会移动文件。</strong>如果迁移方案没看清楚，可能打乱原来的结构。
+          <span class="fix">应对：先用 Git 或复制备份，逐条看迁移方案，同意后再让它移动。</span></li>
+        <li><strong>缺点3：文件夹多了，AI 仍可能读错文件。</strong>结构只能帮助 AI 找到资料，不能保证它每次都照做。
+          <span class="fix">应对：保留每一步的检查点，定期做一次走查测试，看新开的 AI 能否只靠文件接手。</span></li>
+      </ol>
+    </div>
+    <div class="extend">
+      <!--SLOT:scenes-->
+      <details open>
+        <summary>技术含金量</summary>
+        <div class="inner">
+          <p>方法来自论文《Interpretable Context Methodology: Folder Structure as Agent Architecture》（中文大意：把文件夹结构当作 AI 的工作架构；作者 Van Clief 和 McDermott，发布在 arXiv）。它把三种基本构件组合起来：按顺序排列的步骤、放同类文件的架子、指向下层的小目录文件。再由这些构件组成流水线、记录库、知识包等几种常用形式。</p>
+          <p>工作文件夹以 AGENTS.md 作为入口文件，大多数 AI 工具默认会读它，所以不绑定某一家产品。未解决的 issue 9 个，另有约 27 个待处理的 PR。</p>
+        </div>
+      </details>
+      <details open>
+        <summary>技术关联</summary>
+        <div class="inner">
+          <p><strong>① 热门技术取舍：</strong>想让 AI 记住以前聊过的内容：看第七期的 Hindsight。想让 AI 按固定步骤处理资料、并且每一步都能被人看懂：用 icm-architect。第六期的 obsidian-skills 管的是怎样读写笔记库，和这里的文件夹结构可以配合。</p>
+          <!--SLOT:mine-->
+        </div>
+      </details>
+      <details>
+        <summary>上榜原因 · 许可证与维护风险</summary>
+        <div class="inner">
+          <p><strong>上榜依据：</strong>GitHub Trending 周榜本周 +3,050（2026-12-16 抓取）。思路清楚，产出是普通文件，适合整理内容流水线。</p>
+          <div class="risk"><strong>风险：</strong>MIT。个人作者维护，更新间隔较长。它遵循通用的 Agent Skills 格式，可用于 Codex、Gemini CLI、Claude Code、Cursor 等能读 SKILL.md 的工具。</div>
+        </div>
+      </details>
+    </div>
+<!--KIT-->
+  </article>

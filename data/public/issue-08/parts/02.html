@@ -1,0 +1,83 @@
+  <article class="project" id="p02">
+    <div class="rank">#02</div>
+    <section class="identity">
+      <div class="tags">
+        <span class="pill">少写代码</span>
+        <span class="pill">代码审查</span>
+        <span class="pill">实用 skills</span>
+      </div>
+      <div class="identity-row">
+        <div class="avatar">🐴</div>
+        <div>
+          <h2 class="pname">ponytail</h2>
+          <p class="pdesc">GitHub 上的开源项目。装进编程 AI 后，它会让 AI 像一位「最懒的资深程序员」那样工作：动手写代码前，先看项目里已经有什么，能复用就复用，能用浏览器或系统自带的功能就不另写。目标是只写任务真正需要的代码，同时保留校验、错误处理、安全和适配残障用户的设计。</p>
+          <p class="prepo"><a href="https://github.com/DietrichGebert/ponytail" target="_blank" rel="noopener">DietrichGebert/ponytail</a></p>
+          <span class="license">开源协议 MIT</span>
+        </div>
+      </div>
+    </section>
+    <div class="metrics">
+      <div class="metric"><div class="label">★ STAR</div><div class="value">213,998</div></div>
+      <div class="metric"><div class="label">↗ 今日新增</div><div class="value">+769</div><div class="hint">日榜 · 2026-12-16</div></div>
+      <div class="metric"><div class="label">&lt;/&gt; 语言</div><div class="value sm">JavaScript</div></div>
+      <div class="metric"><div class="label">⑂ FORKS</div><div class="value">12,705</div></div>
+    </div>
+    <div class="body-grid">
+      <div class="panel soft">
+        <h3>它能做什么</h3>
+        <ul>
+          <li>按一个「七级梯子」决定怎么做：这件事需不需要存在、项目里是否已有、标准库能不能做、平台有没有自带功能、已装的依赖能不能用、能不能写成一行，最后才写最少能用的代码。</li>
+          <li>README 的例子：要一个日期选择器，没用它时 AI 写了 335 行；用了它以后，AI 复用项目里已有的输入框，加上浏览器自带的日期选择，只写了 10 行。</li>
+          <li>带审查命令。<code>/ponytail-review</code> 审查当前改动，会连同改动影响到的其他文件一起看；<code>/ponytail-audit</code> 审查整个仓库，并按重要程度排序。</li>
+          <li>5.4 版新增 <code>/ponytail-task-to-pr</code>：把一个任务做成 PR（提交给仓库的一组改动），在独立的 worktree（同一仓库的另一个工作文件夹）里完成，多轮审查直到没有新问题。README 写明它从不自动合并。</li>
+        </ul>
+      </div>
+      <div class="right-stack">
+        <div class="panel dark">
+          <h3>最突出的点</h3>
+          <div class="hl-title">让 AI 先找现成的，再决定写不写</div>
+          <p>编程 AI 常会多写代码：为一个小功能引入新库，或者重写已经有的组件。ponytail 给 AI 定了一条顺序，先查现成的办法，最后才动手写。README 公布的测试结果是代码量少 53%、时间少 41%、花费少 26%；有风险的逻辑里，98% 带了测试。这些数字来自作者自己的测试。</p>
+        </div>
+        <div class="panel">
+          <h3>适合谁用</h3>
+          <p>经常用 Claude Code、Codex 等编程 AI 写代码，觉得 AI 写得又多又杂的开发者。其他 AI 工具可以把仓库里的 AGENTS.md 复制进项目使用。</p>
+        </div>
+      </div>
+    </div>
+    <div class="cons-panel">
+      <h3>缺点与应对</h3>
+      <ol>
+        <li><strong>缺点1：为了少写，可能漏掉你其实想要的功能。</strong>AI 可能判断某个功能「不需要存在」。
+          <span class="fix">应对：用 <code>/ponytail</code> 调整强度（lite、full、ultra），重要功能在需求里写清楚必须做。</span></li>
+        <li><strong>缺点2：部分功能只在特定工具里有。</strong>输入框上方显示花费和用量的状态条只支持 Claude Code；Cursor 装了 hooks 后只能切换强度。
+          <span class="fix">应对：先看 README 的命令说明，确认自己用的工具支持哪些命令。</span></li>
+        <li><strong>缺点3：名字相近的仿冒版本可能有风险。</strong>README 提醒只从 DietrichGebert/ponytail 或 npm 上的 @dietrichgebert/ponytail 安装，并说明正版从不附带 .exe 或 .dll 文件。
+          <span class="fix">应对：安装前核对来源地址。看到可执行文件时先停下来检查。</span></li>
+      </ol>
+    </div>
+    <div class="extend">
+      <!--SLOT:scenes-->
+      <details open>
+        <summary>技术含金量</summary>
+        <div class="inner">
+          <p>核心只有一份提示文件 <code>skills/ponytail/SKILL.md</code>，其余内容负责把它装进不同的 AI 工具。梯子在 AI 读懂问题之后才开始用：先读这次改动会碰到的代码，理清真实流程，再选一级。</p>
+          <p>有分支、循环、解析、金额或安全相关的逻辑，会留下一个小测试。每次回复末尾会说明跳过了什么、没检查什么。最新版本 v5.4.0 发布于 2026-12-12（北京时间）。未解决的 issue 162 个，另有约 228 个待处理的 PR。</p>
+        </div>
+      </details>
+      <details open>
+        <summary>技术关联</summary>
+        <div class="inner">
+          <p><strong>① 热门技术取舍：</strong>想让 AI 按固定流程先想清楚再写：看第二期的 superpowers。想让 AI 每次都尽量少写、多复用：用 ponytail。两者关注点不同，可以一起试，先在小任务上看效果。第七期的 Orca 负责同时管理多个编程 AI，和它解决的问题也不同。</p>
+          <!--SLOT:mine-->
+        </div>
+      </details>
+      <details>
+        <summary>上榜原因 · 许可证与维护风险</summary>
+        <div class="inner">
+          <p><strong>上榜依据：</strong>GitHub Trending JavaScript 日榜今日 +769，周榜本周 +6,805，月榜本月 +23,289（2026-12-16 抓取）。星数约 21.4 万，安装简单，对用 AI 写代码的独立开发者很实用。</p>
+          <div class="risk"><strong>风险：</strong>MIT。个人作者维护，版本更新较快，5.x 重做过审查和审计功能。命令依赖 AI 工具本身的 skill 支持，换工具后要重新确认。</div>
+        </div>
+      </details>
+    </div>
+<!--KIT-->
+  </article>

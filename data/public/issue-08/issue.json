@@ -1,0 +1,108 @@
+{
+  "issue": "08",
+  "title": "GitHub 热榜拆解 · 个人项目适配与技术精进 / 第八期 · 2026年12月16日",
+  "date": "2026-12-16",
+  "summary": "让 AI 先按产品类型给出设计方案，再动手做界面。另外还有让编程 AI 少写代码的规则、用文件夹给 AI 排流程的方法、把文档转成 Markdown 的工具、改掉英文 AI 腔的改稿 skill、一看就懂的仓库架构图，以及一套营销 skill。",
+  "lead": "nextlevelbuilder/ui-ux-pro-max-skill",
+  "projects": [
+    "ui-ux-pro-max-skill",
+    "ponytail",
+    "icm-architect",
+    "MarkItDown",
+    "Humanizer",
+    "GitDiagram",
+    "marketingskills"
+  ],
+  "kit_note_suffix": "前置条件来自仓库 README（2026-12-16 读取）；难度和耗时是估计。",
+  "kit_labels": {
+    "mine_title": "① 给你的项目用",
+    "mine_sub_public": "连接你的项目后生成",
+    "generic_title": "② 通用版",
+    "generic_sub": "谁都能用"
+  },
+  "cards": {
+    "p01": {
+      "stars": 2,
+      "time": "约 10–20 分钟（装好 skill，生成一份设计方案并打开预览）",
+      "prereq": "需要 Python 3：README 写明搜索脚本需要 Python 3.x，只用标准库，不联网。推荐用命令行工具安装：先装 Node.js 和 npm，运行 <code>npm install -g ui-ux-pro-max-cli</code>，进入项目后运行 <code>uipro init --ai claude</code>（Claude Code）或 <code>uipro init --ai cursor</code>（Cursor）等。也可以用 GitHub CLI：<code>gh skill install nextlevelbuilder/ui-ux-pro-max-skill .claude/skills/ui-ux-pro-max</code>。在 Claude Code 里还可以用插件市场安装。",
+      "note": "装好后生成一份方案很快；把方案调整成自己的品牌风格，会多花时间。",
+      "generic": "我想让 AI 做出来的页面更好看、风格更统一。请参考 GitHub 项目 nextlevelbuilder/ui-ux-pro-max-skill，一步步带我：\n1. 用大白话说明这个 skill 能做什么，设计方案里会包含哪些内容。\n2. 检查我电脑上有没有 Python 3 和 Node.js。然后按 README 推荐的方法，把 skill 装进我正在用的 AI 工具。每一步等我回复「好了」再继续。\n3. 问我想做什么产品，让 skill 生成一份设计方案，并用大白话解释里面的风格、配色、字体和页面结构为什么这样选。\n4. 如果可以，把方案保存下来，并生成 preview.html，教我用浏览器打开看效果。\n5. 对照交付前检查清单，告诉我要检查哪些地方，比如文字对比度和手机宽度下的排版。\n不要让我把任何密钥贴到聊天里。修改正式项目的界面、合并分支或发布之前，先停下来问我。",
+      "scene_tags": [
+        "UI设计",
+        "前端",
+        "实用 skills"
+      ]
+    },
+    "p02": {
+      "stars": 2,
+      "time": "约 10–20 分钟（装好后，用一个小任务对比前后差别）",
+      "prereq": "Claude Code 里依次运行两条命令：<code>/plugin marketplace add DietrichGebert/ponytail</code>，然后 <code>/plugin install ponytail@ponytail</code>。Codex 用 <code>codex plugin marketplace add DietrichGebert/ponytail</code> 和 <code>codex plugin add ponytail@ponytail</code>，再到 /hooks 里信任它的两个钩子，并新开一个对话。其他 AI 工具可以把仓库里的 AGENTS.md 复制进项目，或按 INSTALL.md 安装。README 提醒只从 DietrichGebert/ponytail 或 npm 上的 @dietrichgebert/ponytail 安装。",
+      "note": "安装很快；观察它在真实项目里的效果，需要多做几个任务。",
+      "generic": "我在用编程 AI 写代码，觉得它经常写得太多、太复杂。请参考 GitHub 项目 DietrichGebert/ponytail，一步步带我：\n1. 用大白话说明 ponytail 的「七级梯子」是什么，以及它承诺不会删掉哪些东西。\n2. 问我用的是哪个 AI 工具，按 README 给出对应的安装步骤，并提醒我核对安装来源。每一步等我回复「好了」再继续。\n3. 建议我在一个单独的分支里，用一个小任务（比如加一个日期选择）对比装之前和装之后的代码量。\n4. 教我用 /ponytail 调整强度，以及怎样看 /ponytail-review 的审查结果。\n5. 提醒我：少写代码也可能漏掉我需要的功能，重要需求要写清楚。\n不要让我把任何密钥贴到聊天里。合并分支或发布之前，先停下来问我。",
+      "scene_tags": [
+        "工程框架",
+        "写代码",
+        "测试审查安全"
+      ]
+    },
+    "p03": {
+      "stars": 2,
+      "time": "约 15–30 分钟（把一套流程整理成文件夹，并做一次走查）",
+      "prereq": "把 icm-architect 文件夹放进所用 AI 工具的 skills 目录，文件夹名保持 icm-architect。README 列出的位置包括：Codex 用 ~/.agents/skills/，Claude Code 用 ~/.claude/skills/，Gemini CLI 用 ~/.gemini/skills/，Cursor 等工具用各自的 skills 目录。也可以直接把文件夹交给 AI，说「请使用这个 skill」。可选脚本只需要 Python 3 标准库。",
+      "note": "描述清楚自己的流程需要一点时间；整理已有文件夹时，要多花时间看迁移方案。",
+      "generic": "我有一套经常重复做的工作流程，想让 AI 按步骤帮我完成，而且我自己也能看懂进度。请参考 GitHub 项目 RinDig/icm-architect，一步步带我：\n1. 用大白话说明 ICM 是什么，以及「用文件夹编号表示步骤顺序」是什么意思。\n2. 问我用的是哪个 AI 工具，告诉我 icm-architect 文件夹应该放在哪里。每一步等我回复「好了」再继续。\n3. 请我描述这套流程的步骤、每一步的产出和检查方式，然后在一个新的练习文件夹里搭出结构，不要改动我原来的文件。\n4. 带我做一次走查：让一个新对话只看这些文件，说出它在哪一步、下一步做什么。\n5. 如果我想整理已有文件夹，先让它给出迁移方案，等我同意后再移动。\n不要让我把任何密钥贴到聊天里。移动、删除文件或改动正式资料之前，先停下来问我。",
+      "scene_tags": [
+        "记忆和上下文",
+        "实用 skills",
+        "工程框架"
+      ]
+    },
+    "p04": {
+      "stars": 2,
+      "time": "约 10–20 分钟（装好后转换一两份文档）",
+      "prereq": "需要 Python 3.10 到 3.14，README 建议使用虚拟环境，例如 <code>python -m venv .venv</code>。安装：<code>pip install 'markitdown[all]'</code>。使用：<code>markitdown path-to-file.pdf -o document.md</code>。想让 AI 工具调用它，可以安装 <code>markitdown-mcp</code>。",
+      "note": "转换普通文档很快；扫描件和复杂排版需要额外核对。",
+      "generic": "我有一些 PDF、Word 或 PPT 文件，想把它们变成 AI 容易阅读的文本。请参考 GitHub 项目 microsoft/markitdown，一步步带我：\n1. 用大白话说明 Markdown 是什么，为什么 AI 容易读懂它。\n2. 检查我电脑上的 Python 版本是否在 3.10 到 3.14 之间，带我建一个虚拟环境并安装 MarkItDown。每一步等我回复「好了」再继续。\n3. 让我选一份自己的文档，运行转换命令，然后一起看转换结果，检查标题、表格和顺序有没有乱。\n4. 如果是扫描件，说明 OCR 插件的作用，以及它可能需要用到的模型服务。\n5. 提醒我：只转换自己信任的文件，转换结果里如果有个人信息，分享前先删掉。\n不要让我把任何密钥贴到聊天里。把转换结果分享或发布之前，先停下来问我。",
+      "scene_tags": [
+        "后端",
+        "数据和知识",
+        "实用 skills"
+      ]
+    },
+    "p05": {
+      "stars": 1,
+      "time": "约 5 分钟（把 skill 内容和一段英文草稿贴进聊天 AI）",
+      "prereq": "不用终端也可以：README 说明可以打开 SKILL.md，复制到聊天里，再把草稿贴在下面。安装到 AI 工具：Claude Code 用 <code>/plugin marketplace add blader/humanizer</code> 和 <code>/plugin install humanizer@humanizer</code>，插件要求 Claude Code 2.1.142 或更新版本；Codex 和 Cursor 用 <code>npx skills add blader/humanizer --global --agent codex</code>（把 codex 换成 cursor）。",
+      "note": "试用很快；准备自己的写作样本、逐条核对改动，会多花几分钟。",
+      "generic": "我写的英文稿读起来有点像 AI 写的，想改得更自然。请参考 GitHub 项目 blader/humanizer，一步步带我：\n1. 用大白话说明它会检查哪些 AI 写作痕迹，并告诉我它只针对英文。\n2. 如果我不想安装，教我打开它的 SKILL.md，把内容和我的英文草稿一起贴进聊天 AI。\n3. 如果我想安装，问我用的是哪个 AI 工具，按 README 给出安装步骤。\n4. 先让它只指出问题、不改写；我看过之后，再决定是否改写。也可以附上两三段我自己写的英文，让它模仿我的语气。\n5. 改完后，带我对照原稿检查数字、日期、名字和引语有没有被改动，以及有没有新增原稿里没有的事实。\n发布或发送之前，先停下来问我。不要让我把任何密钥贴到聊天里。",
+      "scene_tags": [
+        "实用 skills",
+        "发布和内容"
+      ]
+    },
+    "p06": {
+      "stars": 1,
+      "time": "约 3–5 分钟（打开一个仓库的架构图）",
+      "prereq": "看公开仓库不用安装任何软件。打开 https://gitdiagram.com，输入仓库地址；或者把 GitHub 仓库地址里的 hub 换成 diagram。让 AI 工具使用时，可以添加远程 MCP 服务 https://gitdiagram.com/mcp，README 写明不需要密钥和登录。本地运行需要 Bun、Cloudflare R2、兼容 Redis 的服务，以及 OpenAI 或 OpenRouter 的 API key。",
+      "note": "看图很快；对照代码核实图中的关系，需要多花时间。",
+      "generic": "我想看懂一个 GitHub 开源项目的结构，但不太会读代码。请参考 GitHub 项目 ahmedkhaleel2004/gitdiagram，一步步带我：\n1. 用大白话说明 GitDiagram 能做什么，架构图上的方框和箭头分别代表什么。\n2. 教我打开 gitdiagram.com，或者把仓库地址里的 hub 换成 diagram，生成一张架构图。\n3. 带我点几个模块，跳到对应的代码文件，看看图和代码是否对得上。\n4. 告诉我怎样导出 PNG，或者复制 Mermaid 源码。\n5. 提醒我：图是 AI 生成的，可能有误差；私有仓库需要提供 GitHub token，敏感项目要谨慎。\n不要让我把 token 或密钥贴到聊天里。把导出的图发布出去之前，先停下来问我。",
+      "scene_tags": [
+        "写需求",
+        "实用 skills",
+        "前端"
+      ]
+    },
+    "p07": {
+      "stars": 2,
+      "time": "约 10–20 分钟（装两三个 skill，写一份产品营销说明）",
+      "prereq": "推荐用 npx skills 安装，需要 Node.js：<code>npx skills add coreyhaines31/marketingskills</code> 会让你从菜单里选；只装指定的用 <code>--skill cro copywriting</code>。也可以用 GitHub CLI 的 gh skill install，或在 Claude Code、Codex 里用插件市场安装，或克隆仓库后把 skills 文件夹复制到 .agents/skills/。",
+      "note": "安装和写产品说明较快；把建议用到真实页面并看数据，需要更长时间。",
+      "generic": "我做了一个小产品，但不太会介绍和推广。请参考 GitHub 项目 coreyhaines31/marketingskills，一步步带我：\n1. 用大白话说明这套 skill 包含哪些方面，以及为什么其他 skill 会先读 product-marketing。\n2. 问我用的是哪个 AI 工具，按 README 帮我只安装两三个相关的 skill。每一步等我回复「好了」再继续。\n3. 先帮我写一份简短的产品营销说明：产品做什么、给谁用、和同类有什么不同。\n4. 根据我现在最需要的事（比如写落地页文案或准备发布），选一个 skill，按它的步骤给出建议。\n5. 提醒我：营销建议要看实际数据，内容要符合我发布平台的规则。\n不要让我把任何密钥贴到聊天里。对外发布内容之前，先停下来问我。",
+      "scene_tags": [
+        "发布和内容",
+        "实用 skills",
+        "想法"
+      ]
+    }
+  }
+}

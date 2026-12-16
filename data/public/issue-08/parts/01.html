@@ -1,0 +1,84 @@
+  <article class="project featured" id="p01">
+    <div class="rank">#01</div>
+    <div class="rec-banner">★ 本期最推荐</div>
+    <section class="identity">
+      <div class="tags">
+        <span class="pill">设计方案生成</span>
+        <span class="pill">UI设计</span>
+        <span class="pill">实用 skills</span>
+      </div>
+      <div class="identity-row">
+        <div class="avatar">🎨</div>
+        <div>
+          <h2 class="pname">ui-ux-pro-max-skill</h2>
+          <p class="pdesc">GitHub 上的开源项目。一个给 AI 用的设计 skill（一份教 AI 怎么做事的说明文件）。你说一句「给我的产品做一个落地页」，它会先判断这是哪类产品，再从自己的资料库里挑出合适的风格、配色、字体搭配和页面结构，整理成一套设计方案，最后附上一份交付前检查清单。方案里还会写明这类产品要避开哪些设计。</p>
+          <p class="prepo"><a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill" target="_blank" rel="noopener">nextlevelbuilder/ui-ux-pro-max-skill</a></p>
+          <span class="license">开源协议 MIT</span>
+        </div>
+      </div>
+    </section>
+    <div class="metrics">
+      <div class="metric"><div class="label">★ STAR</div><div class="value">164,176</div></div>
+      <div class="metric"><div class="label">↗ 本月新增</div><div class="value">+14,784</div><div class="hint">月榜 · 2026-12-16</div></div>
+      <div class="metric"><div class="label">&lt;/&gt; 语言</div><div class="value sm">Python</div></div>
+      <div class="metric"><div class="label">⑂ FORKS</div><div class="value">17,236</div></div>
+    </div>
+    <div class="body-grid">
+      <div class="panel soft">
+        <h3>它能做什么</h3>
+        <ul>
+          <li>生成整套设计方案。README 写明资料库里有 194 类产品、80 种可搜索的界面风格（其中 51 种在用）、194 套配色、74 组字体搭配、34 种落地页结构和 25 种图表类型。</li>
+          <li>给出针对具体框架的写法建议，覆盖 22 种技术栈（做界面用的框架组合），包括 Swift 界面框架、React Native、Flutter、React、Next.js、HTML + Tailwind 等。</li>
+          <li>把设计方案存成文件。<code>--persist</code> 会写出 <code>design-system/</code> 文件夹，里面的 <code>MASTER.md</code> 是全局规范，单个页面可以另写一份只记录差异的文件；<code>--preview</code> 会多生成一个能用浏览器打开的 preview.html。</li>
+          <li>导出设计变量（颜色、字号等统一命名的数值）：<code>--tokens dtcg</code> 输出通用格式的 JSON，<code>--tokens css</code> 输出网页用的 CSS 变量。</li>
+        </ul>
+      </div>
+      <div class="right-stack">
+        <div class="panel dark">
+          <h3>最突出的点</h3>
+          <div class="hl-title">先出一份带理由的设计方案，再让 AI 写界面</div>
+          <p>直接让 AI 做页面，配色和字体常常很随意，几个页面放在一起也不像同一个产品。这个 skill 先按产品类型查资料库，给出风格、颜色、字体和页面结构，并说明为什么这样选、哪些做法要避开。最后还有检查清单，比如文字对比度至少 4.5:1、键盘焦点要看得见、要在 375px 等几种宽度下检查排版。不会写代码的人也能拿着这份方案，和 AI 或设计师讨论。</p>
+        </div>
+        <div class="panel">
+          <h3>适合谁用</h3>
+          <p>用 AI 做网页或 App 界面、又希望风格统一好看的独立开发者；也适合想学设计规范怎么写的设计师和非程序员。搜索脚本只需要 Python 3，README 写明它只用标准库，不联网。</p>
+        </div>
+      </div>
+    </div>
+    <div class="cons-panel">
+      <h3>缺点与应对</h3>
+      <ol>
+        <li><strong>缺点1：推荐来自固定的资料库，容易趋同。</strong>同类产品会拿到相近的风格和配色，做出来可能和别人的产品很像。
+          <span class="fix">应对：把方案当起点。挑出喜欢的部分，换成自己的品牌色和字体，再存成自己的 MASTER.md。</span></li>
+        <li><strong>缺点2：开源版和付费版分开。</strong>README 写明，品牌标识、Logo、演示文稿等品牌设计能力放在付费版里。
+          <span class="fix">应对：先用开源版做界面方案，够用就不用升级。需要品牌设计时再看付费版说明。</span></li>
+        <li><strong>缺点3：搜索结果只是建议，不会自动改好你的应用。</strong>给已有应用换主题时，代码里写死的颜色不会因为改了变量就自动变化。
+          <span class="fix">应对：按 README 的换主题步骤，先找出写死的样式，再一小批一小批替换，每批都检查对比度和深色模式。改正式界面前先在单独的分支里试。</span></li>
+      </ol>
+    </div>
+    <div class="extend">
+      <!--SLOT:scenes-->
+      <details open>
+        <summary>技术含金量</summary>
+        <div class="inner">
+          <p>核心是一个本地搜索脚本。它同时查产品类型、风格、配色、落地页结构和字体搭配五类资料，再用 BM25（一种按关键词相关度给结果排序的算法）挑出最合适的组合，并按行业规则过滤掉不合适的设计。资料以 CSV 表格存放，方便查看和修改。</p>
+          <p>细节做得比较扎实：网页框架的建议会区分版本，查旧版本时只返回对应的旧资料；还标注了每种风格是否适合从右往左书写的语言。仓库维护活跃，2026-12-16 当天仍有提交；最新发布版本是 v2.15.0（2026-08-14，北京时间）。未解决的 issue 53 个，另有约 43 个待处理的 PR。</p>
+        </div>
+      </details>
+      <details open>
+        <summary>技术关联</summary>
+        <div class="inner">
+          <p><strong>① 热门技术取舍：</strong>想直接拿一份知名品牌的设计说明：用第七期的 awesome-design-md。想按自己的产品类型得到一套推荐方案：用 ui-ux-pro-max-skill。两者可以配合：先用它生成方案并存成 MASTER.md，再对照品牌样例调整风格。第一期的 impeccable 侧重让 AI 遵守设计审美规则，也可以一起用。</p>
+          <!--SLOT:mine-->
+        </div>
+      </details>
+      <details>
+        <summary>上榜原因 · 许可证与维护风险</summary>
+        <div class="inner">
+          <p><strong>上榜依据：</strong>GitHub Trending Python 月榜本月 +14,784（2026-12-16 抓取）。星数约 16.4 万，MIT 许可，支持 Swift 界面框架，和重视视觉的独立开发者直接相关，所以选作本期最推荐。</p>
+          <div class="risk"><strong>风险：</strong>MIT，很宽松。由 Next Level Builder 维护，更新频繁。README 推荐用命令行工具 <code>ui-ux-pro-max-cli</code> 安装，并提醒旧的 uipro-cli 已经过时。资料库里的字体来自 Google Fonts，商用前留意字体许可。</div>
+        </div>
+      </details>
+    </div>
+<!--KIT-->
+  </article>

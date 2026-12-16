@@ -3713,6 +3713,624 @@
       "like": "像出门前的例行检查。",
       "why": "能在提交前拦住含密钥等问题。",
       "src": "Git 自带功能。"
+    },
+    "ui-ux-pro-max-skill": {
+      "what": "GitHub 开源项目，主要用于给 AI 提供设计参考：按产品类型推荐风格、配色、字体搭配和页面结构，生成一套设计方案。",
+      "like": "像随身带了一位设计顾问，先给你一套配色和字体方案，再动手装修。",
+      "why": "让 AI 做界面前先有一套统一的设计方案，页面之间风格一致。",
+      "src": "Next Level Builder 开源，MIT。"
+    },
+    "ponytail": {
+      "what": "GitHub 开源项目，主要用于让编程 AI 先找现成的办法、少写代码，同时保留校验、安全和测试。",
+      "like": "像一位只写必要代码的资深程序员，能用现成的就不重新做。",
+      "why": "AI 写的代码太多时，更难读、更难维护，也更费时间和花费。",
+      "src": "Dietrich Gebert 开源，MIT。"
+    },
+    "icm-architect": {
+      "what": "GitHub 开源项目，主要用于把一套流程整理成按编号排列的文件夹，让 AI 按步骤做事，进度写在文件里。",
+      "like": "像把一件重复的工作拆成编号的文件夹，做到哪一步一看就知道。",
+      "why": "多步骤任务交给 AI 时，靠文件夹就能安排顺序，人和 AI 都能看懂进度。",
+      "src": "MIT。方法来自 ICM 论文。"
+    },
+    "MarkItDown": {
+      "what": "GitHub 开源项目，主要用于把 PDF、Word、PPT、Excel 等文件转成 Markdown 文本，方便交给 AI 阅读。",
+      "like": "像一台文件翻译机，把各种格式的文档统一翻成 AI 好读的纯文本。",
+      "why": "不同格式的文档直接交给 AI 容易读乱，统一成 Markdown 后更好处理。",
+      "src": "微软开源，MIT。"
+    },
+    "Humanizer": {
+      "what": "GitHub 开源项目，主要用于修改英文稿，去掉常见的 AI 写作痕迹，同时保留原意和作者语气。",
+      "like": "像一位英文编辑，帮你把稿子改得像自己写的。",
+      "why": "AI 写的英文常有固定套路，读者容易看出来。",
+      "src": "MIT。规则参考维基百科整理的「AI 写作迹象」。"
+    },
+    "GitDiagram": {
+      "what": "GitHub 开源项目，主要用于把一个 GitHub 仓库画成可点击的架构图，并附上说明。",
+      "like": "像给一栋陌生大楼一张楼层导览图，点一下就能走到对应的房间。",
+      "why": "刚打开一个项目时，看图比逐个翻文件夹更容易理解结构。",
+      "src": "MIT。网站 gitdiagram.com。"
+    },
+    "marketingskills": {
+      "what": "GitHub 开源项目，主要用于给 AI 提供营销方面的 skill，包括文案、转化优化、SEO、定价和发布等。",
+      "like": "像一套营销工作手册，AI 按里面的步骤帮你介绍和推广产品。",
+      "why": "独立开发者会做产品，也需要知道怎样把产品讲清楚、推出去。",
+      "src": "Corey Haines 维护，MIT。"
+    },
+    "ICM": {
+      "what": "Interpretable Context Methodology，一种用文件夹结构安排 AI 工作步骤的方法。",
+      "like": "像用文件夹编号排好工作流程，不用另写调度程序。",
+      "why": "让多步骤任务的顺序和进度都能直接从文件里看出来。",
+      "src": "出自论文《Interpretable Context Methodology: Folder Structure as Agent Architecture》。"
+    },
+    "BM25": {
+      "what": "一种按关键词相关度给搜索结果打分排序的算法。",
+      "like": "像图书管理员按你说的关键词，把最相关的书排在最前面。",
+      "why": "资料很多时，需要一个办法挑出最匹配的那几条。",
+      "src": ""
+    },
+    "Flutter": {
+      "what": "Google 推出的跨平台界面开发框架，一套代码可以做 iOS、Android 等平台的应用。",
+      "like": "像一套通用模具，一次设计，多个平台都能用。",
+      "why": "想同时做多个平台的应用时，可以少写重复代码。",
+      "src": "Google 推出。"
+    },
+    "Word": {
+      "what": "微软的文档编辑软件，文件常见后缀是 .docx。",
+      "like": "",
+      "why": "",
+      "src": ""
+    },
+    "PowerPoint": {
+      "what": "微软的幻灯片软件，文件常见后缀是 .pptx。",
+      "like": "",
+      "why": "",
+      "src": ""
+    },
+    "PPT": {
+      "what": "幻灯片文件，通常指 PowerPoint 文件。",
+      "like": "",
+      "why": "",
+      "src": ""
+    },
+    "SEO": {
+      "what": "搜索引擎优化，让网页更容易在搜索结果里被找到。",
+      "like": "像把店门口的招牌写清楚，让路过的人更容易找到。",
+      "why": "内容写好了，也要能被搜索到才会有人看。",
+      "src": ""
+    },
+    "OCR": {
+      "what": "光学字符识别，把图片或扫描件里的文字识别成可编辑的文本。",
+      "like": "像把照片里的字抄下来，变成能复制的文字。",
+      "why": "扫描件里的文字不能直接复制，需要先识别出来。",
+      "src": ""
+    },
+    "EPUB": {
+      "what": "一种常见的电子书文件格式。",
+      "like": "",
+      "why": "",
+      "src": ""
+    },
+    "XML": {
+      "what": "一种用标签表示数据的文本格式。",
+      "like": "",
+      "why": "",
+      "src": ""
+    },
+    "ZIP": {
+      "what": "一种把多个文件打包压缩成一个文件的格式。",
+      "like": "",
+      "why": "",
+      "src": ""
+    },
+    "Bun": {
+      "what": "一个 JavaScript 运行环境，也能用来安装依赖和运行脚本。",
+      "like": "像 Node.js 的另一种选择，用来在电脑上运行 JavaScript。",
+      "why": "有些项目指定用它来安装和启动。",
+      "src": ""
+    },
+    "Cloudflare": {
+      "what": "一家提供网站加速、安全和云端运行服务的公司。",
+      "like": "",
+      "why": "",
+      "src": ""
+    },
+    "Cloudflare Workers": {
+      "what": "Cloudflare 的云端运行环境，可以把网站程序放在离用户近的节点上运行。",
+      "like": "像把小程序放到很多城市的服务点，用户访问更快。",
+      "why": "",
+      "src": ""
+    },
+    "Cloudflare R2": {
+      "what": "Cloudflare 提供的对象存储服务，用来存放文件。",
+      "like": "像一个云端仓库，用来存图片、文件。",
+      "why": "",
+      "src": ""
+    },
+    "LinkedIn": {
+      "what": "一个职业社交网站。",
+      "like": "",
+      "why": "",
+      "src": ""
+    },
+    "GPT": {
+      "what": "OpenAI 的一系列大模型名称。",
+      "like": "",
+      "why": "",
+      "src": ""
+    },
+    "Azure": {
+      "what": "微软的云计算平台。",
+      "like": "",
+      "why": "",
+      "src": ""
+    },
+    "Shannon": {
+      "what": "GitHub 上的一个 AI 渗透测试项目，本期没有收录。",
+      "like": "",
+      "why": "",
+      "src": ""
+    },
+    "标准库": {
+      "what": "编程语言自带的一组工具，安装语言时就有，不用另外下载。",
+      "like": "像新手机里预装的应用，不用另外下载。",
+      "why": "只用标准库的脚本，安装更简单，也不依赖别的软件包。",
+      "src": ""
+    },
+    "虚拟环境": {
+      "what": "给一个项目单独准备的 Python 安装空间，里面装的软件包不会影响其他项目。",
+      "like": "像给每个项目一个单独的工具箱，互不干扰。",
+      "why": "不同项目需要的软件包版本可能不同，分开装可以避免冲突。",
+      "src": ""
+    },
+    "Python 3": {
+      "what": "Python 语言的第 3 代版本，现在常用的 Python 都是这一代。",
+      "like": "",
+      "why": "",
+      "src": ""
+    },
+    "Python 3.x": {
+      "what": "指 Python 3 这一代的任意版本，x 代表小版本号。",
+      "like": "",
+      "why": "",
+      "src": ""
+    },
+    "Python 3.10 到 3.14": {
+      "what": "指 Python 版本范围，从 3.10 到 3.14。",
+      "like": "",
+      "why": "",
+      "src": ""
+    },
+    "MASTER.md": {
+      "what": "ui-ux-pro-max-skill 保存设计方案的主文件，记录全局的颜色、字体、间距和组件规则。",
+      "like": "像装修的总设计图，每个房间都按它来。",
+      "why": "让 AI 在不同对话里都能读到同一套设计规则。",
+      "src": "出自 ui-ux-pro-max-skill README。"
+    },
+    "design-system/": {
+      "what": "ui-ux-pro-max-skill 保存设计方案的文件夹，每个项目一个子文件夹。",
+      "like": "",
+      "why": "",
+      "src": "出自 ui-ux-pro-max-skill README。"
+    },
+    "--persist": {
+      "what": "ui-ux-pro-max-skill 的选项，把生成的设计方案保存成文件。",
+      "like": "",
+      "why": "",
+      "src": ""
+    },
+    "--preview": {
+      "what": "ui-ux-pro-max-skill 的选项，额外生成一个可以用浏览器打开的 preview.html 预览页。",
+      "like": "",
+      "why": "",
+      "src": ""
+    },
+    "--tokens dtcg": {
+      "what": "ui-ux-pro-max-skill 的选项，导出通用格式（W3C Design Tokens）的设计变量 JSON。",
+      "like": "",
+      "why": "",
+      "src": ""
+    },
+    "--tokens css": {
+      "what": "ui-ux-pro-max-skill 的选项，导出网页用的 CSS 变量。",
+      "like": "",
+      "why": "",
+      "src": ""
+    },
+    "dtcg": {
+      "what": "Design Tokens Community Group，W3C 下制定设计变量格式的小组。",
+      "like": "",
+      "why": "",
+      "src": ""
+    },
+    "ui-ux-pro-max-cli": {
+      "what": "ui-ux-pro-max-skill 的命令行安装工具，安装后使用 uipro 命令。",
+      "like": "",
+      "why": "",
+      "src": ""
+    },
+    "uipro": {
+      "what": "ui-ux-pro-max-cli 安装后使用的命令名。",
+      "like": "",
+      "why": "",
+      "src": ""
+    },
+    "uipro-cli": {
+      "what": "ui-ux-pro-max-skill 旧的安装包名，README 提醒已经过时。",
+      "like": "",
+      "why": "",
+      "src": ""
+    },
+    "npm install -g ui-ux-pro-max-cli": {
+      "what": "全局安装 ui-ux-pro-max-skill 的命令行工具。",
+      "like": "",
+      "why": "",
+      "src": ""
+    },
+    "uipro init --ai claude": {
+      "what": "在当前项目里为 Claude Code 安装 ui-ux-pro-max-skill。",
+      "like": "",
+      "why": "",
+      "src": ""
+    },
+    "uipro init --ai cursor": {
+      "what": "在当前项目里为 Cursor 安装 ui-ux-pro-max-skill。",
+      "like": "",
+      "why": "",
+      "src": ""
+    },
+    "gh skill install nextlevelbuilder/ui-ux-pro-max-skill .claude/skills/ui-ux-pro-max": {
+      "what": "用 GitHub CLI 把 ui-ux-pro-max-skill 装到项目的 .claude/skills/ui-ux-pro-max。",
+      "like": "",
+      "why": "",
+      "src": ""
+    },
+    "/ponytail": {
+      "what": "ponytail 的命令，用来开关或调整强度（lite、full、ultra、off）。",
+      "like": "",
+      "why": "",
+      "src": ""
+    },
+    "/ponytail-review": {
+      "what": "ponytail 的审查命令，检查当前改动及受影响的代码。",
+      "like": "",
+      "why": "",
+      "src": ""
+    },
+    "/ponytail-audit": {
+      "what": "ponytail 的审查命令，检查整个仓库并按重要程度排序。",
+      "like": "",
+      "why": "",
+      "src": ""
+    },
+    "/ponytail-task-to-pr": {
+      "what": "ponytail 的命令，把一个任务做成 PR 并多轮审查，README 写明从不自动合并。",
+      "like": "",
+      "why": "",
+      "src": ""
+    },
+    "skills/ponytail/SKILL.md": {
+      "what": "ponytail 的核心提示文件。",
+      "like": "",
+      "why": "",
+      "src": ""
+    },
+    "/plugin marketplace add DietrichGebert/ponytail": {
+      "what": "在 Claude Code 里添加 ponytail 的插件来源。",
+      "like": "",
+      "why": "",
+      "src": ""
+    },
+    "/plugin install ponytail@ponytail": {
+      "what": "在 Claude Code 里安装 ponytail 插件。",
+      "like": "",
+      "why": "",
+      "src": ""
+    },
+    "codex plugin marketplace add DietrichGebert/ponytail": {
+      "what": "在 Codex 里添加 ponytail 的插件来源。",
+      "like": "",
+      "why": "",
+      "src": ""
+    },
+    "codex plugin add ponytail@ponytail": {
+      "what": "在 Codex 里安装 ponytail 插件。",
+      "like": "",
+      "why": "",
+      "src": ""
+    },
+    "@dietrichgebert/ponytail": {
+      "what": "ponytail 在 npm 上的包名。",
+      "like": "",
+      "why": "",
+      "src": ""
+    },
+    "/hooks": {
+      "what": "Codex 里查看和管理钩子（在特定时刻自动运行的动作）的命令。",
+      "like": "",
+      "why": "",
+      "src": ""
+    },
+    "INSTALL.md": {
+      "what": "ponytail 仓库里的安装说明文件。",
+      "like": "",
+      "why": "",
+      "src": ""
+    },
+    "lite、full、ultra": {
+      "what": "ponytail 的三档强度，从轻到重。",
+      "like": "",
+      "why": "",
+      "src": ""
+    },
+    ".exe": {
+      "what": ".exe 是 Windows 上的可执行程序文件后缀。",
+      "like": "",
+      "why": "",
+      "src": ""
+    },
+    ".dll": {
+      "what": ".dll 是 Windows 上的程序库文件后缀。",
+      "like": "",
+      "why": "",
+      "src": ""
+    },
+    "~/.agents/skills/": {
+      "what": "用户目录下的通用 skills 文件夹，Codex 等工具会从这里读取 skill。",
+      "like": "",
+      "why": "",
+      "src": ""
+    },
+    "~/.claude/skills/": {
+      "what": "用户目录下 Claude Code 的 skills 文件夹。",
+      "like": "",
+      "why": "",
+      "src": ""
+    },
+    "~/.gemini/skills/": {
+      "what": "用户目录下 Gemini CLI 的 skills 文件夹。",
+      "like": "",
+      "why": "",
+      "src": ""
+    },
+    ".agents/skills/": {
+      "what": "项目里的通用 skills 文件夹。",
+      "like": "",
+      "why": "",
+      "src": ""
+    },
+    "markitdown": {
+      "what": "MarkItDown 安装后使用的命令名。",
+      "like": "",
+      "why": "",
+      "src": ""
+    },
+    "pip install 'markitdown[all]'": {
+      "what": "安装 MarkItDown 及全部可选格式支持。",
+      "like": "",
+      "why": "",
+      "src": ""
+    },
+    "pip install 'markitdown[pdf, docx, pptx]'": {
+      "what": "安装 MarkItDown，并只加上 PDF、Word、PowerPoint 的格式支持。",
+      "like": "",
+      "why": "",
+      "src": ""
+    },
+    "[all]": {
+      "what": "MarkItDown 的安装选项，表示安装全部可选格式支持。",
+      "like": "",
+      "why": "",
+      "src": ""
+    },
+    "markitdown path-to-file.pdf -o document.md": {
+      "what": "把 PDF 转成 Markdown，并保存为 document.md。",
+      "like": "",
+      "why": "",
+      "src": ""
+    },
+    "python -m venv .venv": {
+      "what": "新建一个名为 .venv 的 Python 虚拟环境。",
+      "like": "",
+      "why": "",
+      "src": ""
+    },
+    "markitdown-mcp": {
+      "what": "MarkItDown 的 MCP 服务版本，让 AI 工具调用它转换文件。",
+      "like": "",
+      "why": "",
+      "src": ""
+    },
+    "convert_to_markdown": {
+      "what": "markitdown-mcp 提供的工具，把一个文件或网址转成 Markdown。",
+      "like": "",
+      "why": "",
+      "src": ""
+    },
+    "markitdown-ocr": {
+      "what": "MarkItDown 的 OCR 插件，借助视觉模型读取文件里图片中的文字。",
+      "like": "",
+      "why": "",
+      "src": ""
+    },
+    "/plugin marketplace add blader/humanizer": {
+      "what": "在 Claude Code 里添加 Humanizer 的插件来源。",
+      "like": "",
+      "why": "",
+      "src": ""
+    },
+    "/plugin install humanizer@humanizer": {
+      "what": "在 Claude Code 里安装 Humanizer 插件。",
+      "like": "",
+      "why": "",
+      "src": ""
+    },
+    "npx skills add blader/humanizer --global --agent codex": {
+      "what": "用 npx skills 为 Codex 全局安装 Humanizer。",
+      "like": "",
+      "why": "",
+      "src": ""
+    },
+    "Claude Code 2.1.142": {
+      "what": "Claude Code 的一个版本号。Humanizer 插件要求这个版本或更新。",
+      "like": "",
+      "why": "",
+      "src": ""
+    },
+    "https://gitdiagram.com/mcp": {
+      "what": "GitDiagram 的远程 MCP 服务地址。",
+      "like": "",
+      "why": "",
+      "src": ""
+    },
+    "gitdiagram.com": {
+      "what": "GitDiagram 的网站地址。",
+      "like": "",
+      "why": "",
+      "src": ""
+    },
+    "Private Repos": {
+      "what": "GitDiagram 页面上查看私有仓库的入口。",
+      "like": "",
+      "why": "",
+      "src": ""
+    },
+    "product-marketing": {
+      "what": "marketingskills 里的基础 skill，记录产品、用户和定位，其他 skill 会先读它。",
+      "like": "",
+      "why": "",
+      "src": ""
+    },
+    "npx skills add coreyhaines31/marketingskills": {
+      "what": "用 npx skills 安装 marketingskills，会让你从菜单里选择。",
+      "like": "",
+      "why": "",
+      "src": ""
+    },
+    "npx skills add coreyhaines31/marketingskills --skill cro copywriting": {
+      "what": "用 npx skills 只安装 marketingskills 里的 cro 和 copywriting 两个 skill。",
+      "like": "",
+      "why": "",
+      "src": ""
+    },
+    "--skill cro copywriting": {
+      "what": "npx skills 的选项，指定只安装 cro 和 copywriting。",
+      "like": "",
+      "why": "",
+      "src": ""
+    },
+    "cro": {
+      "what": "conversion rate optimization，转化率优化，让更多访客完成注册、购买等目标动作。",
+      "like": "",
+      "why": "",
+      "src": ""
+    },
+    "aso": {
+      "what": "App Store Optimization，应用商店优化，改进商店页面让应用更容易被找到和下载。",
+      "like": "",
+      "why": "",
+      "src": ""
+    },
+    "copywriting": {
+      "what": "文案写作。",
+      "like": "",
+      "why": "",
+      "src": ""
+    },
+    "A/B 测试": {
+      "what": "把用户分成两组，分别看两个版本，比较哪个效果更好的试验方法。",
+      "like": "像同一道菜做两个口味，看看客人更喜欢哪个。",
+      "why": "",
+      "src": ""
+    },
+    "v2.15.0": {
+      "what": "ui-ux-pro-max-skill 的一个发布版本号。",
+      "like": "",
+      "why": "",
+      "src": ""
+    },
+    "v5.4.0": {
+      "what": "ponytail 的一个发布版本号。",
+      "like": "",
+      "why": "",
+      "src": ""
+    },
+    "v5.0.0": {
+      "what": "Humanizer 的一个发布版本号。",
+      "like": "",
+      "why": "",
+      "src": ""
+    },
+    "v4.1.0": {
+      "what": "Humanizer 的一个发布版本号。",
+      "like": "",
+      "why": "",
+      "src": ""
+    },
+    "v0.1.10": {
+      "what": "MarkItDown 的一个发布版本号。",
+      "like": "",
+      "why": "",
+      "src": ""
+    },
+    "v2.14.63": {
+      "what": "marketingskills 的一个发布版本号。",
+      "like": "",
+      "why": "",
+      "src": ""
+    },
+    "Next Level Builder": {
+      "what": "ui-ux-pro-max-skill 的维护团队。",
+      "like": "",
+      "why": "",
+      "src": ""
+    },
+    "Tailwind CSS": {
+      "what": "一个常用的网页样式框架，用简短的类名写样式。",
+      "like": "",
+      "why": "",
+      "src": ""
+    },
+    "hub / diagram": {
+      "what": "GitHub 仓库网址里的 hub，换成 diagram 后就是 GitDiagram 的图页面地址，例如 gitdiagram.com/owner/repo。",
+      "like": "像把地址里的一个词换掉，就能从仓库首页走到它的导览图。",
+      "why": "不用安装，改一下网址就能看架构图。",
+      "src": "出自 GitDiagram README。"
+    },
+    "github.com": {
+      "what": "GitHub 网站的域名。",
+      "like": "",
+      "why": "",
+      "src": ""
+    },
+    "px": {
+      "what": "像素，屏幕上的长度单位。375px 大约是常见手机屏幕的宽度。",
+      "like": "",
+      "why": "",
+      "src": ""
+    },
+    "packages": {
+      "what": "MarkItDown 仓库里存放各个软件包代码的文件夹。",
+      "like": "",
+      "why": "",
+      "src": ""
+    },
+    "X": {
+      "what": "一个社交平台，原名 Twitter。",
+      "like": "",
+      "why": "",
+      "src": ""
+    },
+    "Humanize this:": {
+      "what": "Humanizer 的一种用法：在这句话后面贴上要改的英文原文。",
+      "like": "",
+      "why": "",
+      "src": "出自 Humanizer README。"
+    },
+    "Humanize this and show the edits.": {
+      "what": "Humanizer 的一种用法：改写并同时列出修改说明。",
+      "like": "",
+      "why": "",
+      "src": "出自 Humanizer README。"
     }
   },
   "aliases": {
@@ -3952,7 +4570,28 @@
     "v3.3.5": "Archify",
     "v0.3.1": "OpenWorker",
     "v0.167.23": "Infisical",
-    "https://raw.githubusercontent.com/tt-a1i/archify/main/llms.txt": "llms.txt"
+    "https://raw.githubusercontent.com/tt-a1i/archify/main/llms.txt": "llms.txt",
+    "nextlevelbuilder/ui-ux-pro-max-skill": "ui-ux-pro-max-skill",
+    "UI UX Pro Max": "ui-ux-pro-max-skill",
+    "DietrichGebert/ponytail": "ponytail",
+    "dietrichgebert/ponytail": "ponytail",
+    "Ponytail": "ponytail",
+    "RinDig/icm-architect": "icm-architect",
+    "microsoft/markitdown": "MarkItDown",
+    "blader/humanizer": "Humanizer",
+    "humanizer": "Humanizer",
+    "ahmedkhaleel2004/gitdiagram": "GitDiagram",
+    "coreyhaines31/marketingskills": "marketingskills",
+    "Python 3.x": "Python 3.x",
+    "Tailwind CSS": "Tailwind CSS",
+    "gh skill install": "gh skill install",
+    "Cloudflare R2": "Cloudflare R2",
+    "R2": "Cloudflare R2",
+    "Workers": "Cloudflare Workers",
+    "PPT": "PPT",
+    "PowerPoint": "PowerPoint",
+    "hub": "hub / diagram",
+    "diagram": "hub / diagram"
   },
   "nowrap": [
     "skills",

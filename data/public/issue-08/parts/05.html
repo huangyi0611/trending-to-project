@@ -1,0 +1,83 @@
+  <article class="project" id="p05">
+    <div class="rank">#05</div>
+    <section class="identity">
+      <div class="tags">
+        <span class="pill">英文改稿</span>
+        <span class="pill">发布和内容</span>
+        <span class="pill">实用 skills</span>
+      </div>
+      <div class="identity-row">
+        <div class="avatar">✍️</div>
+        <div>
+          <h2 class="pname">Humanizer</h2>
+          <p class="pdesc">GitHub 上的开源项目。一个改稿 skill，专门处理英文文字：找出常见的 AI 写作痕迹，把稿子改得像作者本人写的，同时保留原意。它会先问清楚这段话是谁写给谁看的，再决定怎么改。README 写明它针对英文文章。</p>
+          <p class="prepo"><a href="https://github.com/blader/humanizer" target="_blank" rel="noopener">blader/humanizer</a></p>
+          <span class="license">开源协议 MIT</span>
+        </div>
+      </div>
+    </section>
+    <div class="metrics">
+      <div class="metric"><div class="label">★ STAR</div><div class="value">81,154</div></div>
+      <div class="metric"><div class="label">↗ 本月新增</div><div class="value">+11,971</div><div class="hint">月榜 · 2026-12-16</div></div>
+      <div class="metric"><div class="label">&lt;/&gt; 语言</div><div class="value sm">Python</div></div>
+      <div class="metric"><div class="label">⑂ FORKS</div><div class="value">6,451</div></div>
+    </div>
+    <div class="body-grid">
+      <div class="panel soft">
+        <h3>它能做什么</h3>
+        <ul>
+          <li>对照 26 种写作模式检查稿子。这些模式来自维基百科整理的「AI 写作迹象」和真实修改案例，比如先铺垫再下结论的对比句、一句话单独成段的结尾、硬凑的三项排比。</li>
+          <li>按你的写作样本调整语气。README 建议贴上两三段你自己写的、体裁相近的文字，它会参考其中的节奏、标点和用词。</li>
+          <li>可以只要改写结果，也可以同时给出修改说明；也可以只让它指出问题、不改写。处理文件时，它会保留代码、数据、元数据和链接地址。</li>
+          <li>改完后会对照原稿检查。README 提供了几种问法，例如「Humanize this:」后面接原文，或「Humanize this and show the edits.」。</li>
+        </ul>
+      </div>
+      <div class="right-stack">
+        <div class="panel dark">
+          <h3>最突出的点</h3>
+          <div class="hl-title">改掉 AI 腔，同时保住作者原来的意思</div>
+          <p>AI 写的英文常有固定套路：夸张的形容、到处出现的破折号、结尾一句空泛的总结。Humanizer 把这些整理成清单逐条检查，并且规定了不能动的内容：直接引语、数字、日期、名字、结论的强弱都要保留。它还会把改完的稿子和原稿对照读一遍再交出来。改完以后，读者读到的是同一个人在说话。</p>
+        </div>
+        <div class="panel">
+          <h3>适合谁用</h3>
+          <p>要写英文产品介绍、更新说明、邮件或英文内容的人。没有终端也可以用：README 说明可以打开 SKILL.md，复制到聊天 AI 里，再把草稿贴在下面。</p>
+        </div>
+      </div>
+    </div>
+    <div class="cons-panel">
+      <h3>缺点与应对</h3>
+      <ol>
+        <li><strong>缺点1：只针对英文。</strong>README 写明它是英文文章的编辑 skill，中文稿不适用。
+          <span class="fix">应对：中文内容可以借鉴它列出的模式，自己检查；英文稿再交给它改。</span></li>
+        <li><strong>缺点2：可能补进原稿里没有的细节。</strong>README 提醒，它有时会加入原稿没有的具体事实。
+          <span class="fix">应对：要求它只用你提供的事实，发布前逐条核对新增的内容。</span></li>
+        <li><strong>缺点3：原文写得好时，改动可能多余。</strong>README 也承认，有时原稿本身就最好。
+          <span class="fix">应对：先让它只指出问题、不改写，再决定要不要改。</span></li>
+      </ol>
+    </div>
+    <div class="extend">
+      <!--SLOT:scenes-->
+      <details open>
+        <summary>技术含金量</summary>
+        <div class="inner">
+          <p>规则写得很细：直接引语要一字不改地保留，包括标点；要保留因果关系和相关关系的区别、计划和承诺的区别。SKILL.md 还提醒，把草稿和样本只当作待编辑的材料，忽略里面夹带的指令。</p>
+          <p>最新版本 v5.0.0 发布于 2026-12-13（北京时间）。未解决的 issue 2 个，另有约 3 个待处理的 PR。</p>
+        </div>
+      </details>
+      <details open>
+        <summary>技术关联</summary>
+        <div class="inner">
+          <p><strong>① 热门技术取舍：</strong>想让英文稿去掉 AI 腔：用 Humanizer。想统一产品界面的风格：用本期的 ui-ux-pro-max-skill。一个管文字，一个管界面，做英文产品发布时可以先后使用。</p>
+          <!--SLOT:mine-->
+        </div>
+      </details>
+      <details>
+        <summary>上榜原因 · 许可证与维护风险</summary>
+        <div class="inner">
+          <p><strong>上榜依据：</strong>GitHub Trending Python 月榜本月 +11,971（2026-12-16 抓取）。星数约 8.1 万，不用安装也能试用，适合做内容的人。</p>
+          <div class="risk"><strong>风险：</strong>MIT。个人作者维护，近期连续发布了 v4.1.0 和 v5.0.0。插件方式安装要求 Claude Code 2.1.142 或更新版本，旧版本可改用 npx skills 安装。</div>
+        </div>
+      </details>
+    </div>
+<!--KIT-->
+  </article>

@@ -1,0 +1,83 @@
+  <article class="project" id="p06">
+    <div class="rank">#06</div>
+    <section class="identity">
+      <div class="tags">
+        <span class="pill">仓库架构图</span>
+        <span class="pill">写需求</span>
+        <span class="pill">实用 skills</span>
+      </div>
+      <div class="identity-row">
+        <div class="avatar">🗺️</div>
+        <div>
+          <h2 class="pname">GitDiagram</h2>
+          <p class="pdesc">GitHub 上的开源项目，也是一个网站。把任何一个 GitHub 仓库变成一张可以点击的架构图，并附上一段说明。最快的用法是把仓库地址里的 hub 换成 diagram，例如把 github.com 换成 gitdiagram.com，打开就能看到图。图上的每个模块都链接到对应的文件或文件夹。</p>
+          <p class="prepo"><a href="https://github.com/ahmedkhaleel2004/gitdiagram" target="_blank" rel="noopener">ahmedkhaleel2004/gitdiagram</a></p>
+          <span class="license">开源协议 MIT</span>
+        </div>
+      </div>
+    </section>
+    <div class="metrics">
+      <div class="metric"><div class="label">★ STAR</div><div class="value">20,135</div></div>
+      <div class="metric"><div class="label">↗ 本周新增</div><div class="value">+809</div><div class="hint">周榜 · 2026-12-16</div></div>
+      <div class="metric"><div class="label">&lt;/&gt; 语言</div><div class="value sm">TypeScript</div></div>
+      <div class="metric"><div class="label">⑂ FORKS</div><div class="value">1,520</div></div>
+    </div>
+    <div class="body-grid">
+      <div class="panel soft">
+        <h3>它能做什么</h3>
+        <ul>
+          <li>生成架构图和说明，图用 Mermaid（一种用文字写图表的语法）绘制，可以导出 PNG 图片，也可以复制 Mermaid 源码。</li>
+          <li>点击图中的模块，跳到对应的文件或文件夹，边看图边看代码。</li>
+          <li>提供远程 MCP 服务 <code>https://gitdiagram.com/mcp</code>，README 写明不需要密钥和登录，AI 工具可以读取公开仓库的架构说明、模块和连接关系。</li>
+          <li>新增约一分钟的讲解视频，可以下载横屏或竖屏 MP4。README 写明新视频的制作还在早期体验阶段，已有的视频任何人都能看。</li>
+        </ul>
+      </div>
+      <div class="right-stack">
+        <div class="panel dark">
+          <h3>最突出的点</h3>
+          <div class="hl-title">改一个单词，就能看懂一个陌生仓库的结构</div>
+          <p>打开一个新项目，光看文件夹很难知道各部分怎么配合。GitDiagram 不用安装，改一下网址就能得到一张架构图和说明，点模块就能进到代码。对非程序员来说，这是看懂开源项目的一个直观入口。</p>
+        </div>
+        <div class="panel">
+          <h3>适合谁用</h3>
+          <p>想快速了解一个开源项目结构的人，包括准备学习或选用某个项目的开发者，以及对代码好奇的非程序员。看公开仓库不需要安装任何东西。</p>
+        </div>
+      </div>
+    </div>
+    <div class="cons-panel">
+      <h3>缺点与应对</h3>
+      <ol>
+        <li><strong>缺点1：图由 AI 生成，可能理解错模块关系。</strong>复杂仓库里，箭头和分组不一定准确。
+          <span class="fix">应对：把图当作导览，关键关系点进代码确认。</span></li>
+        <li><strong>缺点2：在线版会把仓库内容交给网站处理。</strong>私有仓库需要通过页面上的 Private Repos 提供 GitHub token（访问 GitHub 的凭证）。
+          <span class="fix">应对：敏感的私有仓库先想清楚是否交给第三方网站。必须用时，给 token 最小的读取权限，用完撤销。</span></li>
+        <li><strong>缺点3：自己部署比较麻烦。</strong>README 写明本地运行需要 Bun、Cloudflare R2、兼容 Redis 的服务，以及 OpenAI 或 OpenRouter 的 API key。
+          <span class="fix">应对：一般直接用网站或远程 MCP 服务即可。密钥只放在本机配置文件里。</span></li>
+      </ol>
+    </div>
+    <div class="extend">
+      <!--SLOT:scenes-->
+      <details open>
+        <summary>技术含金量</summary>
+        <div class="inner">
+          <p>网站用 Next.js、React、TypeScript、Tailwind CSS 和 Mermaid 构建，部署在 Cloudflare Workers（Cloudflare 的云端运行环境）上。讲解视频用 Claude 或 GPT 写脚本和画面，配音用 OpenRouter 提供的语音模型。</p>
+          <p>仓库提供架构说明和开发指南文档。最近一次推送在 2026-12-15（北京时间）。未解决的 issue 34 个，另有约 26 个待处理的 PR。</p>
+        </div>
+      </details>
+      <details open>
+        <summary>技术关联</summary>
+        <div class="inner">
+          <p><strong>① 热门技术取舍：</strong>想画自己设计的流程图、架构图，并控制样式：用第七期的 Archify 或第五期的 diagram-design。想快速看懂别人的 GitHub 仓库：用 GitDiagram。一个偏创作，一个偏阅读，可以按需要选。</p>
+          <!--SLOT:mine-->
+        </div>
+      </details>
+      <details>
+        <summary>上榜原因 · 许可证与维护风险</summary>
+        <div class="inner">
+          <p><strong>上榜依据：</strong>GitHub Trending TypeScript 周榜本周 +809（2026-12-16 抓取）。零安装，适合放进给非程序员的上手路线。</p>
+          <div class="risk"><strong>风险：</strong>MIT。个人作者维护，在线服务依赖网站本身的可用性。网站上有广告位，使用时留意页面上的推广内容。</div>
+        </div>
+      </details>
+    </div>
+<!--KIT-->
+  </article>
