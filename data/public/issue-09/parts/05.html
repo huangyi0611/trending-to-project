@@ -1,0 +1,83 @@
+  <article class="project" id="p05">
+    <div class="rank">#05</div>
+    <section class="identity">
+      <div class="tags">
+        <span class="pill">接口逆向</span>
+        <span class="pill">API 客户端</span>
+        <span class="pill">编程提效</span>
+      </div>
+      <div class="identity-row">
+        <div class="avatar">🔌</div>
+        <div>
+          <h2 class="pname">reverse-api-engineer</h2>
+          <p class="pdesc">GitHub 上的开源项目（简称 rae）。面对一个没有官方开放 API（应用程序接口）的网站，你只要说出想拿什么数据，然后自己点一遍网页或让 Agent 去点一遍，rae 会读取页面背后的网络请求，自动用你指定的语言写出带类型的 API 客户端代码，并实测验证它能跑通。</p>
+          <p class="prepo"><a href="https://github.com/kalil0321/reverse-api-engineer" target="_blank" rel="noopener">kalil0321/reverse-api-engineer</a></p>
+          <span class="license">开源协议 MIT</span>
+        </div>
+      </div>
+    </section>
+    <div class="metrics">
+      <div class="metric"><div class="label">★ STAR</div><div class="value">16,145</div></div>
+      <div class="metric"><div class="label">↗ 本周新增</div><div class="value">+7,506</div><div class="hint">周榜 · 2026-12-31</div></div>
+      <div class="metric"><div class="label">&lt;/&gt; 语言</div><div class="value sm">Python</div></div>
+      <div class="metric"><div class="label">⑂ FORKS</div><div class="value">1,493</div></div>
+    </div>
+    <div class="body-grid">
+      <div class="panel soft">
+        <h3>它能做什么</h3>
+        <ul>
+          <li>把人工抓包变成半自动或全自动流程：自己打开页面点几下，或者交给 Agent 浏览，rae 负责分析背后的请求路径、参数和返回字段。</li>
+          <li>生成目标语言的带类型客户端代码（如 TypeScript 或 Python），并自动跑一遍验证请求是否真的拿到数据。</li>
+          <li>默认识别并隐藏常见凭据，避免把你的 Cookie 或 Token 直接喂给大模型；支持用 <code>purge</code> 命令一键清理本地保存的录制和对话记录。</li>
+          <li>直接运行在本机，兼容 Claude Code、Codex、Cursor、OpenCode、Copilot 等主流编程 Agent。</li>
+        </ul>
+      </div>
+      <div class="right-stack">
+        <div class="panel dark">
+          <h3>最突出的点</h3>
+          <div class="hl-title">从「F12 手抄请求」到「直接交付验过的客户端代码」</div>
+          <p>过去对接没有文档的网页数据源，要在浏览器开发者工具里翻几十条请求、拼参数、补类型、测报错，动辄花掉半天。rae 把整套动作压缩成「逛一遍页面 → 生成带类型代码 → 实测通过」，还默认对模型屏蔽已识别的凭据，大幅降低手误把登录态贴进对话的风险。</p>
+        </div>
+        <div class="panel">
+          <h3>适合谁用</h3>
+          <p>经常要整合第三方公开数据、做内部效率工具、或调试自家前端与后端交互协议的全栈独立开发者和自动化脚本作者。</p>
+        </div>
+      </div>
+    </div>
+    <div class="cons-panel">
+      <h3>缺点与应对</h3>
+      <ol>
+        <li><strong>缺点1：非官方接口随时可能改字段、加签名或封禁。</strong>逆向出来的客户端没有稳定性承诺。
+          <span class="fix">应对：只用于个人工具、原型验证或数据探索；如果做成正式产品依赖，要加报错兜底和降级提示，并优先寻找官方 API。</span></li>
+        <li><strong>缺点2：涉及目标网站使用条款与合规边界。</strong>对需要登录或受版权保护的站点抓接口可能违规。
+          <span class="fix">应对：优先针对公开信息页或自家产品页面使用；绝不绕过付费墙或侵犯他人隐私数据。</span></li>
+        <li><strong>缺点3：仓库 README 很精简，详细配置需跳转官网文档查看。</strong>
+          <span class="fix">应对：装好后对照官网 Quick start 文档，养成每次试完都运行 <code>purge</code> 清理本地录制的好习惯。</span></li>
+      </ol>
+    </div>
+    <div class="extend">
+      <!--SLOT:scenes-->
+      <details open>
+        <summary>技术含金量</summary>
+        <div class="inner">
+          <p>它抓住了 AI 写爬虫最容易翻车的两个点：一是网页 DOM（页面结构树）天天变，改走底层 JSON 接口更稳、省 Token；二是直接把网络录制喂给大模型容易泄露认证信息，因此把「凭据脱敏」和「生成后实测」做成了默认能力。</p>
+          <p>安装极简，一条 <code>uv tool install reverse-api-engineer</code> 即可运行。迭代频率高，最新版本 v0.20.0（2026-12-28 发布），当前未解决 issue 4 个、待处理 PR 20 个。</p>
+        </div>
+      </details>
+      <details open>
+        <summary>技术关联</summary>
+        <div class="inner">
+          <p><strong>① 热门技术取舍：</strong>只需要把网页文字读给 AI 看：用第六期的 Firecrawl 或本期的 Agent Reach。需要把某个站点的结构化数据稳定接进自己的代码库并长期复用：用 reverse-api-engineer 生成带类型的客户端。第五期的 CLI-Anything 侧重给本地软件套命令行，rae 侧重给网站套 API 客户端。</p>
+          <!--SLOT:mine-->
+        </div>
+      </details>
+      <details>
+        <summary>上榜原因 · 许可证与维护风险</summary>
+        <div class="inner">
+          <p><strong>上榜依据：</strong>GitHub Trending 总周榜和 Python 周榜本周 +7,506（2026-12-31 抓取），总星数 16,145，刚发布 v0.20.0。</p>
+          <div class="risk"><strong>风险：</strong>MIT 协议，宽松。但项目仍在 0.x 快速演进期，命令和输出结构可能变动；使用时务必遵守目标站点条款，且永远核查它有没有漏掉自定义 Header 里的敏感凭据。</div>
+        </div>
+      </details>
+    </div>
+<!--KIT-->
+  </article>

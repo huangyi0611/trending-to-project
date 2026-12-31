@@ -1,0 +1,84 @@
+  <article class="project featured" id="p01">
+    <div class="rank">#01</div>
+    <div class="rec-banner">★ 本期最推荐</div>
+    <section class="identity">
+      <div class="tags">
+        <span class="pill">代码做视频</span>
+        <span class="pill">动效设计</span>
+        <span class="pill">实用 skills</span>
+      </div>
+      <div class="identity-row">
+        <div class="avatar">🎬</div>
+        <div>
+          <h2 class="pname">Cinetic Studio</h2>
+          <p class="pdesc">GitHub 上的开源项目。一个给编程 AI 用的动态设计与发布片制作 skill（教 AI 按专业流程做事的说明包）。你把产品发布、功能演示或科普短片的需求发给它，它会带着 AI 写脚本、排分镜、做图形动效、卡音乐节奏并检查导出成片。最后交给你的既是一条 1080p60（高清每秒 60 帧）的视频，也是一套随时能改颜色、改文案、重导出的源码。</p>
+          <p class="prepo"><a href="https://github.com/Leonxlnx/cinetic" target="_blank" rel="noopener">Leonxlnx/cinetic</a></p>
+          <span class="license">开源协议 MIT</span>
+        </div>
+      </div>
+    </section>
+    <div class="metrics">
+      <div class="metric"><div class="label">★ STAR</div><div class="value">16,420</div></div>
+      <div class="metric"><div class="label">↗ 本月新增</div><div class="value">+14,739</div><div class="hint">月榜 · 2026-12-31</div></div>
+      <div class="metric"><div class="label">&lt;/&gt; 语言</div><div class="value sm">TypeScript</div></div>
+      <div class="metric"><div class="label">⑂ FORKS</div><div class="value">1,055</div></div>
+    </div>
+    <div class="body-grid">
+      <div class="panel soft">
+        <h3>它能做什么</h3>
+        <ul>
+          <li>按导演流程拆解短片。把一段产品简介拆成脚本、镜头节奏、动态排版和配乐卡点，输出完整可编辑项目，包括独立的人声、音乐、音效轨和字幕文件。</li>
+          <li>v3.1 新加了三项视觉玩法：把动态画面嵌进文字轮廓里（字母遮罩）、让文字沿曲线路径排布，以及用内置的 <code>assets/phrasing.html</code> 在浏览器里对着语音波形拖放每个词的出现时间。</li>
+          <li>改细节像改配置一样快。官方示例里，改一行 <code>ink = "Cobalt"</code> 到 <code>"Coral"</code> 就能先渲染一帧静态图确认配色，满意后再导出整段动画。</li>
+          <li>同时兼容新旧两条路线：新片用 Cinetic Studio（支持你自己的渲染器或自带的 Python + FFmpeg 本地工具链），旧项目也能继续用仓库里的 Cinetic 2 Remotion 套件。</li>
+        </ul>
+      </div>
+      <div class="right-stack">
+        <div class="panel dark">
+          <h3>最突出的点</h3>
+          <div class="hl-title">把「剪片子」变成可复盘、可改字的工程源码</div>
+          <p>文生视频模型每次抽卡结果都漂移，想改一个字或换个品牌色就得重抽。Cinetic Studio 让 AI 用代码控制每一个镜头、字体和节拍，改一句话、换一套色板都精确可控。最惊艳的是 <code>phrasing.html</code> 波形卡点编辑器：非程序员也能直接双击打开浏览器，拖着单词对齐自己的旁白，再导出成动画代码或 HTML 镜头。</p>
+        </div>
+        <div class="panel">
+          <h3>适合谁用</h3>
+          <p>要做产品上线发布片、App 功能演示、小红书或 X 传播短片的独立开发者；也适合想学动态排版、镜头节奏的设计师和内容创作者。</p>
+        </div>
+      </div>
+    </div>
+    <div class="cons-panel">
+      <h3>缺点与应对</h3>
+      <ol>
+        <li><strong>缺点1：本地导出高清视频要装一串图形和音视频依赖。</strong>README 写明需要 Python 3.10+、FFmpeg（带 libx264 和 ffprobe），还要 pip 安装 numpy、scipy、skia-python、uharfbuzz、opencv-python-headless；逐帧导出 Canvas 还要加 Playwright 和 Chromium。
+          <span class="fix">应对：第一天先在浏览器里试玩 interactive studies 和 phrasing.html，确认喜欢这种风格再让 AI 在单独的虚拟环境里装渲染依赖。</span></li>
+        <li><strong>缺点2：擅长图形排版、产品演示和科普动效，不适合实拍人物或电影级写实画面。</strong>
+          <span class="fix">应对：把实拍录屏当素材嵌进镜头里，文字转场、数据高亮和片头片尾交给 Cinetic Studio 做。</span></li>
+        <li><strong>缺点3：审片和微调节奏仍需要人把关。</strong>AI 一次生成的镜头有时会偏长或字号偏小。
+          <span class="fix">应对：先只做 15–20 秒短片，先出单帧静态图检查配色和可读性，再渲染完整成片。</span></li>
+      </ol>
+    </div>
+    <div class="extend">
+      <!--SLOT:scenes-->
+      <details open>
+        <summary>技术含金量</summary>
+        <div class="inner">
+          <p>它的底层思路很扎实：把动效导演的经验拆成结构化参考文档（分镜、运动设计、节奏表）加上轻量本地脚本，用 <code>skia-python</code>（跨平台 2D 图形引擎的 Python 接口）和 <code>uharfbuzz</code>（专业文字排版引擎）精确渲染矢量字形和遮罩，再用 FFmpeg 封装音画。</p>
+          <p>仓库把 40 秒 1080p60 发布片的十章源码、独立音轨和英文字幕全部打包放进 Release，方便直接拆解学习。维护活跃，最新版本 v3.1.0（2026-12-26 发布），当前未解决的 issue 8 个、待处理 PR 63 个。</p>
+        </div>
+      </details>
+      <details open>
+        <summary>技术关联</summary>
+        <div class="inner">
+          <p><strong>① 热门技术取舍：</strong>想快速把现成录屏裁成短视频：用第六期的 ffmpeg-skill 或第五期的 AutoClip。想从零做出有设计感、字形和节奏高度统一的产品发布片：用 Cinetic Studio。第一期的 HyperFrames 同样偏视频框架，Cinetic Studio 的优势在于直接打包成编程 Agent 可调用的 skill，并且自带浏览器波形卡点工具。</p>
+          <!--SLOT:mine-->
+        </div>
+      </details>
+      <details>
+        <summary>上榜原因 · 许可证与维护风险</summary>
+        <div class="inner">
+          <p><strong>上榜依据：</strong>GitHub Trending 总月榜本月 +14,739、TypeScript 周榜 +5,078（2026-12-31 抓取）。星数 16,420，MIT 许可，直接切中独立开发者「产品做好了但不会拍好看宣传片」的痛点，选作本期最推荐。</p>
+          <div class="risk"><strong>风险：</strong>MIT 协议，个人和商用都很宽松。仓库以个人作者 Leonxlnx 主导维护，PR 积压 63 个、issue 仅 8 个，说明作者按自己的节奏挑合代码，使用前建议锁定到具体 Release 版本。</div>
+        </div>
+      </details>
+    </div>
+<!--KIT-->
+  </article>

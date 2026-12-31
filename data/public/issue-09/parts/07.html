@@ -1,0 +1,83 @@
+  <article class="project" id="p07">
+    <div class="rank">#07</div>
+    <section class="identity">
+      <div class="tags">
+        <span class="pill">安全沙盒</span>
+        <span class="pill">AI 代码执行</span>
+        <span class="pill">后端安全</span>
+      </div>
+      <div class="identity-row">
+        <div class="avatar">🛡️</div>
+        <div>
+          <h2 class="pname">Monty</h2>
+          <p class="pdesc">GitHub 上的开源项目，由 Pydantic 团队用 Rust 编写。它是一个专门用来跑「AI 生成的 Python 代码」的安全沙盒。不用起笨重的 Docker 容器，从运行池拿一个新沙盒不到 1 毫秒；沙盒里压根不存在文件系统、环境变量和网络，代码只能通过你亲手递进去的函数和挂载点和外界对话。</p>
+          <p class="prepo"><a href="https://github.com/pydantic/monty" target="_blank" rel="noopener">pydantic/monty</a></p>
+          <span class="license">开源协议 MIT</span>
+        </div>
+      </div>
+    </section>
+    <div class="metrics">
+      <div class="metric"><div class="label">★ STAR</div><div class="value">10,528</div></div>
+      <div class="metric"><div class="label">↗ 本周新增</div><div class="value">+881</div><div class="hint">Rust 周榜 · 2026-12-31</div></div>
+      <div class="metric"><div class="label">&lt;/&gt; 语言</div><div class="value sm">Rust</div></div>
+      <div class="metric"><div class="label">⑂ FORKS</div><div class="value">634</div></div>
+    </div>
+    <div class="body-grid">
+      <div class="panel soft">
+        <h3>它能做什么</h3>
+        <ul>
+          <li>用极低延迟安全执行 LLM 写出的 Python 3.15 子集代码：本地运行池启动低于 1 ms（官网对比远程沙盒服务约 1500 ms）。</li>
+          <li>默认零权限隔离：沙盒内没有硬盘文件、没有环境变量、没有联网能力；宿主通过 <code>external_lookup</code> 显式传入允许调用的函数（比如查价格、查数据库只读接口），沙盒只能拿到返回值。</li>
+          <li>原生跨语言嵌入：提供 Python（<code>pydantic-monty</code>）、JavaScript/TypeScript（<code>@pydantic/monty</code>）和 Rust（<code>monty</code>）三个官方包，社区还有 Go 和 Dart/Flutter 绑定。</li>
+          <li>支持资源上限控制与运行快照（snapshots），也是 Pydantic AI 里 Code Mode 的底层引擎；另提供托管在 Pydantic Logfire 里的 Agent Sandboxes（约 20 ms）。</li>
+        </ul>
+      </div>
+      <div class="right-stack">
+        <div class="panel dark">
+          <h3>最突出的点</h3>
+          <div class="hl-title">把「跑一段 AI 代码」从秒级容器降成毫秒级函数调用</div>
+          <p>给 AI 产品加「让模型写段 Python 算数据、做统计」功能，最头疼的就是安全：裸跑 <code>exec()</code> 等于把服务器钥匙交给模型，起 Docker 或云端沙盒又慢又贵。Monty 用 Rust 重写受限 Python 解释器，既做到亚毫秒启动、像普通库一样 <code>pip/npm</code> 直接装，又从根上砍掉了文件系统和网络访问面。</p>
+        </div>
+        <div class="panel">
+          <h3>适合谁用</h3>
+          <p>正在给自己的 Web/App 后端加入 AI 数据分析、自定义公式计算、或 Agent Code Mode（让模型写代码调工具）的全栈与后端开发者。</p>
+        </div>
+      </div>
+    </div>
+    <div class="cons-panel">
+      <h3>缺点与应对</h3>
+      <ol>
+        <li><strong>缺点1：只支持 Python 子集，不能随便 import 第三方 C 扩展库（如 pandas、torch）。</strong>
+          <span class="fix">应对：把数据计算、规则筛选、聚合逻辑放进 Monty；重度计算或外部请求做成宿主函数，通过 <code>external_lookup</code> 暴露给沙盒调用。</span></li>
+        <li><strong>缺点2：宿主传进去的函数如果本身不安全，沙盒一样可能越权。</strong>沙盒只管隔离自己，不管你开放的接口。
+          <span class="fix">应对：传给沙盒的宿主函数一律做最小权限设计（只读、白名单、参数校验），绝不把写库或读密钥的函数塞进去。</span></li>
+        <li><strong>缺点3：需要配置超时和内存上限，防止死循环耗尽宿主 CPU。</strong>
+          <span class="fix">应对：上线前按文档的 resource-limits 章节统一加上时间与内存限制，并用单元测试覆盖异常脚本。</span></li>
+      </ol>
+    </div>
+    <div class="extend">
+      <!--SLOT:scenes-->
+      <details open>
+        <summary>技术含金量</summary>
+        <div class="inner">
+          <p>安全工程里有一条硬原则：能靠架构「不存在」解决的权限，就不靠黑名单去「拦截」。Monty 内部压根没有实现 OS 文件系统和 socket 网络栈，所有外部交互都走显式声明的宿主回调；这种能力模型配合 Rust 的内存安全与亚毫秒池化，让「代码即工具调用」真正在普通后端里变得实用。</p>
+          <p>背后是 Python 生态知名团队 Pydantic，文档完备（含与 Docker、Pyodide、WASI 的对比）。最新版本 v1.7.0（2026-11-24），2026-12-28 仍有提交，未解决 issue 120 个、待处理 PR 274 个。</p>
+        </div>
+      </details>
+      <details open>
+        <summary>技术关联</summary>
+        <div class="inner">
+          <p><strong>① 热门技术取舍：</strong>保护项目密钥不泄露到 Git：用第七期的 Infisical。给本机桌面 AI 加人工审批：用第七期的 OpenWorker。要在自己写的后端服务里安全执行模型生成的 Python 代码：用 Monty。它们分别守住「密钥防泄」「人工审批」「代码沙盒」三道防线。</p>
+          <!--SLOT:mine-->
+        </div>
+      </details>
+      <details>
+        <summary>上榜原因 · 许可证与维护风险</summary>
+        <div class="inner">
+          <p><strong>上榜依据：</strong>GitHub Trending Rust 周榜本周 +881（2026-12-31 抓取），总星数 10,528，Pydantic 官方出品，解决 AI 应用落地的真实安全痛点。</p>
+          <div class="risk"><strong>风险：</strong>MIT 协议，非常宽松。但需注意 Monty 目前 issue 和 PR 数量较多（120 / 274），说明语言子集兼容性和边界问题仍在快速补齐，用于生产前务必先读官方 limitations 文档并做好压测。</div>
+        </div>
+      </details>
+    </div>
+<!--KIT-->
+  </article>

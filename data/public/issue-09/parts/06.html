@@ -1,0 +1,83 @@
+  <article class="project" id="p06">
+    <div class="rank">#06</div>
+    <section class="identity">
+      <div class="tags">
+        <span class="pill">本地优先</span>
+        <span class="pill">会议纪要</span>
+        <span class="pill">Rust 原生界面</span>
+      </div>
+      <div class="identity-row">
+        <div class="avatar">🎙️</div>
+        <div>
+          <h2 class="pname">anarlog</h2>
+          <p class="pdesc">GitHub 上的开源项目（前身为 Hyprnote）。一个本地优先、开源的 AI 会议记事本，定位是 Granola 的开源替代品。开会时它不会往会议室里拉一个显眼的录制机器人，直接监听你电脑的音频，支持本机语音转文字，所有笔记存在本地 SQLite（单文件轻型数据库）里，还自带命令行和本地 MCP 给 AI 助手检索。</p>
+          <p class="prepo"><a href="https://github.com/fastrepl/anarlog" target="_blank" rel="noopener">fastrepl/anarlog</a></p>
+          <span class="license">开源协议 MIT</span>
+        </div>
+      </div>
+    </section>
+    <div class="metrics">
+      <div class="metric"><div class="label">★ STAR</div><div class="value">15,462</div></div>
+      <div class="metric"><div class="label">↗ 本周新增</div><div class="value">+1,867</div><div class="hint">Rust 周榜 · 2026-12-31</div></div>
+      <div class="metric"><div class="label">&lt;/&gt; 语言</div><div class="value sm">Rust</div></div>
+      <div class="metric"><div class="label">⑂ FORKS</div><div class="value">1,121</div></div>
+    </div>
+    <div class="body-grid">
+      <div class="panel soft">
+        <h3>它能做什么</h3>
+        <ul>
+          <li>无机器人静默记录：直接采集本机设备音频，不管是线上会议、英文课程还是播客讨论，都不会在对方屏幕弹出一个「录音 Bot 已加入」。</li>
+          <li>语音转写和摘要模型完全解耦：可以纯本机跑转写，也可以自填 API Key（BYOK，自带密钥），或者按需选官方云端，两者互不绑死。</li>
+          <li>数据完全归你：笔记存进本机 SQLite，无需云账号也能用；每次发版都附带 SHA-256 校验值。</li>
+          <li>内置 <code>anarlog</code> 命令行与本地 stdio MCP 服务（<code>anarlog mcp</code>），不开任何网络端口，不向官方服务器传数据，就能让编程 AI 搜索你的会议记录。</li>
+        </ul>
+      </div>
+      <div class="right-stack">
+        <div class="panel dark">
+          <h3>最突出的点</h3>
+          <div class="hl-title">2.0 换用 Rust 原生 GPUI 重写，冷启动快 17 倍、内存降到 52 MiB</div>
+          <p>很多桌面 AI 工具套个网页壳（WebView），开一天吃掉 1 GB 内存。anarlog 2.0 彻底放弃 Tauri + WebView，用 Rust 的 GPUI 原生重写界面，同时保持原本地 SQLite 数据库不变。官方 macOS 实测（5,000 条笔记列表）：冷启动从 4,404.8 ms 降到 248.7 ms，空闲内存从 985.1 MiB 降到 52.2 MiB，堪称桌面端性能优化的教科书样本。</p>
+        </div>
+        <div class="panel">
+          <h3>适合谁用</h3>
+          <p>经常开客户沟通会、做英文面试/口语练习、或者看重隐私不愿把录音传上云端的独立开发者、自由职业者和非程序员上班族。</p>
+        </div>
+      </div>
+    </div>
+    <div class="cons-panel">
+      <h3>缺点与应对</h3>
+      <ol>
+        <li><strong>缺点1：系统版本门槛明确。</strong>README 写明 macOS 需要 15 或更新版本；Windows 和 Linux 构建目前标为 Beta，且 Linux 需较新的 glibc 2.39+。
+          <span class="fix">应对：macOS 用户先确认系统已在 macOS 15+，再用 <code>brew install --cask anarlog</code> 安装；旧系统或 Windows/Linux 用户先拿非关键会议试跑。</span></li>
+        <li><strong>缺点2：Mac App Store 版本不含 CLI 和本地 MCP。</strong>README 注明需要从官网直装版开启，或用 <code>cargo install --locked --path apps/cli</code> 自行编译。
+          <span class="fix">应对：想接 Claude Code / Cursor 查会议笔记，直接走 Homebrew 或官网 DMG 直装版，别从 App Store 装。</span></li>
+        <li><strong>缺点3：项目曾多次改名（Hyprnote → char → anarlog），且有商业企业版并行。</strong>
+          <span class="fix">应对：社区桌面版明确保持 MIT 开源、可源码编译；关注官方 changelog 即可，本地 SQLite 也能随时导出，不怕被锁定。</span></li>
+      </ol>
+    </div>
+    <div class="extend">
+      <!--SLOT:scenes-->
+      <details open>
+        <summary>技术含金量</summary>
+        <div class="inner">
+          <p>除了令人震撼的 GPUI 重写数据（启动耗时缩减 94%、空闲内存缩减 95%），它的架构边界也非常克制：音频采集与转写、大模型总结、本地 SQLite 存储、本地 stdio MCP 四层各司其职。通过单个可执行文件同时提供 CLI 和零端口本地 MCP，是给桌面 App 接 AI Agent 的极佳范式。</p>
+          <p>维护极其活跃，最新版本 <code>desktop_v2.0.22</code> 发布于 2026-12-25，2026-12-31 当天仍有提交，未解决 issue 5 个、待处理 PR 46 个。</p>
+        </div>
+      </details>
+      <details open>
+        <summary>技术关联</summary>
+        <div class="inner">
+          <p><strong>① 热门技术取舍：</strong>管理自己的 Markdown 知识库：用第六期的 obsidian-skills。让 Agent 拥有跨对话长期归纳记忆：用第七期的 Hindsight。把日常口头会议、语音讨论沉淀成不进云端、又能被 AI 检索的文字档案：用 anarlog。录完后还能把重点整理进笔记库。</p>
+          <!--SLOT:mine-->
+        </div>
+      </details>
+      <details>
+        <summary>上榜原因 · 许可证与维护风险</summary>
+        <div class="inner">
+          <p><strong>上榜依据：</strong>GitHub Trending Rust 周榜本周 +1,867（2026-12-31 抓取），总星数 15,462，2.0 GPUI 重写引发桌面端开发者广泛讨论。</p>
+          <div class="risk"><strong>风险：</strong>社区客户端采用 MIT 协议；团队另提供商业许可的企业管控功能与托管云端服务。录制他人会议前，务必提前告知参会者并遵守当地录音合规要求。</div>
+        </div>
+      </details>
+    </div>
+<!--KIT-->
+  </article>

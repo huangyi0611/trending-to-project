@@ -1,0 +1,83 @@
+  <article class="project" id="p04">
+    <div class="rank">#04</div>
+    <section class="identity">
+      <div class="tags">
+        <span class="pill">官方 skill 库</span>
+        <span class="pill">UI设计</span>
+        <span class="pill">调研配图</span>
+      </div>
+      <div class="identity-row">
+        <div class="avatar">✨</div>
+        <div>
+          <h2 class="pname">Gemini DemoLab</h2>
+          <p class="pdesc">GitHub 上的开源项目，由 Google Gemini 团队官方发布。里面整理了 4 个专门打磨过的 Agent skill，覆盖深度多代理调研、前端界面设计、4K 滚动视差叙事网站，以及把调研证据自动画成干净 HTML/SVG 图表与剖面插图的视觉工作流。</p>
+          <p class="prepo"><a href="https://github.com/google-gemini/demolab" target="_blank" rel="noopener">google-gemini/demolab</a></p>
+          <span class="license">开源协议 Apache-2.0</span>
+        </div>
+      </div>
+    </section>
+    <div class="metrics">
+      <div class="metric"><div class="label">★ STAR</div><div class="value">12,116</div></div>
+      <div class="metric"><div class="label">↗ 本月新增</div><div class="value">+9,640</div><div class="hint">月榜 · 2026-12-31</div></div>
+      <div class="metric"><div class="label">&lt;/&gt; 语言</div><div class="value sm">JavaScript</div></div>
+      <div class="metric"><div class="label">⑂ FORKS</div><div class="value">752</div></div>
+    </div>
+    <div class="body-grid">
+      <div class="panel soft">
+        <h3>它能做什么</h3>
+        <ul>
+          <li><code>gemini-frontend-design</code>：按需求定制网页和 Web 应用界面，系统规定首屏格式、版面、配色、字体、定制图像、文案和动效。</li>
+          <li><code>deep-research</code>：把复杂调研拆给多个并行子代理，各自查一手信源、交叉核实，最后汇总成带引用的深度报告。</li>
+          <li><code>research-visuals</code>：配合 <code>deep-research</code>，把核实过的证据转成极简「减法风格」的独立 HTML/SVG 图表、结构图、硬件剖面图和地图，表格保持原生可读。</li>
+          <li><code>nano-banana-parallax</code>：利用图像原生透明通道、Node.js + sharp 的 RGBA（红绿蓝加透明度）流水线和 Playwright 像素对比度自动质检，做出随滚动变化的 4K 2.5D 视差故事页。</li>
+        </ul>
+      </div>
+      <div class="right-stack">
+        <div class="panel dark">
+          <h3>最突出的点</h3>
+          <div class="hl-title">自带盲测数据的「减法配图」和像素级对比度质检</div>
+          <p>很多 AI 调研报告只会贴几张丑陋的 Mermaid 流程图。Gemini DemoLab 的 <code>research-visuals</code> 走减法视觉路线，把原生表格和定制 HTML/SVG 图表结合起来，README 公布在 40 个主题、80 组盲测里 78 次胜过默认 Mermaid 图；<code>nano-banana-parallax</code> 更是直接用 Playwright 检查文字和背景的 WCAG（无障碍对比度）是否达标。</p>
+        </div>
+        <div class="panel">
+          <h3>适合谁用</h3>
+          <p>想把落地页、深度长文和图文报告做出「大厂官方 Demo 质感」的独立开发者、设计师和内容创作者；也适合研究 Google 团队怎么写高质量 skill 的人。</p>
+        </div>
+      </div>
+    </div>
+    <div class="cons-panel">
+      <h3>缺点与应对</h3>
+      <ol>
+        <li><strong>缺点1：部分能力强依赖 Gemini 生态模型。</strong><code>nano-banana-parallax</code> 和 <code>research-visuals</code> 里的透明抠图依赖 Gemini Nano Banana 3；评测数据也是在 Gemini 4 模型上测的。
+          <span class="fix">应对：把 <code>gemini-frontend-design</code> 和 <code>research-visuals</code> 里的纯 HTML/SVG 排版规范先拿来用，这部分不挑模型；需要原生透明图时再接对应模型。</span></li>
+        <li><strong>缺点2：视差故事页默认偏向摄影驱动的展示页，不包含结账等复杂业务流程。</strong>
+          <span class="fix">应对：把它用在产品官网首页或专题故事页，业务功能页保持简洁常规布局。</span></li>
+        <li><strong>缺点3：仓库较新，尚未打正式 Release 版本标签。</strong>
+          <span class="fix">应对：用 <code>npx skills add google-gemini/demolab --skill ...</code> 按需只装 1 个 skill，别一口气全装进全局上下文。</span></li>
+      </ol>
+    </div>
+    <div class="extend">
+      <!--SLOT:scenes-->
+      <details open>
+        <summary>技术含金量</summary>
+        <div class="inner">
+          <p>作为一线模型团队放出的实战 skill，它的高含金量体现在「可验证的质量闭环」：做调研强调一手信源和并行子代理，做配图明确在纯文本请求下 0 误出图，做视差页用 Node.js + sharp 处理多层透明通道，再跑 Playwright 像素级对比度验收，避免文字压在背景图上看不清。</p>
+          <p>支持 Vercel skills CLI、Context7 CLI、Claude Code、Cursor 和 Codex 多种安装方式。最近提交在 2026-12-24，当前未解决 issue 4 个、待处理 PR 11 个。</p>
+        </div>
+      </details>
+      <details open>
+        <summary>技术关联</summary>
+        <div class="inner">
+          <p><strong>① 热门技术取舍：</strong>想按产品品类查配色、字体和通用设计规范：用第八期的 ui-ux-pro-max-skill。想学习怎么写首屏叙事、极简 HTML/SVG 证据图表和自动化对比度质检：用 Gemini DemoLab。两者搭配，一个管全站设计基线，一个管高光页面和深度配图。</p>
+          <!--SLOT:mine-->
+        </div>
+      </details>
+      <details>
+        <summary>上榜原因 · 许可证与维护风险</summary>
+        <div class="inner">
+          <p><strong>上榜依据：</strong>GitHub Trending 总月榜本月 +9,640、JavaScript 周榜 +3,561（2026-12-31 抓取），Google Gemini 官方团队出品，星数 12,116。</p>
+          <div class="risk"><strong>风险：</strong>Apache-2.0 协议，商用友好（保留版权与修改声明即可）。需留意仓库里提到的评测结论来自作者自测，换用其他模型时效果会有差异，以实际产出为准。</div>
+        </div>
+      </details>
+    </div>
+<!--KIT-->
+  </article>

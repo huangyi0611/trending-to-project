@@ -1,0 +1,83 @@
+  <article class="project" id="p03">
+    <div class="rank">#03</div>
+    <section class="identity">
+      <div class="tags">
+        <span class="pill">跨平台读取</span>
+        <span class="pill">中文社区</span>
+        <span class="pill">实用 skills</span>
+      </div>
+      <div class="identity-row">
+        <div class="avatar">👁️</div>
+        <div>
+          <h2 class="pname">Agent Reach</h2>
+          <p class="pdesc">GitHub 上的开源项目。给本机 AI 助手装上一套跨平台「眼睛」，让它直接读懂小红书笔记与高赞评论、B站和 YouTube 字幕与语音、小宇宙播客、V2EX 帖子、雪球行情、Reddit 和 GitHub 讨论。免费开源版只读不发帖，所有组件和登录态都收纳在电脑里同一个隐藏文件夹 <code>~/.agent-reach/</code> 里。</p>
+          <p class="prepo"><a href="https://github.com/Panniantong/Agent-Reach" target="_blank" rel="noopener">Panniantong/Agent-Reach</a></p>
+          <span class="license">开源协议 MIT</span>
+        </div>
+      </div>
+    </section>
+    <div class="metrics">
+      <div class="metric"><div class="label">★ STAR</div><div class="value">131,299</div></div>
+      <div class="metric"><div class="label">↗ 本周新增</div><div class="value">+8,092</div><div class="hint">周榜 · 2026-12-31</div></div>
+      <div class="metric"><div class="label">&lt;/&gt; 语言</div><div class="value sm">Python</div></div>
+      <div class="metric"><div class="label">⑂ FORKS</div><div class="value">11,770</div></div>
+    </div>
+    <div class="body-grid">
+      <div class="panel soft">
+        <h3>它能做什么</h3>
+        <ul>
+          <li>默认开箱即用 5 个免折腾渠道：B站（搜索、视频信息、热门；字幕需扫码登录）、V2EX（热门与完整回复）、GitHub（仓库、README、issue 和 PR 评论）、YouTube（搜索、字幕；转文字需 Groq 或 OpenAI Key）以及保底网页搜索阅读。</li>
+          <li>按需一句话开启 6 个可选渠道：小红书（搜笔记、读正文和评论）、雪球、Boss 职位 JD、小宇宙播客转文字（需 Groq Key）、LinkedIn、Reddit；另有 X、Facebook、Instagram 三个实验渠道。</li>
+          <li>装、管、升、删全靠大白话：跟本机 Agent 说「看看 Agent Reach 状态」「加上小红书」「升级 Agent Reach」「卸载 Agent Reach」即可。</li>
+          <li>提供纯网页/手机端可选的官方云端 MCP 版，支持 OAuth 授权，不想折腾本地环境也能连。</li>
+        </ul>
+      </div>
+      <div class="right-stack">
+        <div class="panel dark">
+          <h3>最突出的点</h3>
+          <div class="hl-title">把十几个平台的脏活累活藏进一个文件夹，只留只读边界</div>
+          <p>通用网页搜索遇到小红书、B站、V2EX、小宇宙常常只抓到半截标题。Agent Reach 把各平台最合适的读取工具打包统一管理，而且克制地守住「只读」底线：只搜只看，绝不代发帖、不点赞、不私信；需要登录的网站使用独立后台浏览器，从不读取你的系统密码库，也不会索要密码。</p>
+        </div>
+        <div class="panel">
+          <h3>适合谁用</h3>
+          <p>经常在小红书做选题调研、看用户真实避坑评论、整理 B站/YouTube 干货视频或拆解小宇宙播客的独立开发者、内容创作者和产品人。</p>
+        </div>
+      </div>
+    </div>
+    <div class="cons-panel">
+      <h3>缺点与应对</h3>
+      <ol>
+        <li><strong>缺点1：实验和可选渠道受目标平台反爬影响，可能随时失效或触发风控。</strong>尤其是小红书、X、Reddit 等需要登录态的平台。
+          <span class="fix">应对：只开启真正需要的渠道，高频抓取时放慢节奏；涉及登录态的平台按社区惯例用备用号，定期检查状态。</span></li>
+        <li><strong>缺点2：PyPI 上存在同名冒名包，新手容易装错。</strong>README 专门红字提醒：PyPI 上的 <code>agent-reach</code> 与本项目无关。
+          <span class="fix">应对：严格只从 GitHub 仓库的 <code>docs/install.md</code> 安装，切勿手动执行 <code>pip install agent-reach</code>。</span></li>
+        <li><strong>缺点3：音频转文字和云端版有额外成本。</strong>小宇宙和 YouTube 语音转文字要自备 Groq 或 OpenAI Key；抖音、公众号等更多平台放在付费云端版。
+          <span class="fix">应对：先用免费的默认渠道（B站、YouTube 字幕、V2EX、GitHub、网页），确认高频需要再配 Groq Key。</span></li>
+      </ol>
+    </div>
+    <div class="extend">
+      <!--SLOT:scenes-->
+      <details open>
+        <summary>技术含金量</summary>
+        <div class="inner">
+          <p>它的设计亮点在于「按渠道分级 + 全隔离生命周期管理」。所有工具、会话和设置统一放在 <code>~/.agent-reach/</code>，卸载时能完整列出待删清单；会话机制首次只从 Chrome 复制单一网站的登录态到独立后台浏览器，登录过期时弹出专用窗口由人亲自完成，降低凭证暴露面。</p>
+          <p>社区体量很大，星数已突破 13.1 万，最新版本 v1.6.3（2026-12-22 发布），2026-12-28 仍有更新；未解决 issue 120 个、待处理 PR 209 个，多为各平台接口变动适配。</p>
+        </div>
+      </details>
+      <details open>
+        <summary>技术关联</summary>
+        <div class="inner">
+          <p><strong>① 热门技术取舍：</strong>抓取普通英文官网、文档站并转成干净 Markdown：用第六期的 Firecrawl。要读取中文社区（小红书、B站、V2EX、雪球）以及播客/视频里的真实讨论：用 Agent Reach。两者的覆盖面高度互补。</p>
+          <!--SLOT:mine-->
+        </div>
+      </details>
+      <details>
+        <summary>上榜原因 · 许可证与维护风险</summary>
+        <div class="inner">
+          <p><strong>上榜依据：</strong>GitHub Trending 周榜与 Python 周榜本周 +8,092（2026-12-31 抓取），总星数 131,299，对中文区独立开发者和内容创作者实用度极高。</p>
+          <div class="risk"><strong>风险：</strong>MIT 协议。需注意仓库首页有商业赞助商和云端版入口，开源版完全免费可用；使用时遵守各平台服务条款，只做个人学习与调研，切勿用于恶意批量爬取。</div>
+        </div>
+      </details>
+    </div>
+<!--KIT-->
+  </article>

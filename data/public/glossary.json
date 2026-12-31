@@ -4331,6 +4331,648 @@
       "like": "",
       "why": "",
       "src": "出自 Humanizer README。"
+    },
+    "Cinetic Studio": {
+      "what": "GitHub 开源项目，主要用于让编程 AI 用代码写脚本、排动效、卡音乐节奏并导出可修改源码的产品发布短片。",
+      "like": "一位听得懂需求、还把工程文件留给你的动态导演。",
+      "why": "文生视频改一个字就得重抽，用代码做动效能精确改字改色。",
+      "src": "作者 Leonxlnx；MIT 协议。"
+    },
+    "Horizon": {
+      "what": "GitHub 开源项目，主要用于把多平台资讯按自定义 0–10 分标准打分、去重并生成每日中英文简报。",
+      "like": "按你口味每天早上挑好头条的私人编辑。",
+      "why": "信息源太散，把「订什么」和「怎么写」拆开才看得下去。",
+      "src": "作者 Thysrael；MIT 协议。"
+    },
+    "Agent Reach": {
+      "what": "GitHub 开源项目，主要用于给本机 AI 助手装上只读联网能力，直接读小红书、B站、YouTube、V2EX 和播客。",
+      "like": "给 AI 配一副能看各大中文社区和视频字幕的眼镜。",
+      "why": "普通网页搜索常抓不全社区评论和视频播客里的干货。",
+      "src": "作者 Panniantong；MIT 协议。"
+    },
+    "Gemini DemoLab": {
+      "what": "GitHub 开源项目，主要用于提供 Google Gemini 团队开源的前端设计、多代理调研、视差叙事和证据配图 skill。",
+      "like": "大厂团队放出来的一套官方示范操作手册。",
+      "why": "直接借鉴一线模型团队的排版、配图和对比度质检套路。",
+      "src": "Google Gemini 团队；Apache-2.0 协议。"
+    },
+    "reverse-api-engineer": {
+      "what": "GitHub 开源项目，主要用于记录无官方 API 网站背后的网络请求，自动生成并验证带类型的客户端代码。",
+      "like": "把浏览器里手抄请求包的苦活交给 AI 自动打包。",
+      "why": "直接调底层 JSON 接口比解析网页标签更稳、更省 Token。",
+      "src": "作者 kalil0321；MIT 协议。"
+    },
+    "anarlog": {
+      "what": "GitHub 开源项目，主要用于不拉机器人静默记录会议、本机转写语音，并把笔记存在本地 SQLite 的开源记事本。",
+      "like": "只留你自己电脑里的随身会议速记本。",
+      "why": "不想往会议室拉录制机器人，也不想把录音传上别人服务器。",
+      "src": "Fastrepl 出品（前身 Hyprnote）；社区版 MIT 协议。"
+    },
+    "Monty": {
+      "what": "GitHub 开源项目，主要用于用 Rust 提供不到 1 毫秒启动的 Python 安全沙盒，专门执行 AI 生成的代码。",
+      "like": "一间没门没窗、只留一个小递物口的代码试验室。",
+      "why": "裸跑 AI 写的代码危险，起 Docker 容器又太慢太重。",
+      "src": "Pydantic 团队出品；MIT 协议。"
+    },
+    "1080p60": {
+      "what": "分辨率 1920×1080、每秒 60 帧的高清流畅视频规格。",
+      "like": "画面清晰、动作顺滑的电影级演示画质。",
+      "why": "产品动效和滚动演示在 60 帧下才不卡顿。",
+      "src": "通用视频标准。"
+    },
+    "libx264": {
+      "what": "FFmpeg 里最常用的 H.264 视频编码库。",
+      "like": "把一帧帧画面压成通用 MP4 的打包机。",
+      "why": "几乎所有手机、浏览器和社交平台都能直接播 H.264 视频。",
+      "src": "VideoLAN 开源生态。"
+    },
+    "skia-python": {
+      "what": "2D 图形引擎 Skia 的 Python 接口，用来用代码精确画矢量图形和文字。",
+      "like": "给 Python 配了一支浏览器同款的高精度画笔。",
+      "why": "逐帧渲染清晰锐利的动效画面和文字遮罩。",
+      "src": "Skia 由 Google 主导，Chrome 和 Flutter 底层都在用。"
+    },
+    "uharfbuzz": {
+      "what": "专业文字塑形引擎 HarfBuzz 的 Python 绑定，负责计算字形位置和连字。",
+      "like": "印刷厂里专门管字距和排版的老师傅。",
+      "why": "让路径文字和字母遮罩的排版不歪不挤。",
+      "src": "开源排版基础库。"
+    },
+    "opencv-python-headless": {
+      "what": "不含图形窗口依赖的 OpenCV 计算机视觉 Python 库，用于图像处理和帧操作。",
+      "like": "只干后台修图和视频帧处理的轻装工具箱。",
+      "why": "在命令行或服务器里批量处理视频帧更省事。",
+      "src": "OpenCV 开源社区。"
+    },
+    "numpy": {
+      "what": "Python 里做数组和数值计算的基础科学计算库。",
+      "like": "专门算大表格和像素矩阵的高速算盘。",
+      "why": "图像帧、音频波形和动效曲线的计算都靠它提速。",
+      "src": "Python 科学计算核心库。"
+    },
+    "scipy": {
+      "what": "基于 numpy 的 Python 科学计算库，提供信号处理、插值和音频分析等功能。",
+      "like": "在高速算盘上加装的物理与声学公式包。",
+      "why": "做音频波形分析、动画缓动曲线和信号处理时常用。",
+      "src": "Python 开源生态。"
+    },
+    "phrasing.html": {
+      "what": "Cinetic Studio 自带的浏览器端波形卡点编辑器文件。",
+      "like": "在浏览器里把字幕单词拖到语音波形上的时间轴。",
+      "why": "不用写代码就能把文字出现时机和旁白对齐。",
+      "src": "Cinetic Studio 3.1 内置。"
+    },
+    "Python 3.11.5+": {
+      "what": "要求电脑安装 Python 3.11.5 或更新版本。",
+      "like": "运行程序前要满足的最低 Python 版本。",
+      "why": "保证 Horizon 和依赖库能顺利安装运行。",
+      "src": "Python 官方版本线。"
+    },
+    "Node.js 22.20+": {
+      "what": "要求电脑安装 Node.js 22.20 或更新版本。",
+      "like": "运行配套命令行工具所需的最低 Node 版本。",
+      "why": "满足新版 skills 安装命令的运行环境要求。",
+      "src": "Node.js 官方 LTS 版本线。"
+    },
+    "RSS": {
+      "what": "一种让网站把最新文章按固定格式吐出来的订阅标准。",
+      "like": "不用挨个逛网站，让报纸每天自己投进信箱。",
+      "why": "绕开算法推荐，稳定追踪你指定的博客和资讯站。",
+      "src": "互联网开放标准。"
+    },
+    "Atom": {
+      "what": "与 RSS 类似、结构更规范的网站内容订阅格式。",
+      "like": "另一种通用格式的订阅投递单。",
+      "why": "GitHub 动态和很多技术博客默认提供 Atom 源。",
+      "src": "IETF 开放标准。"
+    },
+    "Processing Profiles": {
+      "what": "Horizon 里的「处理方案」，为某类内容单独规定打分细则、去重策略和输出结构。",
+      "like": "给财经版和科技版各自配不同的主编审稿单。",
+      "why": "让突发新闻和技术长文各按最顺眼的格式呈现。",
+      "src": "Horizon v2.0 引入。"
+    },
+    "history_search": {
+      "what": "Horizon 内置的往期简报检索工具，用来补充某条新闻的前情背景。",
+      "like": "写今天快讯前先翻一下过去一周的旧报纸。",
+      "why": "避免每条消息孤零零冒出来，读起来更有连续性。",
+      "src": "Horizon 内置能力。"
+    },
+    "Apify": {
+      "what": "一个云端网页抓取与自动化服务平台，提供现成的网站数据采集器。",
+      "like": "按次租用的云端数据跑腿团队。",
+      "why": "抓 X 等反爬严格的站点时省去自己维护浏览器和代理。",
+      "src": "商业云服务，有免费额度。"
+    },
+    "Webhook": {
+      "what": "当某件事发生时，自动往指定网址发一条通知消息的回调接口。",
+      "like": "快递到了自动给门铃发一声提醒。",
+      "why": "把简报自动推到飞书、企业微信、钉钉或自定义服务里。",
+      "src": "通用 Web 集成机制。"
+    },
+    "PyPI": {
+      "what": "Python 官方的公共软件包仓库，pip 默认从这里下载包。",
+      "like": "Python 程序员的应用商店。",
+      "why": "装包很方便，但任何人都能注册名字，要防冒名包。",
+      "src": "Python 软件基金会维护。"
+    },
+    "~/.agent-reach/": {
+      "what": "Agent Reach 在你电脑用户目录下创建的隐藏文件夹，统一存放工具、配置和本地会话。",
+      "like": "所有跨平台读取工具共用的一个收纳箱。",
+      "why": "文件不散落到系统各处，升级和彻底卸载都干净利落。",
+      "src": "Agent Reach 目录约定。"
+    },
+    "Groq": {
+      "what": "一家主打超高速 AI 模型推理的云服务商，也提供 Whisper 语音转文字 API。",
+      "like": "专门跑模型、速度特别快的云端算力站。",
+      "why": "给小宇宙播客和 YouTube 音视频快速转成文字。",
+      "src": "美国 AI 芯片与云推理公司。"
+    },
+    "OAuth": {
+      "what": "一种不用交出账号密码、通过弹窗点「同意授权」让应用获取有限权限的标准协议。",
+      "like": "给访客发一张只开大门、不进卧室的临时门禁卡。",
+      "why": "接入云端 MCP 时保护主账号安全，随时可撤销。",
+      "src": "互联网通用授权标准。"
+    },
+    "OpenClaw": {
+      "what": "一款支持接入本地 skill 和 MCP 的个人 AI Agent 工具。",
+      "like": "能帮你跑本机命令和联网查资料的桌面 AI 助手。",
+      "src": "开源社区项目。",
+      "why": "作为 Agent Reach 和 Horizon 支持的常见运行宿主之一。"
+    },
+    "RGBA": {
+      "what": "包含红、绿、蓝三色再加一个透明度通道（Alpha）的图像色彩格式。",
+      "like": "能把背景完全抠空的透明贴纸图片。",
+      "why": "做 2.5D 多层滚动视差页时，前景和背景必须无缝叠加。",
+      "src": "计算机图形通用标准。"
+    },
+    "sharp": {
+      "what": "Node.js 里速度极快的图像处理库，用来缩放、裁剪和合成透明图层。",
+      "like": "给 Node.js 配的一台高速批量裁图机。",
+      "why": "把 4K 透明素材快速压成网页加载顺滑的尺寸。",
+      "src": "开源 Node.js 库，底层基于 libvips。"
+    },
+    "WCAG": {
+      "what": "万维网联盟制定的网页无障碍规范，里面规定了文字与背景的最低对比度标准。",
+      "like": "网页可读性的体检及格线。",
+      "why": "避免浅灰字配浅色底或文字压在花哨图片上看不清。",
+      "src": "W3C 国际标准。"
+    },
+    "Context7": {
+      "what": "一个面向编程 AI 的文档与 skill 分发工具，提供 ctx7 命令行安装器。",
+      "like": "给 AI 助手找最新文档和技能包的快捷书架。",
+      "why": "一条命令就能把开源 skill 装进本地编辑器。",
+      "src": "Upstash 团队推出。"
+    },
+    "Header": {
+      "what": "HTTP 网络请求或响应里附带的元数据头，常放身份令牌、Cookie 和格式声明。",
+      "like": "信封外面贴的寄件人、通行证和包裹类型标签。",
+      "why": "抓包和调试接口时，敏感登录态往往藏在 Header 里。",
+      "src": "HTTP 协议标准。"
+    },
+    "SQLite": {
+      "what": "把整个数据库存进单个本地文件的轻量级关系数据库，无需单独启动数据库服务。",
+      "like": "装在本地文件夹里、随时可复制备份的电子账本。",
+      "why": "本地优先软件用它存几万条笔记，启动快又不依赖云端。",
+      "src": "开源公有领域数据库，手机和电脑系统里广泛内置。"
+    },
+    "GPUI": {
+      "what": "用 Rust 编写、靠 GPU 加速渲染的高性能桌面界面框架，最初为 Zed 编辑器打造。",
+      "like": "直接用显卡画界面的超轻跑车底盘。",
+      "why": "替代套壳浏览器，大幅降低桌面 App 的启动时间和内存占用。",
+      "src": "Zed Industries 开源。"
+    },
+    "WebView": {
+      "what": "嵌入在桌面或手机 App 里的精简浏览器组件，用来拿网页技术画软件界面。",
+      "like": "在原生软件外壳里塞进一个迷你浏览器窗口。",
+      "why": "开发快，但笔记或标签一多，内存占用往往远高于原生界面。",
+      "src": "各操作系统通用组件。"
+    },
+    "DMG": {
+      "what": "macOS 常用的磁盘镜像安装包格式，双击挂载后把 App 拖进应用程序文件夹即可。",
+      "like": "苹果电脑上最常见的软件安装盒子。",
+      "why": "官网直装版常用 DMG 分发，绕开 App Store 的沙盒限制。",
+      "src": "Apple macOS 标准格式。"
+    },
+    "WinGet": {
+      "what": "微软官方的 Windows 命令行软件包管理器。",
+      "like": "Windows 上的 Homebrew，一行命令装软件。",
+      "why": "比去官网找按钮点下一步更快、更不易下到山寨包。",
+      "src": "Microsoft 官方维护。"
+    },
+    "AppImage": {
+      "what": "Linux 上的单文件便携桌面应用格式，下载赋予执行权限就能直接跑。",
+      "like": "Linux 上的绿色免安装软件。",
+      "why": "不用管不同发行版的包管理器差异。",
+      "src": "Linux 开源社区。"
+    },
+    "glibc": {
+      "what": "大多数 Linux 发行版最底层的 C 语言标准运行库。",
+      "like": "Linux 软件共同依赖的地基水电管网。",
+      "why": "新编译的程序往往要求系统 glibc 不低于某个版本（如 2.39）。",
+      "src": "GNU 项目。"
+    },
+    "stdio": {
+      "what": "标准输入输出（Standard I/O），本机程序之间直接通过管道对话的方式。",
+      "like": "两台相邻机器直接拉一根内线电话，不连外网。",
+      "why": "本地 MCP 用 stdio 通信，不用开网络端口，更安全省心。",
+      "src": "操作系统基础概念。"
+    },
+    "BYOK": {
+      "what": "Bring Your Own Key 的缩写，指软件不捆绑收费，由你自己填入大模型的 API Key。",
+      "like": "去咖啡馆自带咖啡豆，只借用店里的磨豆机。",
+      "why": "按实际用量直接向模型厂商付费，不被中间商加价或锁死。",
+      "src": "AI 工具常见模式。"
+    },
+    "Hyprnote": {
+      "what": "开源项目 anarlog 早期使用的名称。",
+      "like": "同一款软件改名前的曾用名。",
+      "why": "在网上搜旧教程或旧讨论时知道它们是同一个仓库。",
+      "src": "Fastrepl 团队说明。"
+    },
+    "Granola": {
+      "what": "一款主打不拉机器人进入会议室、结合人工笔记与本机音频的知名商业 AI 会议记事本。",
+      "like": "会议记事本赛道的标杆产品。",
+      "why": "anarlog 明确将自己定位为它的开源本地替代品。",
+      "src": "商业软件，macOS/iOS 流行。"
+    },
+    "Pydantic": {
+      "what": "Python 生态最流行的数据校验与类型建模库团队，也打造了 Pydantic AI 和 Logfire。",
+      "like": "给 Python 后端把守数据格式的安检门团队。",
+      "why": "FastAPI 等主流框架底层都用它，工程口碑很稳。",
+      "src": "Pydantic 公司开源。"
+    },
+    "Logfire": {
+      "what": "Pydantic 推出的应用可观测性与链路追踪平台，也托管了 Monty 的云端沙盒服务。",
+      "like": "给 AI 应用和后端代码装上的黑匣子监控仪。",
+      "why": "排查 Agent 每次调用耗时和报错原因。",
+      "src": "Pydantic 商业云产品。"
+    },
+    "Pyodide": {
+      "what": "把完整 Python 运行时编译到 WebAssembly、以便在浏览器里跑 Python 的开源项目。",
+      "like": "搬进浏览器里的迷你 Python 解释器。",
+      "why": "Monty 文档拿它和 Docker、WASI 一起做沙盒方案对比。",
+      "src": "Mozilla 发起，现为开源社区维护。"
+    },
+    "WASI": {
+      "what": "WebAssembly 系统接口标准，让编译出的沙盒程序按授权访问有限的系统资源。",
+      "like": "给沙盒程序制定的一套通用安全插座标准。",
+      "why": "云端与边缘计算里常用的轻量沙盒隔离路线。",
+      "src": "Bytecode Alliance 推动。"
+    },
+    "exec()": {
+      "what": "Python 内置函数，直接把一段字符串当成 Python 代码执行。",
+      "like": "不经安检直接把陌生人写的纸条交给操作系统照做。",
+      "why": "拿它直接跑 AI 生成的代码极易被删文件或偷密钥，所以需要沙盒。",
+      "src": "Python 语言内置。"
+    },
+    "socket": {
+      "what": "操作系统提供的底层网络通信接口，程序靠它发起联网请求或监听端口。",
+      "like": "电脑插上网线的那个底层插口。",
+      "why": "Monty 沙盒里根本没实现 socket，代码也就无法偷偷向外发数据。",
+      "src": "操作系统网络基础。"
+    },
+    "external_lookup": {
+      "what": "Monty 沙盒里用来把宿主允许调用的外部函数显式递进沙盒的参数。",
+      "like": "只给试验室递进去一个只读查价窗口，其他一概不给碰。",
+      "why": "把 AI 代码的权限精确收敛到你指定的几个安全函数。",
+      "src": "pydantic/monty API。"
+    },
+    "Code Mode": {
+      "what": "一种让 AI Agent 直接写一小段代码来组合调用工具、处理数据的执行模式。",
+      "like": "让助手写一张批量调度单一次算完，免去一趟趟搬砖。",
+      "why": "复杂筛选和统计用代码算比纯文字推理更准、更省 Token。",
+      "src": "Pydantic AI 等框架采用。"
+    },
+    "Purge": {
+      "what": "reverse-api-engineer 内置的清理命令，用于删除本地保存的抓取录制和对话记录。",
+      "like": "做完实验一键清空草稿纸的碎纸机。",
+      "why": "防止含敏感请求信息的本地录包长期留在硬盘上。",
+      "src": "reverse-api-engineer CLI。"
+    },
+    "MiB": {
+      "what": "二进制兆字节（1 MiB = 1024 × 1024 字节），常用于精确标注软件内存占用。",
+      "like": "按 1024 进制算的精确版 MB。",
+      "why": "基准测试报告里用 MiB 避免 1000 和 1024 混淆。",
+      "src": "IEC 国际计量标准。"
+    },
+    "Decepticon": {
+      "what": "GitHub 开源项目，主要用于自动化红队渗透测试与安全演练。",
+      "like": "面向安全工程师的自动化攻防测试代理。",
+      "why": "近期在热榜前列，但偏安全攻防，和独立开发日常距离较远，本期未入选。",
+      "src": "GitHub 热榜项目。"
+    },
+    "ARTEX": {
+      "what": "GitHub 开源项目，主要用于自托管的 AI 自动化渗透测试。",
+      "like": "一套自动化安全漏洞排查系统。",
+      "why": "近期热度很高，但与日常做产品关系不大，本期未入选。",
+      "src": "GitHub 热榜项目。"
+    },
+    "basalt": {
+      "what": "GitHub 开源项目，主要用于针对 NVIDIA Blackwell 显卡优化的本地大模型推理引擎。",
+      "like": "给顶级算力显卡定制的底层发动机。",
+      "why": "偏底层算力优化，独立开发者日常很少直接改它，本期未入选。",
+      "src": "GitHub 热榜项目。"
+    },
+    "MinerU": {
+      "what": "GitHub 开源项目，主要用于把复杂 PDF 和办公文档解析成适合大模型读取的 Markdown 或 JSON。",
+      "like": "专门拆复杂排版 PDF 表格和公式的文档扫描仪。",
+      "why": "第八期刚拆解过同方向的 MarkItDown，本期把名额留给新方向。",
+      "src": "OpenDataLab 开源。"
+    },
+    "uv add pydantic-monty": {
+      "what": "用 uv 在当前 Python 项目里安装 Monty 沙盒包的命令。",
+      "like": "给 Python 项目一键装上安全沙盒零件。",
+      "why": "不需要配置 Docker 就能直接写沙盒代码。",
+      "src": "pydantic/monty README。"
+    },
+    "npm install @pydantic/monty": {
+      "what": "用 npm 在 JavaScript / TypeScript 项目里安装 Monty 沙盒包的命令。",
+      "like": "给 Node.js 项目装上 Python 安全沙盒。",
+      "why": "前端或 Node 后端也能毫秒级安全执行 AI 写的 Python 脚本。",
+      "src": "pydantic/monty README。"
+    },
+    "cargo add monty": {
+      "what": "用 Rust 包管理器 Cargo 安装 Monty 沙盒依赖的命令。",
+      "like": "往 Rust 工程的依赖清单里加上 Monty。",
+      "why": "Rust 后端原生嵌入 Monty 沙盒。",
+      "src": "pydantic/monty README。"
+    },
+    "brew install --cask anarlog": {
+      "what": "在 macOS 上通过 Homebrew 安装 anarlog 桌面端软件的命令。",
+      "like": "在苹果电脑终端里一行字装好官网直装版 App。",
+      "why": "比 App Store 版本多出命令行和本地 MCP 能力。",
+      "src": "fastrepl/anarlog README。"
+    },
+    "uv tool install reverse-api-engineer": {
+      "what": "用 uv 把 reverse-api-engineer 安装为本机全局命令行工具的命令。",
+      "like": "把接口逆向工具独立装好，不污染其他项目的 Python 环境。",
+      "why": "装完在任何目录都能直接运行 reverse-api-engineer。",
+      "src": "kalil0321/reverse-api-engineer README。"
+    },
+    "anarlog mcp": {
+      "what": "启动 anarlog 本地 stdio MCP 服务的命令，让编程 AI 检索本地会议笔记。",
+      "like": "给本地会议数据库接上一条只通往本机 AI 的内线。",
+      "why": "不开网络端口、不上传云端，就能让 AI 查你开过的会。",
+      "src": "fastrepl/anarlog README。"
+    },
+    "horizon-wizard": {
+      "what": "Horizon 自带的交互式配置向导，问答几步自动生成 data/config.json。",
+      "like": "一步步问你爱看什么、帮你填好配置表的小助手。",
+      "why": "不用手写冗长的 JSON 就能先跑出第一份每日简报。",
+      "src": "Thysrael/Horizon README。"
+    },
+    "data/config.json": {
+      "what": "Horizon 存放个人订阅信源、打分阈值和偏好设置的主配置文件路径。",
+      "like": "新闻雷达的个人频道遥控器。",
+      "why": "把个人信源和通用编辑规则分开，方便备份和调整。",
+      "src": "Thysrael/Horizon README。"
+    },
+    "data/summaries/": {
+      "what": "Horizon 默认保存每日生成好的 Markdown 简报的文件夹路径。",
+      "like": "每天早上投递好报纸的本地收件箱。",
+      "why": "本地直接打开就能读，也方便推到 GitHub Pages。",
+      "src": "Thysrael/Horizon README。"
+    },
+    "assets/phrasing.html": {
+      "what": "Cinetic Studio 安装目录里的交互式语音波形卡点网页文件。",
+      "like": "自带的浏览器字幕节拍对表器。",
+      "why": "拖一拖单词就能让动画文字踩准你的口播节奏。",
+      "src": "Leonxlnx/cinetic README。"
+    },
+    "gemini-frontend-design": {
+      "what": "Gemini DemoLab 里专门规范首屏、版面、配色、字体、文案和动效的前端设计 skill。",
+      "like": "教 AI 按大厂演示水准搭网页的设计指导书。",
+      "why": "减少 AI 随便拼凑出来的廉价模板感。",
+      "src": "google-gemini/demolab。"
+    },
+    "deep-research": {
+      "what": "Gemini DemoLab 里用并行子代理查一手信源、交叉核实并写带引用报告的调研 skill。",
+      "like": "派几位研究员分头查证再汇总的调研流程。",
+      "why": "降低大模型单次搜索漏掉关键出处或胡编引用的概率。",
+      "src": "google-gemini/demolab。"
+    },
+    "research-visuals": {
+      "what": "Gemini DemoLab 里把核实过的调研证据转成极简 HTML/SVG 图表和插图的视觉 skill。",
+      "like": "给深度报告配专业信息图的视觉编辑。",
+      "why": "比默认 Mermaid 流程图更清晰美观，且保持原生表格可读。",
+      "src": "google-gemini/demolab。"
+    },
+    "nano-banana-parallax": {
+      "what": "Gemini DemoLab 里构建 4K 多层 2.5D 滚动视差故事网站的 skill。",
+      "like": "把多层透明画面按滚动速度错位播放的特效脚本。",
+      "why": "自带 Playwright 对比度检查，做出高级感专题页。",
+      "src": "google-gemini/demolab。"
+    },
+    "ink = \"Cobalt\"": {
+      "what": "Cinetic Studio 官方示例里的一行配色参数，把主色设为钴蓝。",
+      "like": "给整条短片换主色调的色板开关。",
+      "why": "改一行字就能先出单帧预览，看配色合不合眼缘。",
+      "src": "Leonxlnx/cinetic 示例。"
+    },
+    "\"Coral\"": {
+      "what": "Cinetic Studio 示例里用来演示改色效果的珊瑚橙色名。",
+      "like": "色卡上另一种亮色。",
+      "why": "展示用代码改短片配色有多快。",
+      "src": "Leonxlnx/cinetic 示例。"
+    },
+    "npx skills add Leonxlnx/cinetic --skill cinetic-studio": {
+      "what": "用 Vercel skills CLI 安装 Cinetic Studio 技能包的命令。",
+      "like": "一键把动效导演手册装进你的编程 AI。",
+      "why": "不用手动拷贝文件夹。",
+      "src": "Leonxlnx/cinetic README。"
+    },
+    "/plugin marketplace add Leonxlnx/cinetic": {
+      "what": "在 Claude Code 里把 Cinetic 仓库添加为插件来源的命令。",
+      "like": "先给 Claude Code 订阅一个插件货架。",
+      "why": "添加来源后才能安装里面的插件。",
+      "src": "Leonxlnx/cinetic README。"
+    },
+    "/plugin install cinetic@cinetic": {
+      "what": "在 Claude Code 里安装 Cinetic 插件（含 Studio 与 Remotion 套件）的命令。",
+      "like": "从刚订阅的货架上把插件装进工具箱。",
+      "why": "装完即可直接在对话里调用 Cinetic Studio。",
+      "src": "Leonxlnx/cinetic README。"
+    },
+    "codex plugin marketplace add Leonxlnx/cinetic": {
+      "what": "在 Codex CLI 里把 Cinetic 添加为插件来源的命令。",
+      "like": "给 Codex 加上 Cinetic 的插件货架。",
+      "why": "Codex 安装插件前的第一步。",
+      "src": "Leonxlnx/cinetic README。"
+    },
+    "codex plugin add cinetic@cinetic": {
+      "what": "在 Codex CLI 里安装 Cinetic 插件的命令。",
+      "like": "把 Cinetic 正式装进 Codex。",
+      "why": "装完即可让 Codex 制作发布短片。",
+      "src": "Leonxlnx/cinetic README。"
+    },
+    "python -m pip install numpy scipy skia-python uharfbuzz opencv-python-headless": {
+      "what": "在影片项目的 Python 环境里一次性安装 Cinetic 本地渲染与排版依赖包的命令。",
+      "like": "给本机装齐画图、排版和视频帧处理的全部工具。",
+      "why": "本地导出高清 MP4 需要这些底层图形和音视频库。",
+      "src": "Leonxlnx/cinetic README。"
+    },
+    "--hours": {
+      "what": "Horizon 命令行参数，指定抓取最近多少小时内的资讯（默认 24 小时）。",
+      "like": "告诉新闻雷达只看过去几小时的新消息。",
+      "why": "缩小窗口能省模型 Token，也能避免重复抓旧闻。",
+      "src": "Thysrael/Horizon CLI。"
+    },
+    "uv run horizon-wizard": {
+      "what": "用 uv 启动 Horizon 交互式配置向导的命令。",
+      "like": "启动问答小助手来填订阅清单。",
+      "why": "几步问答就能生成可用的 data/config.json。",
+      "src": "Thysrael/Horizon README。"
+    },
+    "npx skills add Thysrael/Horizon --skill horizon -g": {
+      "what": "用 skills CLI 全局安装 Horizon Agent Skill 的命令。",
+      "like": "把 Horizon 的安装与配置指南装进你的编程 AI。",
+      "why": "装完可以直接让 AI 助手帮你配置信源和打分方案。",
+      "src": "Thysrael/Horizon README。"
+    },
+    "git clone https://github.com/Thysrael/Horizon.git": {
+      "what": "把 Horizon 开源仓库完整下载到本地电脑的 Git 命令。",
+      "like": "把整套项目代码拷贝进自己硬盘。",
+      "why": "命令行三步安装法的第一步。",
+      "src": "Thysrael/Horizon README。"
+    },
+    "uv sync": {
+      "what": "用 uv 按项目锁文件创建虚拟环境并同步安装全部 Python 依赖的命令。",
+      "like": "一键把项目所需零件按清单配齐。",
+      "why": "速度快且版本一致，不容易把系统 Python 搞乱。",
+      "src": "Astral uv 工具。"
+    },
+    "uv run horizon": {
+      "what": "在 Horizon 项目目录里运行一次抓取、打分与简报生成的命令。",
+      "like": "按下每日简报的启动键。",
+      "why": "执行完会在 data/summaries/ 里写出当天的 Markdown 简报。",
+      "src": "Thysrael/Horizon README。"
+    },
+    "agent-reach": {
+      "what": "Agent Reach 的命令行程序名；注意 PyPI 上同名的包是冒名包，切勿用 pip 安装。",
+      "like": "本机跨平台读取工具的命令入口。",
+      "why": "安装时认准 GitHub 官方 install.md，避免装到无关包。",
+      "src": "Panniantong/Agent-Reach README。"
+    },
+    "docs/install.md": {
+      "what": "Agent Reach 仓库里专门写给 AI Agent 阅读的官方安装说明文件路径。",
+      "like": "递给 AI 助手照着执行的官方安装说明书。",
+      "why": "发给本机 Agent 就能自动完成安装和升级。",
+      "src": "Panniantong/Agent-Reach。"
+    },
+    "pip install agent-reach": {
+      "what": "错误的安装命令：PyPI 上名为 agent-reach 的包与本项目无关。",
+      "like": "容易下错的山寨链接。",
+      "why": "README 专门警告不要运行这条命令，应只用 GitHub 的 install.md。",
+      "src": "Panniantong/Agent-Reach README 警告。"
+    },
+    "https://raw.githubusercontent.com/Panniantong/Agent-Reach/main/docs/install.md": {
+      "what": "Agent Reach 官方安装说明在 GitHub 上的原始直链地址。",
+      "like": "发给 AI 就能自动装好工具的官方说明书网址。",
+      "why": "开源版安装与升级都只需要把这条地址发给本机 Agent。",
+      "src": "Panniantong/Agent-Reach README。"
+    },
+    "npx skills add google-gemini/demolab --skill ...": {
+      "what": "按需只安装 Gemini DemoLab 里某一个指定 skill 的命令模板。",
+      "like": "只拿书架上需要的那一本，不整套搬走。",
+      "why": "省去多余上下文，按任务精准启用。",
+      "src": "google-gemini/demolab README。"
+    },
+    "npx skills add google-gemini/demolab --skill gemini-frontend-design": {
+      "what": "单独安装 Gemini DemoLab 前端设计 skill 的命令。",
+      "like": "把 Google 团队的网页设计指导书装进 AI。",
+      "why": "需要打磨首屏、配色和版面时直接生效。",
+      "src": "google-gemini/demolab README。"
+    },
+    "--skill research-visuals": {
+      "what": "安装命令里的参数，指定只装调研配图 skill（research-visuals）。",
+      "like": "点单时只勾选「配图专家」这一项。",
+      "why": "适合只需要升级报告图表和 SVG 插图的人。",
+      "src": "google-gemini/demolab README。"
+    },
+    "--list": {
+      "what": "skills CLI 的参数，交互式列出仓库里全部可安装的 skill 供勾选。",
+      "like": "先打开菜单看全套菜品再决定点哪道。",
+      "why": "方便浏览 DemoLab 里的 4 个 skill。",
+      "src": "Vercel skills CLI。"
+    },
+    "npx ctx7 skills install /google-gemini/demolab ...": {
+      "what": "通过 Context7 命令行（ctx7）安装 Gemini DemoLab 单个 skill 的方式。",
+      "like": "用另一家快捷书架把 skill 装进本地。",
+      "why": "习惯用 Context7 的开发者不用换工具。",
+      "src": "google-gemini/demolab README。"
+    },
+    "/plugin marketplace add google-gemini/demolab": {
+      "what": "在 Claude Code 里添加 Gemini DemoLab 为插件来源的命令。",
+      "like": "把 Google DemoLab 货架加进 Claude Code。",
+      "why": "注册来源后才能安装插件。",
+      "src": "google-gemini/demolab README。"
+    },
+    "/plugin install demolab@demolab": {
+      "what": "在 Claude Code 里安装 Gemini DemoLab 整套插件的命令。",
+      "like": "一键把 4 个官方 skill 装进 Claude Code。",
+      "why": "适合想在 Claude Code 里统一试用全套 DemoLab 的用户。",
+      "src": "google-gemini/demolab README。"
+    },
+    "/add-plugin google-gemini/demolab": {
+      "what": "在 Cursor 编辑器里直接添加 Gemini DemoLab 插件的斜杠命令。",
+      "like": "在 Cursor 对话框里一行字装好插件。",
+      "why": "省去切回终端敲命令。",
+      "src": "google-gemini/demolab README。"
+    },
+    "cargo install --locked --path apps/cli": {
+      "what": "从 anarlog 源码用 Rust 的 Cargo 按锁文件编译安装命令行工具的命令。",
+      "like": "自己照着图纸把命令行小工具编译装上。",
+      "why": "Mac App Store 版不含 CLI，需要源码编译或改用官网直装版。",
+      "src": "fastrepl/anarlog README。"
+    },
+    "monty": {
+      "what": "Monty 沙盒在 Rust Crates.io 上的包名。",
+      "like": "Rust 工程里引入 Monty 时写的名字。",
+      "why": "执行 cargo add monty 时对应的包标识。",
+      "src": "pydantic/monty README。"
+    },
+    "pip/npm": {
+      "what": "Python 的 pip 与 Node.js 的 npm 两种常见包管理工具的合称。",
+      "like": "装普通代码库最常用的两个商店入口。",
+      "why": "说明 Monty 像普通依赖库一样装好即用，不用配 Docker。",
+      "src": "通用开发生态。"
+    },
+    "Bluesky": {
+      "what": "基于开放协议 AT Protocol 的去中心化社交网络平台。",
+      "like": "接口更开放、社区感更强的轻量版 X（推特）。",
+      "why": "很多海外独立开发者和 AI 研究者都在上面发一手动态。",
+      "src": "Bluesky Social。"
+    },
+    "Nano Banana 3": {
+      "what": "Google Gemini 生态里支持原生透明通道输出的图像生成模型。",
+      "like": "能直接生成抠好底透明贴纸的 AI 画图模型。",
+      "why": "Gemini DemoLab 用它来做 2.5D 视差图层和结构剖面图。",
+      "src": "Google Gemini 团队。"
+    },
+    "pandas": {
+      "what": "Python 里最常用的表格数据分析与处理库，底层包含大量 C 扩展代码。",
+      "like": "Python 程序员手里的超强代码版 Excel。",
+      "why": "因为依赖 C 扩展，纯 Rust 轻量沙盒 Monty 默认不能直接 import 它。",
+      "src": "Python 开源数据科学生态。"
+    },
+    "torch": {
+      "what": "深度学习框架 PyTorch 在 Python 里的包名，底层依赖 C++/CUDA 扩展。",
+      "like": "训练和运行神经网络的重型引擎。",
+      "why": "用来说明 Monty 沙盒不适合跑重型 C 扩展库，重活要放宿主侧。",
+      "src": "PyTorch 开源项目。"
+    },
+    "F12": {
+      "what": "浏览器里打开「开发者工具」（查看网页源码和网络请求）的常用快捷键。",
+      "like": "掀开网页引擎盖查看内部走线的开关。",
+      "why": "传统找接口靠按 F12 手动抓包，rae 把这步自动化了。",
+      "src": "主流桌面浏览器通用。"
+    },
+    "V2EX": {
+      "what": "国内知名的创意工作者与程序员技术讨论社区。",
+      "like": "中文独立开发者常逛的技术茶馆。",
+      "why": "里面有很多真实的软件避坑贴和产品反馈。",
+      "src": "v2ex.com。"
     }
   },
   "aliases": {
@@ -4591,7 +5233,20 @@
     "PPT": "PPT",
     "PowerPoint": "PowerPoint",
     "hub": "hub / diagram",
-    "diagram": "hub / diagram"
+    "diagram": "hub / diagram",
+    "rae": "reverse-api-engineer",
+    "cinetic-studio": "Cinetic Studio",
+    "Cinetic": "Cinetic Studio",
+    "purge": "Purge",
+    "pydantic-monty": "Monty",
+    "@pydantic/monty": "Monty",
+    "Agent Sandboxes": "Monty",
+    "snapshots": "Monty",
+    "resource-limits": "Monty",
+    "limitations": "Monty",
+    "openai-chatgpt": "Horizon",
+    "config.json": "data/config.json",
+    "desktop_v2.0.22": "anarlog"
   },
   "nowrap": [
     "skills",

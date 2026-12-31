@@ -1,0 +1,83 @@
+  <article class="project" id="p02">
+    <div class="rank">#02</div>
+    <section class="identity">
+      <div class="tags">
+        <span class="pill">信息聚合</span>
+        <span class="pill">每日简报</span>
+        <span class="pill">AI 工作流</span>
+      </div>
+      <div class="identity-row">
+        <div class="avatar">🌅</div>
+        <div>
+          <h2 class="pname">Horizon</h2>
+          <p class="pdesc">GitHub 上的开源项目。用 AI 搭一套只服务你自己的每日新闻雷达。它把 RSS（网站更新订阅源）、Hacker News、Reddit、Telegram、X、Bluesky、GitHub Trending 和财经新闻收拢到一处，按你定的 0–10 分标准打分、去重、配额平衡，再按不同内容类型写成中英文每日简报，发到网页、邮箱、微信、飞书或企业微信。</p>
+          <p class="prepo"><a href="https://github.com/Thysrael/Horizon" target="_blank" rel="noopener">Thysrael/Horizon</a></p>
+          <span class="license">开源协议 MIT</span>
+        </div>
+      </div>
+    </section>
+    <div class="metrics">
+      <div class="metric"><div class="label">★ STAR</div><div class="value">24,602</div></div>
+      <div class="metric"><div class="label">↗ 本周新增</div><div class="value">+8,288</div><div class="hint">周榜 · 2026-12-31</div></div>
+      <div class="metric"><div class="label">&lt;/&gt; 语言</div><div class="value sm">Python</div></div>
+      <div class="metric"><div class="label">⑂ FORKS</div><div class="value">3,169</div></div>
+    </div>
+    <div class="body-grid">
+      <div class="panel soft">
+        <h3>它能做什么</h3>
+        <ul>
+          <li>聚合十类公开信源：Hacker News、RSS / Atom、Reddit、Telegram 公开频道、X、Bluesky、GitHub Trending、金融新闻等，部分信源连带抓高赞评论。</li>
+          <li>用 Processing Profiles（处理方案）给不同题材定不同写法：突发新闻侧重「为什么重要」，技术长文侧重「我能怎么用」，还能设置各自及格分、同题合并和条数上限。</li>
+          <li>自带 <code>history_search</code> 查往期简报上下文，并可补充网页背景和社区讨论，让每条消息有前因后果。</li>
+          <li>支持命令行全自动跑、用 GitHub Actions 每天定时发布到 GitHub Pages，也提供 MCP（大模型工具接入协议）让 AI 助手单独调用某个阶段。</li>
+        </ul>
+      </div>
+      <div class="right-stack">
+        <div class="panel dark">
+          <h3>最突出的点</h3>
+          <div class="hl-title">把「读什么」和「怎么写」拆开，告别一锅炖摘要</div>
+          <p>很多 AI 资讯工具把所有链接塞给模型统一写三行总结，读两天就腻。Horizon 把个人信源放在 <code>config.json</code>，把编辑标准做成可复用的 Profile：每类内容有自己的 0–10 打分细则、Markdown 提示词和 JSON 输出块，再加上分类配额限制，防止某一个热点刷屏把其他兴趣挤掉。</p>
+        </div>
+        <div class="panel">
+          <h3>适合谁用</h3>
+          <p>每天想花 5 分钟扫完技术趋势、竞品动态和行业信号，不想在十几个 App 里刷信息流的独立开发者、产品经理和研究型创作者。</p>
+        </div>
+      </div>
+    </div>
+    <div class="cons-panel">
+      <h3>缺点与应对</h3>
+      <ol>
+        <li><strong>缺点1：抓 X 等受限平台需要额外配置。</strong>README 写明 X 关键词搜索要接 Apify，用户时间线可用 Apify 或 Playwright 加本地 Cookie，维护成本高于 RSS。
+          <span class="fix">应对：起步先只配 RSS、Hacker News、GitHub Trending 和 Reddit 这类免折腾信源，跑顺了再按需加社交平台。</span></li>
+        <li><strong>缺点2：每日全量打分和富化会消耗一定模型 Token。</strong>信源太多时，每天定时跑的账单会变明显。
+          <span class="fix">应对：控制单次 <code>--hours</code> 窗口和总条数上限，打分阶段优先用性价比高的轻量模型，符合条件的订阅用户也可按文档走 <code>openai-chatgpt</code> 登录。</span></li>
+        <li><strong>缺点3：打分标准需要磨合几天才会顺手。</strong>初次生成的 <code>config.json</code> 可能偏松或偏严。
+          <span class="fix">应对：先用 <code>uv run horizon-wizard</code> 生成初版，连看三天简报后，把不想看的噪音写进打分扣分项。</span></li>
+      </ol>
+    </div>
+    <div class="extend">
+      <!--SLOT:scenes-->
+      <details open>
+        <summary>技术含金量</summary>
+        <div class="inner">
+          <p>工程架构非常清晰：采集 → 路由到对应 Profile → 打分与阈值过滤 → 同题去重 → 配额平衡 → 结合历史简报与网页搜索富化 → 多渠道投递。每一步解耦，既能整条流水线定时跑，也能通过内置 MCP 拆出来给编程 Agent 单独调用。</p>
+          <p>仓库同时提供 Agent Skill（<code>npx skills add Thysrael/Horizon --skill horizon -g</code>）和 <code>horizon-wizard</code> 交互向导，对新手很友好。更新极勤，v2.1.0 发布于 2026-12-28，2026-12-31 当天仍有提交，未解决 issue 9 个、待处理 PR 12 个。</p>
+        </div>
+      </details>
+      <details open>
+        <summary>技术关联</summary>
+        <div class="inner">
+          <p><strong>① 热门技术取舍：</strong>临时想查某个话题最近 30 天的讨论：用第五期的 last30days-skill。想每天早上固定收到一份按自己标准打分、去重、排版好的个人简报：用 Horizon。它俩刚好一个做按需深挖，一个做每日雷达。</p>
+          <!--SLOT:mine-->
+        </div>
+      </details>
+      <details>
+        <summary>上榜原因 · 许可证与维护风险</summary>
+        <div class="inner">
+          <p><strong>上榜依据：</strong>GitHub Trending 总周榜和 Python 周榜双榜第一，本周 +8,288（2026-12-31 抓取），星数 24,602，且刚发布 v2.1.0 加入 Bluesky、GitHub Trending 和企业微信推送。</p>
+          <div class="risk"><strong>风险：</strong>MIT 协议，宽松。需妥善保管本地 <code>.env</code> 里的模型密钥和 Webhook 地址，若用 GitHub Actions 托管，务必存进仓库 Secrets，切勿提交到公开仓库。</div>
+        </div>
+      </details>
+    </div>
+<!--KIT-->
+  </article>

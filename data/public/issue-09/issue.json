@@ -1,0 +1,106 @@
+{
+  "issue": "09",
+  "title": "GitHub 热榜拆解 · 个人项目适配与技术精进 / 第九期 · 2026年12月31日",
+  "date": "2026-12-31",
+  "summary": "让编程 AI 按导演思路用代码做出带配乐和节奏的产品发布片，还能继续改源码。另外还有按频道打分过滤的新闻雷达、让 AI 直接读小红书和播客的联网工具、Google 团队开源的前端与视觉 skill、把无 API 网站转成代码客户端的逆向工具、用 Rust 原生界面重写的本地会议记事本，以及毫秒启动的 Python 安全沙盒。",
+  "lead": "Leonxlnx/cinetic",
+  "projects": [
+    "Cinetic Studio",
+    "Horizon",
+    "Agent Reach",
+    "Gemini DemoLab",
+    "reverse-api-engineer",
+    "anarlog",
+    "Monty"
+  ],
+  "kit_note_suffix": "前置条件来自仓库 README（2026-12-31 读取）；难度和耗时是估计。",
+  "kit_labels": {
+    "mine_title": "① 给你的项目用",
+    "mine_sub_public": "连接你的项目后生成",
+    "generic_title": "② 通用版",
+    "generic_sub": "谁都能用"
+  },
+  "cards": {
+    "p01": {
+      "stars": 2,
+      "time": "约 15–30 分钟（装好 skill，跑通一个 10 秒左右的演示片段）",
+      "prereq": "安装 skill：运行 <code>npx skills add Leonxlnx/cinetic --skill cinetic-studio</code>，或在 Claude Code 里依次运行 <code>/plugin marketplace add Leonxlnx/cinetic</code> 和 <code>/plugin install cinetic@cinetic</code>（Codex 用 <code>codex plugin marketplace add Leonxlnx/cinetic</code> 和 <code>codex plugin add cinetic@cinetic</code>）。本地导出成片需要 Python 3.10+、FFmpeg（带 libx264 和 ffprobe），再在影片项目的 Python 环境里安装 <code>python -m pip install numpy scipy skia-python uharfbuzz opencv-python-headless</code>；需要逐帧导出 Canvas 时再加装 Python Playwright 和本地 Chromium。",
+      "note": "试玩浏览器里的节奏编辑器 phrasing.html 只要几分钟；本地装齐渲染依赖并导出高清视频会多花时间。",
+      "generic": "我想用代码做出一条产品发布短片或功能演示动效。请参考 GitHub 项目 Leonxlnx/cinetic（Cinetic Studio），一步步带我：\n1. 用大白话说明 Cinetic Studio 能做什么，为什么说它既交付视频又交付可修改的源码。\n2. 检查我电脑上有没有 Node.js、Python 3.10+ 和 FFmpeg。按 README 推荐的方式，帮我安装 cinetic-studio，并在新建的练习文件夹里准备依赖。每一步等我回复「好了」再继续。\n3. 先问我产品名称、核心卖点和目标时长（建议先试 15 秒），帮我写出分镜脚本和配色方案，等我确认后再生成动画代码。\n4. 教我用仓库里的 assets/phrasing.html 对齐配音和文字节奏，或者先渲染一帧静态图检查配色，再导出完整短片。\n不要让我把任何密钥贴到聊天里。修改正式项目文件、合并分支或发布之前，先停下来问我。",
+      "scene_tags": [
+        "UI设计",
+        "前端",
+        "实用 skills"
+      ]
+    },
+    "p02": {
+      "stars": 2,
+      "time": "约 15–25 分钟（装好并跑出第一份每日简报）",
+      "prereq": "方式一（推荐，用 AI 助手安装）：需要 Node.js 22.20+，运行 <code>npx skills add Thysrael/Horizon --skill horizon -g</code>。方式二（命令行三步装）：需要 Python 3.11.5+ 和 uv，依次运行 <code>git clone https://github.com/Thysrael/Horizon.git</code>、<code>uv sync</code>、<code>uv run horizon-wizard</code> 生成 <code>data/config.json</code>，再运行 <code>uv run horizon</code>。需要配置大模型 API Key（符合条件的订阅用户也可按文档走 <code>openai-chatgpt</code> 登录）。",
+      "note": "跑通默认信息源很快；按自己口味调好打分标准和推送渠道（邮箱、飞书、企业微信、GitHub Pages），可以分几天慢慢微调。",
+      "generic": "我想搭一个只看高价值信息的 AI 每日简报系统。请参考 GitHub 项目 Thysrael/Horizon，一步步带我：\n1. 用大白话说明 Horizon 里的 Processing Profiles（处理方案）和 config.json 各自管什么。\n2. 检查我电脑上有没有 Python 3.11.5+ 和 uv（或者 Node.js 22.20+），带我按 README 装好 Horizon。每一步等我回复「好了」再继续。\n3. 问我平时最关心的 3 个领域和常看的网站，帮我用 horizon-wizard 或配置文件生成第一份订阅清单和 0–10 打分规则。\n4. 提醒我在本地 .env 文件里填入模型密钥（不要发在聊天里），然后运行一次 uv run horizon，把生成在 data/summaries/ 里的 Markdown 简报展示给我看。\n不要把密钥写进代码或聊天记录。改动正式仓库、合并分支或发布到 GitHub Pages 前，先停下来问我。",
+      "scene_tags": [
+        "后端",
+        "工程框架",
+        "实用 skills"
+      ]
+    },
+    "p03": {
+      "stars": 1,
+      "time": "约 5–15 分钟（发一句话让 AI 装好默认渠道并试查一次）",
+      "prereq": "免费本地版：直接把 README 里的安装说明地址发给你的本机 Agent（如 Claude Code、Codex、Cursor、OpenClaw），让它按 仓库里的 <code>docs/install.md</code> 安装；过程需要允许 Agent 执行命令，电脑没有 uv 时它会自动安装。默认开启 B站、V2EX、GitHub、YouTube 和网页搜索；小红书、雪球、Reddit 等为可选渠道（需在本地完成登录）；小宇宙播客和 YouTube 语音转文字需 Groq 或 OpenAI Key。README 特别提醒：PyPI 上叫 <code>agent-reach</code> 的包是冒名包，切勿用 pip 从 PyPI 安装。",
+      "note": "装默认渠道只需几分钟；如果要开启小红书等需要登录的渠道，建议按 README 建议先用小号测试。",
+      "generic": "我想让本机 AI 助手能够直接读取小红书、B站、YouTube、V2EX 和 GitHub 里的完整讨论。请参考 GitHub 项目 Panniantong/Agent-Reach，一步步带我：\n1. 用大白话说明开源版和云端版的区别，以及为什么它只读不发帖、登录态只留在本机 ~/.agent-reach/ 目录里。\n2. 严格按照仓库 README 的 install.md（切勿从 PyPI 安装同名包）帮我安装，先只启用默认渠道（B站、V2EX、GitHub、YouTube、网页）。每一步等我回复「好了」再继续。\n3. 装完后先运行一次渠道状态检查，再让我挑一个公开链接（比如一个 B站视频或 V2EX 帖子）测试读取效果。\n4. 如果我后续想开启小红书或小宇宙，再教我怎么单独开启以及需要准备什么。\n不要让我把任何账号密码或 API Key 贴到聊天里。开启任何需要登录的渠道或改动正式配置前，先停下来问我。",
+      "scene_tags": [
+        "实用 skills",
+        "工程框架"
+      ]
+    },
+    "p04": {
+      "stars": 2,
+      "time": "约 10–15 分钟（按需挑 1–2 个 skill 安装并试跑一次）",
+      "prereq": "用 Vercel skills CLI（需 Node.js 和 npx）：按需安装单个 skill，例如 <code>npx skills add google-gemini/demolab --skill gemini-frontend-design</code> 或 <code>--skill research-visuals</code>（<code>--list</code> 可交互浏览）。也支持 Context7 CLI（<code>npx ctx7 skills install /google-gemini/demolab ...</code>）、Claude Code 插件市场（<code>/plugin marketplace add google-gemini/demolab</code> 和 <code>/plugin install demolab@demolab</code>）、Cursor（<code>/add-plugin google-gemini/demolab</code>）和 Codex。若使用 <code>nano-banana-parallax</code>，还需要 Node.js + sharp 和 Playwright 做对比度检查。",
+      "note": "README 推荐按需装单个 skill，不要一股脑全装，省上下文。",
+      "generic": "我想让 AI 做出来的网页和调研配图更有设计感。请参考 GitHub 项目 google-gemini/demolab（Gemini DemoLab），一步步带我：\n1. 用大白话介绍仓库里的 4 个 skill（deep-research、gemini-frontend-design、nano-banana-parallax、research-visuals）各自适合什么任务。\n2. 根据我现在用的 AI 工具，帮我只安装最需要的那 1 个 skill（先不全部安装）。每一步等我回复「好了」再继续。\n3. 让我给你一个真实的页面需求或调研主题，用这个 skill 生成一版方案或 HTML/SVG 图表，并用大白话解释版面、配色和文字对比度的取舍。\n不要让我把任何密钥贴到聊天里。修改正式项目的代码、合并分支或上线前，先停下来问我。",
+      "scene_tags": [
+        "UI设计",
+        "前端",
+        "实用 skills"
+      ]
+    },
+    "p05": {
+      "stars": 2,
+      "time": "约 10–20 分钟（安装后对一个公开网页生成并验证第一个 API 客户端）",
+      "prereq": "需要安装 uv，在终端运行 <code>uv tool install reverse-api-engineer</code>，然后运行 <code>reverse-api-engineer</code> 启动。支持搭配 Claude Code、Codex、Cursor、OpenCode、Copilot 等本机编程 Agent 使用。详见官网 Quick start 文档。",
+      "note": "拿一个公开榜单或无需登录的网页练手最稳妥；用完可用内置的 purge 命令清理本地录制记录。",
+      "generic": "我想把一个没有官方开放接口的公开网页，整理成带类型的 API 客户端代码。请参考 GitHub 项目 kalil0321/reverse-api-engineer（rae），一步步带我：\n1. 用大白话说明 rae 怎样记录页面背后的网络请求、生成客户端并自动验证，以及它默认怎样对模型隐藏登录凭据。\n2. 检查我电脑上有没有 uv，按 README 运行 uv tool install reverse-api-engineer 并在一个单独的练习文件夹里启动。每一步等我回复「好了」再继续。\n3. 让我提供一个无需登录的公开信息页，带我跑完一次抓取、生成 TypeScript 或 Python 客户端、验证返回数据的完整流程。\n4. 演示结束后教我用 purge 命令清理本地保存的录制文件和对话记录。\n不要让我把任何账号密码、Cookie 或密钥贴到聊天里。遵守目标网站的使用条款，且修改正式项目、合并分支或发布前先停下来问我。",
+      "scene_tags": [
+        "后端",
+        "前端",
+        "工程框架"
+      ]
+    },
+    "p06": {
+      "stars": 1,
+      "time": "约 5–10 分钟（装好桌面端并录一段 1 分钟测试语音）",
+      "prereq": "macOS 15 或更新版本（支持 Apple Silicon 和 Intel）：运行 <code>brew install --cask anarlog</code>，或从官网下载 DMG 安装包。Windows 10/11（Beta）可用 WinGet 或 Microsoft Store；Linux（Beta）提供 APT、PKGBUILD、AppImage 等。如果需要命令行和本地 MCP（<code>anarlog mcp</code>），在官网直装版的 Settings → Integrations → Advanced → CLI & MCP 里开启（Mac App Store 版本不含 CLI，需源码用 <code>cargo install --locked --path apps/cli</code> 编译）。",
+      "note": "装好桌面端即可本地记笔记；如果要让编程 AI 读取会议记录，再多花 3 分钟配置本地 stdio MCP。",
+      "generic": "我想找一个不往会议里拉机器人、笔记存在本地电脑里的 AI 会议记事本。请参考 GitHub 项目 fastrepl/anarlog，一步步带我：\n1. 用大白话说明 anarlog 怎样做到不拉机器人也能记录会议、音频转写和摘要模型为什么分开配置，以及本地 SQLite 数据库的好处。\n2. 确认我的系统版本（macOS 15+、Windows 或 Linux），给出对应的安装方式（比如 macOS 下用 brew install --cask anarlog）。每一步等我回复「好了」再继续。\n3. 帮我挑一套合适的转写和总结方案（纯本地模型，或接自己的 API Key），并在测试录音上试跑一次。\n4. 如果我想让本机编程 AI 查我的会议纪要，教我按 README 配置本地 stdio MCP（anarlog mcp），确认它不开网络端口、不上传数据。\n不要让我把任何密钥贴到聊天里。修改 AI 工具的正式配置文件或写入正式仓库前，先停下来问我。",
+      "scene_tags": [
+        "工程框架",
+        "实用 skills"
+      ]
+    },
+    "p07": {
+      "stars": 3,
+      "time": "约 15–25 分钟（装好包并跑通一个限制宿主权限的沙盒示例）",
+      "prereq": "按你用的语言三选一：Python 用 <code>uv add pydantic-monty</code>，JavaScript / TypeScript 用 <code>npm install @pydantic/monty</code>，Rust 用 <code>cargo add monty</code>。无需安装 Docker 或容器引擎。",
+      "note": "跑通官方最小示例只需几分钟；真正接入产品时，需要仔细设计允许沙盒调用哪些宿主函数和资源上限。",
+      "generic": "我想在自己的程序里安全地运行 AI 生成的 Python 代码，但不想折腾沉重的 Docker 容器。请参考 GitHub 项目 pydantic/monty，一步步带我：\n1. 用大白话说明 Monty 怎样做到不到 1 毫秒启动，以及为什么沙盒里默认没有文件系统、环境变量和网络权限。\n2. 在一个新的练习文件夹里，按我用的语言（Python / TypeScript / Rust）安装对应包。每一步等我回复「好了」再继续。\n3. 帮我跑通 README 里的最小示例：把一个只读的外部查询函数传给沙盒，观察沙盒只能拿到返回值、摸不到本机文件。\n4. 告诉我 Monty 支持的 Python 子集边界和资源限制（超时、内存）该怎么设置，避免在生产里踩坑。\n不要让我把任何密钥或生产数据库连接串放进沙盒。改动正式后端代码、合并分支或上生产前，先停下来问我。",
+      "scene_tags": [
+        "后端",
+        "工程框架"
+      ]
+    }
+  }
+}
