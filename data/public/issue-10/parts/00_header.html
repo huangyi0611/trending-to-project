@@ -1,0 +1,52 @@
+  <body>
+<div class="page">
+
+  <header class="issue-header">
+    <div>
+      <h1>GitHub 热榜拆解 / 第十期<span class="branch-tag">个人项目适配与技术精进</span><span class="branch-tag plus-tag">复制给 AI · 公开版</span></h1>
+      <div class="date">2027年1月1日 · 北京时间</div>
+      <p class="issue-meta">
+        怎么选的：从 GitHub Trending 日榜、周榜、月榜里筛选（2027-01-01 上午 10:30 抓取，北京时间），避开第一到九期推过的 63 个仓库。今天元旦日榜与第九期重合度较高，因此综合日榜新面孔与周榜、月榜里持续走高且未覆盖的项目，同时筛掉和独立开发关系较弱的显卡 UEFI 解锁、音箱改装、纯红队渗透平台等。本期主线是「把文档解析、长程编排、安全体检和聊天入口串成可靠工作流」：最推荐的 MinerU 4.5 把复杂 PDF、扫描件、公式和表格精准转成 AI 能直接读的 Markdown 与结构化 JSON；再配上字节开源的超长程 SuperAgent 运行框架 DeerFlow、真能动手复现漏洞的 AI 渗透测试员 Shannon、用 Postgres 做持久化的后台任务编排引擎 Hatchet、设计导师 Meng To 开源的网页与动效 skill 库、从随手聊天迈向工程化的 Claude Code 最佳实践手册，以及把 AI 接进企微、飞书、钉钉和 Discord 的机器人平台 LangBot。
+      </p>
+      <div class="hint-line">选中或点按蓝色词条可看释义</div>
+    </div>
+  </header>
+
+
+  <section class="toolmap" id="toolmap" aria-label="独立开发者 GitHub 工具地图">
+    <div class="toolmap-hd">
+      <div>
+        <h2>独立开发者 GitHub 工具地图</h2>
+        <p class="sub">做一个产品，从想法到发布分 8 步。每个开源项目放在它负责的那一步：黑色是本期（点了跳到卡片），浅灰是往期（点了去 GitHub）。</p>
+      </div>
+    </div>
+    <div class="steps3">
+      <span><b>1</b>看地图：找到你卡在哪一步</span>
+      <span><b>2</b>看难度星：挑一个今天能装上的</span>
+      <span><b>3</b>复制提示词：交给 AI 带你做</span>
+    </div>
+    <div class="flow" id="flow"></div>
+    <div class="map-legend">
+      <span><i style="background:#c45c26"></i>本期最推荐</span>
+      <span><i style="background:#111"></i>本期项目 · 星数=上手难度</span>
+      <span><i style="background:#dcdce0"></i>往期项目（标期号）</span>
+    </div>
+    <div class="map-advice" id="map-advice">
+      <strong>非程序员三步上手：</strong>① 先看 <a href="#p05">MengTo/Skills</a>（1 星，约 5–10 分钟）。不用装任何环境，双击自带的 demo 网页就能看动效成品，把对应的 SKILL.md 发给 AI 就能照着做出自己的落地页。② 再试 <a href="#p01">MinerU</a>（2 星，约 15–25 分钟）。先在在线 Demo 里上传一份带表格或双栏排版的 PDF，亲眼看它还原成干净的 Markdown 和公式，觉得好用再装到本地。③ 想把自己的知识库或 AI 助手放进平时常用的聊天群里随时 @，可以试 <a href="#p07">LangBot</a>（2 星，约 10–20 分钟），云端版和桌面端都免配代码环境。<a href="#p06">claude-code-best-practice</a> 适合已经开始用 AI 写代码的人理顺规范，<a href="#p02">DeerFlow</a>、<a href="#p03">Shannon</a> 和 <a href="#p04">Hatchet</a> 更偏工程框架与后端安全。
+    </div>
+  </section>
+
+  <nav class="toc">
+    <h2>本期目录 · 共 7 项</h2>
+    <ol>
+      <li><a href="#toolmap">独立开发者 GitHub 工具地图</a></li>
+      <li><a href="#p01">MinerU</a><span class="rec-tag">本期最推荐</span><span class="diff-mini" title="上手难度">★★</span><span class="time-mini">约 15–25 分钟</span></li>
+      <li><a href="#p02">DeerFlow</a><span class="diff-mini" title="上手难度">★★★</span><span class="time-mini">约 20–35 分钟</span></li>
+      <li><a href="#p03">Shannon</a><span class="diff-mini" title="上手难度">★★★</span><span class="time-mini">约 20–30 分钟</span></li>
+      <li><a href="#p04">Hatchet</a><span class="diff-mini" title="上手难度">★★★</span><span class="time-mini">约 15–30 分钟</span></li>
+      <li><a href="#p05">MengTo/Skills</a><span class="diff-mini" title="上手难度">★</span><span class="time-mini">约 5–10 分钟</span></li>
+      <li><a href="#p06">claude-code-best-practice</a><span class="diff-mini" title="上手难度">★</span><span class="time-mini">约 10–15 分钟</span></li>
+      <li><a href="#p07">LangBot</a><span class="diff-mini" title="上手难度">★★</span><span class="time-mini">约 10–20 分钟</span></li>
+    </ol>
+  </nav>
+  <!--SLOT:connect-->

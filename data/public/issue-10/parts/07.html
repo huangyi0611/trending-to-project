@@ -1,0 +1,83 @@
+  <article class="project" id="p07">
+    <div class="rank">#07</div>
+    <section class="identity">
+      <div class="tags">
+        <span class="pill">多平台机器人</span>
+        <span class="pill">聊天入口</span>
+        <span class="pill">发布和内容</span>
+      </div>
+      <div class="identity-row">
+        <div class="avatar">💬</div>
+        <div>
+          <h2 class="pname">LangBot</h2>
+          <p class="pdesc">GitHub 上的开源项目。一套让 AI Agent 直接在常用聊天软件里干活的开源平台。支持一次性对接企业微信（含企微智能机器人、公众号）、飞书、钉钉、QQ、Discord、Slack、Telegram、LINE、WhatsApp 等主流 IM，内置工作流编排、RAG 知识库和插件体系，还能无缝串联 DeepSeek、Claude、Gemini、Kimi、Dify、n8n 和 Ollama。</p>
+          <p class="prepo"><a href="https://github.com/langbot-app/LangBot" target="_blank" rel="noopener">langbot-app/LangBot</a></p>
+          <span class="license">开源协议 Apache-2.0</span>
+        </div>
+      </div>
+    </section>
+    <div class="metrics">
+      <div class="metric"><div class="label">★ STAR</div><div class="value">28,303</div></div>
+      <div class="metric"><div class="label">↗ 本月新增</div><div class="value">+9,119</div><div class="hint">月榜第 5 · 2027-01-01</div></div>
+      <div class="metric"><div class="label">&lt;/&gt; 语言</div><div class="value sm">Python</div></div>
+      <div class="metric"><div class="label">⑂ FORKS</div><div class="value">2,654</div></div>
+    </div>
+    <div class="body-grid">
+      <div class="panel soft">
+        <h3>它能做什么</h3>
+        <ul>
+          <li>一个后台连遍国内外聊天软件：同一套知识库和 AI 机器人，同时服务飞书、企业微信、钉钉、Discord、Slack 和 Telegram，不用为每个平台重写对接代码。</li>
+          <li>自带工作流、知识库与插件市场：不仅能陪聊答疑，还能上传产品文档做自动客服、调用外部工具或接入现有的 Dify / n8n 流程。</li>
+          <li>三种门槛任你挑：免部署直接用 LangBot Cloud（免费档含内置模型），或下载 macOS / Windows 桌面端一键启停，也能在自己服务器上用一条命令自托管。</li>
+          <li>国产与海外模型全覆盖：开箱支持主流商业大模型 API 以及本地 Ollama 离线模型，方便按场景切性价比。</li>
+        </ul>
+      </div>
+      <div class="right-stack">
+        <div class="panel dark">
+          <h3>最突出的点</h3>
+          <div class="hl-title">把「写好的 AI 能力」零开发接进用户每天都在打开的聊天窗口</div>
+          <p>独立开发者做完一个 AI 工具，最难的往往是让用户专门打开一个新网页。LangBot 把国内的企微、飞书、钉钉、QQ 和海外的 Discord、Slack、Telegram 全部抽象成统一的消息渠道，还提供了免配 Python 和 Docker 的桌面端启动器，十几分钟就能把你的产品客服、社群助手或私人工作台放进群聊。</p>
+        </div>
+        <div class="panel">
+          <h3>适合谁用</h3>
+          <p>想给自己产品建 Discord / 企微 / 飞书自动答疑社群的独立开发者；以及希望在手机聊天窗口里随时唤醒私人知识库和工作流的效率控。</p>
+        </div>
+      </div>
+    </div>
+    <div class="cons-panel">
+      <h3>缺点与应对</h3>
+      <ol>
+        <li><strong>缺点1：桌面端只在电脑开机时在线，24 小时服务仍需云端版或自备服务器。</strong>
+          <span class="fix">应对：前期先用桌面端或 LangBot Cloud 跑通流程，确认社群或个人真的高频使用，再迁移到低配云服务器用 <code>lbctl</code> 常驻。</span></li>
+        <li><strong>缺点2：部分聊天平台（如个人微信、QQ）的协议接口易受平台风控政策影响。</strong>
+          <span class="fix">应对：正式对外服务优先选择官方开放接口稳定的渠道（企业微信、飞书、钉钉、Discord、Slack、Telegram）。</span></li>
+        <li><strong>缺点3：进大群后若触发条件太宽，容易频繁抢答或瞬间烧完模型额度。</strong>
+          <span class="fix">应对：务必先在仅自己一人的测试群里配好「仅 @ 机器人或特定关键词触发」以及单人频率限制，再拉进正式社群。</span></li>
+      </ol>
+    </div>
+    <div class="extend">
+      <!--SLOT:scenes-->
+      <details open>
+        <summary>技术含金量</summary>
+        <div class="inner">
+          <p>跨平台 IM 机器人最脏最累的活是适配各家差异巨大的消息格式、图片语音回调、鉴权和断线重连。LangBot 把底层渠道适配器、大模型网关、知识库检索和插件生命周期做成解耦流水线，并配套了 <code>lbctl</code> 命令行工具和可视化 Web 管理台，大幅压低了长期维护成本。</p>
+          <p>项目从 2022 年持续维护至今，2027-01-01 当天仍有提交，最新版本 v4.12.4（2026-12-23 发布），Apache-2.0 协议，总星数 28,303，近一个月新增 +9,119，当前未解决 issue 105 个、待处理 PR 90 个。</p>
+        </div>
+      </details>
+      <details open>
+        <summary>技术关联</summary>
+        <div class="inner">
+          <p><strong>① 热门技术取舍：</strong>想在自己电脑上管理一队带审批的本地 AI 助手，看第三期 OpenMausBot；想直接把知识库、Dify/n8n 工作流和客服答疑塞进企业微信、飞书、钉钉或 Discord 群里触达外部用户，LangBot 是目前生态最全的现成方案。</p>
+          <!--SLOT:mine-->
+        </div>
+      </details>
+      <details>
+        <summary>上榜原因 · 许可证与维护风险</summary>
+        <div class="inner">
+          <p><strong>上榜依据：</strong>GitHub Trending 月榜第 5（本月 +9,119，2027-01-01 抓取），总星数 28,303。新增桌面端启动器、一键脚本和丰富的国内外 IM 渠道支持，让个人也能很快拥有全天候聊天机器人。</p>
+          <div class="risk"><strong>风险：</strong>Apache-2.0 协议，商用宽松；接入第三方聊天平台时，需遵守各平台服务条款并妥善保管机器人回调凭据，切勿把配置文件推到公开仓库。</div>
+        </div>
+      </details>
+    </div>
+<!--KIT-->
+  </article>

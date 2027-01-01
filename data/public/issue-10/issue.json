@@ -1,0 +1,107 @@
+{
+  "issue": "10",
+  "title": "GitHub 热榜拆解 · 个人项目适配与技术精进 / 第十期 · 2027年1月1日",
+  "date": "2027-01-01",
+  "summary": "把复杂 PDF、扫描件、公式和表格精准转成 AI 能直接读的 Markdown 与结构化 JSON，还自带页码溯源和 Agent Skill。另外还有字节开源的超长程 SuperAgent 运行框架 DeerFlow、真能自己写攻击脚本验证漏洞的 AI 渗透测试员 Shannon、用 Postgres 做底层持久化的后台任务编排引擎 Hatchet、设计导师 Meng To 开源的网页与动效 skill 库、从 Vibe Coding 走向工程化的 Claude Code 最佳实践手册，以及把 AI Agent 接进企微、飞书、钉钉和 Discord 的多平台机器人平台 LangBot。",
+  "lead": "opendatalab/MinerU",
+  "projects": [
+    "MinerU",
+    "DeerFlow",
+    "Shannon",
+    "Hatchet",
+    "MengTo/Skills",
+    "claude-code-best-practice",
+    "LangBot"
+  ],
+  "kit_note_suffix": "前置条件来自仓库 README（2027-01-01 读取）；难度和耗时是估计。",
+  "kit_labels": {
+    "mine_title": "① 给你的项目用",
+    "mine_sub_public": "连接你的项目后生成",
+    "generic_title": "② 通用版",
+    "generic_sub": "谁都能用"
+  },
+  "cards": {
+    "p01": {
+      "stars": 2,
+      "time": "约 15–25 分钟（装好环境，把一份复杂 PDF 转成带页码的 Markdown）",
+      "prereq": "最省事：先在 HuggingFace 或 ModelScope 在线试用；或直接让编程 AI 安装 <code>opendatalab/MinerU</code> 的全局 <code>mineru</code> Skill。本地手动安装需要 Python <code>&gt;=3.11,&lt;3.15</code> 和 <code>uv</code>：建虚拟环境后运行 <code>uv pip install -U \"mineru&gt;=4.0,&lt;5\"</code>，解析命令为 <code>mineru-kit parse document.pdf -o document.md --tier standard</code>；想在浏览器里对照原页复核，装 <code>mineru[webui]&gt;=4.0,&lt;5</code> 并运行 <code>mineru-kit webui</code>。基础包自带 ONNX Runtime 和 llama.cpp，支持本地 CPU 与 Intel / AMD / NVIDIA / Apple Silicon 硬件加速，首次运行会自动下载模型。",
+      "note": "在线试玩 1 分钟就能看到表格和公式效果；本地首次跑标准档会下载约 400 MB 起步的小模型包，后续离线都能用。",
+      "generic": "我想把复杂的 PDF、扫描件、学术论文或 Office 文档转成干净的 Markdown 和结构化数据，方便后续交给 AI 分析。请参考 GitHub 项目 opendatalab/MinerU，一步步带我：\n1. 用大白话说明 MinerU 4.5 的四个解析档位（flash、basic、standard、advanced）分别适合什么文档，我该先选哪一档。\n2. 检查我电脑上的 Python 版本（需 3.11 到 3.14）和 uv，帮我新建独立的 .mineru 虚拟环境并安装 mineru>=4.0,<5。每一步等我回复「好了」再继续。\n3. 拿我指定的一份测试 PDF，跑一遍 mineru-kit parse 转成 Markdown，并检查多栏排版、表格和公式有没有错位。\n4. 教我怎么按需开启 mineru-kit webui 对照原页抽检，或者把 MinerU 装成全局 skill 供日常调用。\n不要让我把任何密钥贴到聊天里。修改正式项目文件、合并分支或上生产前，先停下来等我确认。",
+      "scene_tags": [
+        "后端",
+        "实用 skills",
+        "数据处理"
+      ]
+    },
+    "p02": {
+      "stars": 3,
+      "time": "约 20–35 分钟（拉起 Docker 环境并跑通一个多步骤调研任务）",
+      "prereq": "需要 Git 和大模型 API Key。克隆 <code>bytedance/deer-flow</code> 后运行 <code>make setup</code>（约 2 分钟交互式向导，生成 <code>config.yaml</code> 和 <code>.env</code>）。推荐用 Docker 运行：依次执行 <code>make docker-init</code> 和 <code>make docker-start</code>。若用纯本地开发模式，需要 Node.js 22+、pnpm、uv 和 nginx，依次运行 <code>make check</code>、<code>make install</code>、<code>make dev</code>，配置完凭据后运行 <code>make doctor</code> 检查。",
+      "note": "Docker 方式最省心，主要耗时在拉取沙盒镜像；注意它默认关闭运行时工具审批，先只在可信的本地环境试用，不要直接暴露到公网。",
+      "generic": "我想体验用长程 SuperAgent 自动拆解复杂调研或资料整理任务。请参考 GitHub 项目 bytedance/deer-flow（DeerFlow 2.0），一步步带我：\n1. 用大白话解释 DeerFlow 2.0 的沙盒、记忆、子 Agent 和 skill 各自负责什么。\n2. 检查我本机有没有 Docker（或 Node.js 22+、pnpm、uv、nginx），按 README 推荐方式帮我跑 make setup 和 make doctor。每一步等我回复「好了」再继续。\n3. 提醒我怎么在本地安全开启运行时工具审批，避免 AI 在未确认时乱改宿主文件。\n4. 给它布置一个只读的调研小任务（比如整理某个技术方向的对比表），观察它是怎么拆子任务和写文件的。\n不要把任何 API Key 写进代码或发到公开处。改动正式仓库、合并分支或上线部署前，先停下来等我确认。",
+      "scene_tags": [
+        "工程框架",
+        "后端",
+        "AI Agent"
+      ]
+    },
+    "p03": {
+      "stars": 3,
+      "time": "约 20–30 分钟（配好凭据，对本地测试服务跑一轮安全渗透演练）",
+      "prereq": "需要本机装好 Docker 和 Node.js 22+，并准备支持的大模型 API Key（支持 Anthropic、OpenAI、AWS Bedrock 或自定义网关；xAI 模型目前因安全拦截不支持，Anthropic / OpenAI 需先按 README 链接完成合法安全测试验证）。运行 <code>npx @keygraph/shannon@latest setup</code> 配置凭据，再执行 <code>npx @keygraph/shannon@latest start -u &lt;测试环境URL&gt; -r &lt;本地源码路径&gt;</code>。",
+      "note": "Shannon 会真实发起漏洞利用请求，绝对只能对着你自己拥有且运行在本地或预发环境的测试服务运行，严禁指向生产环境或他人网站。",
+      "generic": "我想在上线前给自己的 Web 应用和后端接口做一次自动化安全体检，减少误报。请参考 GitHub 项目 KeygraphHQ/shannon，一步步带我：\n1. 用大白话说明 Shannon 为什么比普通静态代码扫描误报少，以及它只报告「实际复现成功的漏洞」是什么意思。\n2. 检查我本机的 Docker 和 Node.js 22+，并先核对我打算测试的目标是不是本地或预发环境（绝不碰生产环境）。每一步等我回复「好了」再继续。\n3. 帮我运行 npx @keygraph/shannon@latest setup 完成模型凭据配置，并对本地测试服务跑一轮只读源码挂载扫描。\n4. 拿到 Markdown 或 SARIF 报告后，按风险从高到低帮我列出修复清单。\n不要把任何密钥写进代码仓库。任何安全修复的合并分支与上生产发布，必须先由我人工确认。",
+      "scene_tags": [
+        "后端",
+        "安全测试",
+        "工程框架"
+      ]
+    },
+    "p04": {
+      "stars": 3,
+      "time": "约 15–30 分钟（拉起本地服务，跑通一个带自动重试的异步任务）",
+      "prereq": "最快体验是注册 Hatchet Cloud。本地自托管需要 Docker（macOS / Linux / WSL），然后安装 Hatchet CLI：<code>curl -fsSL https://install.hatchet.run/install.sh | bash</code>，运行 <code>hatchet --version</code> 确认后执行 <code>hatchet server start</code> 启动本地引擎。业务代码支持 Python、TypeScript、Go 和 Ruby SDK，底层复用 Postgres 做持久化与监控。",
+      "note": "如果只是想看任务队列、重试和监控面板长什么样，先装 CLI 跑本地模式 15 分钟就能看到完整仪表盘；正式接入后端再慢慢迁任务。",
+      "generic": "我想给后端的耗时任务（如文档解析、邮件发送或 AI 多步调用）加上可靠的排队、失败重试和进度监控。请参考 GitHub 项目 hatchet-dev/hatchet，一步步带我：\n1. 用大白话说明 Hatchet 为什么选择 Postgres 当持久层，相比单独维护 Redis + Celery 省掉了什么。\n2. 检查我本机有没有 Docker，帮我安装 Hatchet CLI 并运行 hatchet server start 启动本地开发服务。每一步等我回复「好了」再继续。\n3. 在独立练习目录里，用我熟悉的语言（Python 或 TypeScript）写一个包含 2 个步骤、带自动重试和超时控制的示例工作流。\n4. 带我在本地控制台里看任务执行日志和失败重试记录。\n不要把任何数据库密码或密钥写进代码。接入正式后端、合并分支或上生产前，先停下来等我确认。",
+      "scene_tags": [
+        "后端",
+        "工程框架"
+      ]
+    },
+    "p05": {
+      "stars": 1,
+      "time": "约 5–10 分钟（挑一个网页动效 skill，让 AI 照着生成一页作品）",
+      "prereq": "无需安装任何本地运行时。有 Claude Code、Codex 或 Cursor 等编程 AI，直接浏览或克隆 <code>MengTo/Skills</code>，把 <code>agent-skills/</code> 下对应主题的 <code>SKILL.md</code> 交给 AI；每个 skill 还自带 <code>demo/index.html</code> 和 <code>demo/PROMPT.md</code>，浏览器双击就能看成品效果。",
+      "note": "门槛最低的一张卡：哪怕完全不会写代码，也能先双击 demo/index.html 看效果，再把对应的 SKILL.md 扔给 AI 复刻自己的版本。",
+      "generic": "我想让 AI 帮我做出有设计感、有交互细节的落地页或功能演示页，摆脱千篇一律的模板感。请参考 GitHub 项目 MengTo/Skills，一步步带我：\n1. 帮我浏览仓库里的 agent-skills/ 分类，结合我要做的页面类型（落地页、交互动效或 3D 展示），推荐 2 个最合适的 SKILL.md。\n2. 先带我打开对应目录的 demo/index.html 和 demo/PROMPT.md，用大白话讲清楚它的视觉亮点和约束条件。\n3. 在新建的独立练习文件夹里，按这个 SKILL.md 的工作流和避坑清单，先问我产品名、主色和核心卖点，再生成第一版可交互页面。\n4. 生成后对照 SKILL.md 里的验收项自查一遍，把不够精细的细节改好。\n不要让我贴任何密钥。改动正式项目、合并分支或对外发布前，先停下来等我确认。",
+      "scene_tags": [
+        "UI设计",
+        "前端",
+        "实用 skills"
+      ]
+    },
+    "p06": {
+      "stars": 1,
+      "time": "约 10–15 分钟（挑 2 条高收益规范，整理进自己项目的 CLAUDE.md）",
+      "prereq": "无需额外运行环境。有 Git 和 Claude Code（或支持 <code>CLAUDE.md</code>、<code>.claude/agents/</code>、<code>.claude/commands/</code>、<code>.claude/skills/</code> 目录约定的编程 AI）即可克隆仓库参考，重点看 <code>best-practice/</code>、<code>implementation/</code> 和 <code>orchestration-workflow/</code>。",
+      "note": "千万别一口气把几十条规则全抄进项目；先挑最痛的 2 条（比如子 Agent 分工或提交前钩子），跑顺一周再加下一条。",
+      "generic": "我想把用 AI 写代码的方式从随手聊天升级成稳定可控的工程流程。请参考 GitHub 项目 shanraisshan/claude-code-best-practice，一步步带我：\n1. 用大白话帮我理清仓库里 Subagents、Commands、Skills 和 Hooks 四个概念各自管什么，什么时候该用哪一个。\n2. 先问我当前项目的目录结构和最常踩的坑（比如 AI 乱改文件、不跑测试或忘了项目约定），不要直接大改。\n3. 从仓库的 best-practice/ 和 implementation/ 里挑出最适合我的 2 个轻量模板，帮我在练习分支上起草一份精简版 CLAUDE.md。\n4. 教我怎么验证这套规则真的生效，避免规则写太长反而浪费上下文。\n不要把任何密钥或个人隐私写进配置文件。合并分支、改动正式仓库或上线前，必须先等我确认。",
+      "scene_tags": [
+        "工程框架",
+        "实用 skills"
+      ]
+    },
+    "p07": {
+      "stars": 2,
+      "time": "约 10–20 分钟（连上一个聊天平台并跑通第一条 AI 回复）",
+      "prereq": "三种方式任选：① 免安装直接用 LangBot Cloud（免费档自带内置模型，QQ 等支持扫码登录）；② macOS / Windows 下载官方桌面端安装包（当前为 Beta），免配 Python 和 Docker；③ 自托管一键安装：macOS / Linux 运行 <code>curl -fsSL https://langbot.app/install.sh | bash</code>（Windows 用 <code>irm https://langbot.app/install.ps1 | iex</code>），会安装 <code>lbctl</code> CLI 并自动配好 Python 或 Docker 运行。",
+      "note": "想快速体验就用云端版或桌面端；要 24 小时在线接企业微信、飞书或钉钉，再部署到云服务器，注意管理好群聊触发白名单。",
+      "generic": "我想把自己的 AI 助手或知识库直接接进日常用的聊天软件（比如企业微信、飞书、钉钉、Discord 或 Slack），在对话里就能触发工作流。请参考 GitHub 项目 langbot-app/LangBot，一步步带我：\n1. 对比 LangBot Cloud、桌面端和一键自托管三种方式，结合我的需求（临时体验还是 24 小时在线）帮我选一种。\n2. 按 README 引导我完成安装和首次启动，每一步等我回复「好了」再继续。\n3. 先在一个只有我自己的测试群或私聊里，接通一个大模型并测试知识库问答或插件调用。\n4. 帮我检查机器人触发权限和限流设置，避免在正式大群里误回复或刷爆额度。\n不要把任何机器人密钥或 API Key 写进代码仓库。接入正式工作群、合并分支或上线部署前，先停下来等我确认。",
+      "scene_tags": [
+        "后端",
+        "发布和内容",
+        "AI Agent"
+      ]
+    }
+  }
+}

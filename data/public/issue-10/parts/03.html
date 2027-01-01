@@ -1,0 +1,83 @@
+  <article class="project" id="p03">
+    <div class="rank">#03</div>
+    <section class="identity">
+      <div class="tags">
+        <span class="pill">安全测试</span>
+        <span class="pill">AI 渗透测试</span>
+        <span class="pill">后端</span>
+      </div>
+      <div class="identity-row">
+        <div class="avatar">🛡️</div>
+        <div>
+          <h2 class="pname">Shannon</h2>
+          <p class="pdesc">GitHub 上的开源项目。一位面向 Web 应用和后端接口的 AI 自动化渗透测试员。它先静态分析你的源代码找出潜在攻击路径，再对着运行中的测试环境发起真实漏洞利用尝试；只有亲手复现成功的真实漏洞才会写进报告，把传统扫描器满屏误报的噪音直接过滤掉。</p>
+          <p class="prepo"><a href="https://github.com/KeygraphHQ/shannon" target="_blank" rel="noopener">KeygraphHQ/shannon</a></p>
+          <span class="license">开源协议 AGPL-3.0</span>
+        </div>
+      </div>
+    </section>
+    <div class="metrics">
+      <div class="metric"><div class="label">★ STAR</div><div class="value">56,028</div></div>
+      <div class="metric"><div class="label">↗ 今日新增</div><div class="value">+207</div><div class="hint">日榜第 3 · 2027-01-01</div></div>
+      <div class="metric"><div class="label">&lt;/&gt; 语言</div><div class="value sm">TypeScript</div></div>
+      <div class="metric"><div class="label">⑂ FORKS</div><div class="value">6,614</div></div>
+    </div>
+    <div class="body-grid">
+      <div class="panel soft">
+        <h3>它能做什么</h3>
+        <ul>
+          <li>源码分析 + 实弹验证双阶段：把静态安全代码分析（SAST）和运行态动态探测合并去重，再派专门的利用 Agent 逐个验证注入、XSS、SSRF 和鉴权绕过。</li>
+          <li>无证据不报告：如果利用 Agent 无法在运行中的测试服务上证明漏洞真的可触发，这条可疑项会被直接丢弃，大幅减少「狼来了」式告警。</li>
+          <li>输出专业安全报告：生成 PDF、Markdown 和 SARIF（代码安全平台通用格式）报告，可直接接入 CI/CD 流水线做上线前卡点。</li>
+          <li>不挑模型商：支持 Anthropic、OpenAI、AWS Bedrock 或自定义网关地址，凭据留在你本地，Keygraph 不中转你的模型流量。</li>
+        </ul>
+      </div>
+      <div class="right-stack">
+        <div class="panel dark">
+          <h3>最突出的点</h3>
+          <div class="hl-title">「复现不了就丢掉」——用真实 PoC 根治安全扫描的误报疲劳</div>
+          <p>独立开发者最怕安全工具一口气报出 200 条告警，逐条排查半天发现 190 条都是假警报。Shannon 把你的源码以只读方式挂载进临时 Docker 容器，对着本地测试服务真的试着打穿一次，打通了才给你看可复现步骤和报告，让你把精力 100% 花在真正致命的洞上。</p>
+        </div>
+        <div class="panel">
+          <h3>适合谁用</h3>
+          <p>自己写后端 API 和 Web 产品、没有专职安全团队、又怕上线后被注入或越权攻击的独立开发者和小型工程团队。</p>
+        </div>
+      </div>
+    </div>
+    <div class="cons-panel">
+      <h3>缺点与应对</h3>
+      <ol>
+        <li><strong>缺点1：会真实发起攻击请求，绝不能对着生产环境或未授权网站运行。</strong>
+          <span class="fix">应对：只对着本机 Docker 启动的测试服务或独立的预发环境跑，测试数据库务必用假数据，跑完随时销毁重建。</span></li>
+        <li><strong>缺点2：大模型厂商会拦截安全渗透类提示词，需要提前走白名单验证。</strong>README 注明 Anthropic 和 OpenAI 需要先按指引完成合法安全测试验证，xAI 模型目前不支持。
+          <span class="fix">应对：首次运行前先读仓库的 <code>docs/ai-providers.md</code>，确认所选模型商已放行安全测试场景，避免扫到一半中断。</span></li>
+        <li><strong>缺点3：采用 AGPL-3.0 协议，且依赖 Docker + 较高 API 成本。</strong>
+          <span class="fix">应对：作为开发团队内部自查工具运行不触发 AGPL 源码公开义务，但不要把它打包成公开 SaaS 商业服务对外售卖；只在发大版本前跑一次，控制模型花费。</span></li>
+      </ol>
+    </div>
+    <div class="extend">
+      <!--SLOT:scenes-->
+      <details open>
+        <summary>技术含金量</summary>
+        <div class="inner">
+          <p>Shannon 的架构图非常干净：把源码静态分析与运行态侦察两条线的候选漏洞先做「合并去重（Finding Reconciliation）」，再送进利用验证队列，跑在一次性临时 Docker 容器里且源码目录只读挂载，既保证验证真实，又避免测试容器反向污染你的源码。</p>
+          <p>版本迭代非常紧凑，最新版本 v3.7.1（2026-12-30 发布），当前未解决 issue 仅 10 个、待处理 PR 22 个，总星数 56,028，说明核心团队对问题响应很及时。</p>
+        </div>
+      </details>
+      <details open>
+        <summary>技术关联</summary>
+        <div class="inner">
+          <p><strong>① 热门技术取舍：</strong>日常写完代码查提交前的密钥泄漏，用第七期的 Infisical；查代码逻辑和代码规范，用第三期 pr-agent 或第四期 open-code-review；发大版本前想对后端接口做一次「真刀真枪」的漏洞演练，再请 Shannon 出场。第一期的 cloudflare/security-audit-skill 偏轻量规则审计，Shannon 则是真能动态复现的重武器。</p>
+          <!--SLOT:mine-->
+        </div>
+      </details>
+      <details>
+        <summary>上榜原因 · 许可证与维护风险</summary>
+        <div class="inner">
+          <p><strong>上榜依据：</strong>GitHub Trending 日榜第 3（今日 +207，2027-01-01 抓取），总星数 56,028。在 AI 辅助写代码普及后，接口鉴权和注入漏洞激增，这种只报真洞的本地体检工具正好补上上线前最后一道防线。</p>
+          <div class="risk"><strong>风险：</strong>AGPL-3.0 协议，自用测试完全合规，若基于它二次开发并对外提供网络服务则须开源修改代码；另须严格遵守法律与授权边界，只测自己拥有的测试环境。</div>
+        </div>
+      </details>
+    </div>
+<!--KIT-->
+  </article>

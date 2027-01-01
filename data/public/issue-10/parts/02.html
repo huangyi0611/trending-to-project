@@ -1,0 +1,83 @@
+  <article class="project" id="p02">
+    <div class="rank">#02</div>
+    <section class="identity">
+      <div class="tags">
+        <span class="pill">SuperAgent 框架</span>
+        <span class="pill">沙盒与记忆</span>
+        <span class="pill">工程框架</span>
+      </div>
+      <div class="identity-row">
+        <div class="avatar">🦌</div>
+        <div>
+          <h2 class="pname">DeerFlow</h2>
+          <p class="pdesc">GitHub 上的开源项目。字节跳动开源的长程 SuperAgent 运行框架（2.0 为全新重写版本）。它把沙盒隔离执行、跨任务记忆、子 Agent 拆解编排、可扩展 skill 和消息网关打包在一起，专门处理需要几十分钟甚至几小时的复杂调研、写代码、做数据看板或生成报告任务。</p>
+          <p class="prepo"><a href="https://github.com/bytedance/deer-flow" target="_blank" rel="noopener">bytedance/deer-flow</a></p>
+          <span class="license">开源协议 MIT</span>
+        </div>
+      </div>
+    </section>
+    <div class="metrics">
+      <div class="metric"><div class="label">★ STAR</div><div class="value">88,322</div></div>
+      <div class="metric"><div class="label">↗ 今日新增</div><div class="value">+376</div><div class="hint">日榜第 9 · 2027-01-01</div></div>
+      <div class="metric"><div class="label">&lt;/&gt; 语言</div><div class="value sm">Python</div></div>
+      <div class="metric"><div class="label">⑂ FORKS</div><div class="value">12,655</div></div>
+    </div>
+    <div class="body-grid">
+      <div class="panel soft">
+        <h3>它能做什么</h3>
+        <ul>
+          <li>把复杂大任务拆成多路子 Agent：自动规划步骤、分别查资料或写脚本，最后汇总成结构化报告、网页看板或演示文稿。</li>
+          <li>内置文件系统与沙盒环境：Agent 可以安全地读写临时文件、跑命令、验结果，干完活再把产物交回给你。</li>
+          <li>自带记忆与可扩展 skill：记住你的工作偏好和历史上下文，也能像装插件一样往里加自定义技能模块。</li>
+          <li>一键向导配环境：提供 <code>make setup</code> 交互向导生成配置，配合 <code>make doctor</code> 自动检查占位密钥和依赖是否配齐。</li>
+        </ul>
+      </div>
+      <div class="right-stack">
+        <div class="panel dark">
+          <h3>最突出的点</h3>
+          <div class="hl-title">从单一深度调研工具升级为开箱即用的「长程 Agent 操作系统」</div>
+          <p>很多 Agent 框架只给一堆零件让你自己拼，DeerFlow 2.0 基于 LangGraph 和 LangChain 重写，直接配齐了文件系统、持久化记忆、沙盒执行、子 Agent 调度和消息网关。你不用从零造轮子，拉起 Docker 就能观察一套完整的长程多步任务是怎样拆解、纠错和交付产物的。</p>
+        </div>
+        <div class="panel">
+          <h3>适合谁用</h3>
+          <p>想研究或自建长程多 Agent 工作流的后端与全栈开发者；以及经常需要 AI 花十几分钟做深度行业调研、批量整理资料的重度用户。</p>
+        </div>
+      </div>
+    </div>
+    <div class="cons-panel">
+      <h3>缺点与应对</h3>
+      <ol>
+        <li><strong>缺点1：默认关闭运行时工具审批，安全边界偏宽松。</strong>README 的安全提示明确写着：Gateway 管理员权限等同于宿主机执行代码。
+          <span class="fix">应对：只放在可信的本地电脑用 Docker 跑，按文档开启运行时审批，绝对不要在未加认证的情况下直接暴露到公网服务器。</span></li>
+        <li><strong>缺点2：长程多子 Agent 跑一次消耗的 Token 费用明显高于单轮对话。</strong>
+          <span class="fix">应对：先用小范围调研题目试跑，给模型后台设好每日预算上限，再逐步放大任务复杂度。</span></li>
+        <li><strong>缺点3：仓库体量庞大，待处理 issue 和 PR 数量很多。</strong>当前有 377 个未解决 issue 和 604 个待处理 PR，社区定制需求杂。
+          <span class="fix">应对：优先用官方推荐的 Docker 镜像启动，减少本机 Node.js、pnpm、uv、nginx 四套环境互相打架的概率。</span></li>
+      </ol>
+    </div>
+    <div class="extend">
+      <!--SLOT:scenes-->
+      <details open>
+        <summary>技术含金量</summary>
+        <div class="inner">
+          <p>2.0 版本的工程设计抓住了长程 Agent 最核心的三个痛点：上下文膨胀（用子 Agent 隔离局部步骤）、执行风险（用容器沙盒兜底文件与命令）以及可复用性（把垂直流程抽成可插拔 skill）。前端还贴心地用 Corepack 锁定了 pnpm 版本，并做了 <code>make doctor</code> 启动前自检。</p>
+          <p>仓库 2027-01-01 当天仍在活跃提交，正式标签为 v2.2.0（2026-11-04 发布），MIT 许可，总星数 88,322、Fork 超过 12,655，是目前开源社区关注度最高的长程 Agent 底座之一。</p>
+        </div>
+      </details>
+      <details open>
+        <summary>技术关联</summary>
+        <div class="inner">
+          <p><strong>① 热门技术取舍：</strong>日常写代码改自家项目，用轻量的 Claude Code 配第七期 Orca 管多分支最直接；想单独搭一套能跑几十分钟的自动化深度调研或资料流水线，DeerFlow 2.0 比自己从零用 LangGraph 拼省力得多；如果只需要外挂记忆，用第一期 claude-mem 或第七期 Hindsight 更轻。</p>
+          <!--SLOT:mine-->
+        </div>
+      </details>
+      <details>
+        <summary>上榜原因 · 许可证与维护风险</summary>
+        <div class="inner">
+          <p><strong>上榜依据：</strong>GitHub Trending 日榜第 9（今日 +376，2027-01-01 抓取），总星数 88,322。2.0 彻底重构后成为「自带沙盒和记忆的 SuperAgent 底座」，一直是 Agent 架构学习的标杆仓库。</p>
+          <div class="risk"><strong>风险：</strong>MIT 协议，个人和商用均友好。主要风险在于部署安全（务必遵守官方 Security Notice，不裸奔上公网）以及 2.0 与 1.x 不兼容（旧版代码已迁至 1.x 分支）。</div>
+        </div>
+      </details>
+    </div>
+<!--KIT-->
+  </article>

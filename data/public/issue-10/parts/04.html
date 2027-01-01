@@ -1,0 +1,83 @@
+  <article class="project" id="p04">
+    <div class="rank">#04</div>
+    <section class="identity">
+      <div class="tags">
+        <span class="pill">任务编排</span>
+        <span class="pill">持久工作流</span>
+        <span class="pill">后端</span>
+      </div>
+      <div class="identity-row">
+        <div class="avatar">🪓</div>
+        <div>
+          <h2 class="pname">Hatchet</h2>
+          <p class="pdesc">GitHub 上的开源项目。一个专门负责后台耗时任务、AI Agent 流程和持久工作流的编排引擎。它支持 Python、TypeScript、Go 和 Ruby，把队列、自动重试、限流并发控制、实时监控、告警和日志全套配齐，最大特色是直接用 Postgres 做持久层和可观测底座，让个人和小团队自托管轻松得多。</p>
+          <p class="prepo"><a href="https://github.com/hatchet-dev/hatchet" target="_blank" rel="noopener">hatchet-dev/hatchet</a></p>
+          <span class="license">开源协议 MIT</span>
+        </div>
+      </div>
+    </section>
+    <div class="metrics">
+      <div class="metric"><div class="label">★ STAR</div><div class="value">8,788</div></div>
+      <div class="metric"><div class="label">↗ 今日新增</div><div class="value">+35</div><div class="hint">日榜第 8 · 2027-01-01</div></div>
+      <div class="metric"><div class="label">&lt;/&gt; 语言</div><div class="value sm">Go</div></div>
+      <div class="metric"><div class="label">⑂ FORKS</div><div class="value">601</div></div>
+    </div>
+    <div class="body-grid">
+      <div class="panel soft">
+        <h3>它能做什么</h3>
+        <ul>
+          <li>把慢任务从接口里剥离：把文档转写、批量发邮件、长耗时 AI 调用扔进后台可靠执行，用户不用干等接口超时。</li>
+          <li>断点续跑与自动重试：某个外部 API 抖动报错时，按设定的退避策略自动重试失败步骤，不用整条流程从头再来。</li>
+          <li>多语言原生 SDK：同一个引擎，后端用 Python、前端服务用 TypeScript、底层服务用 Go 都能直接接入，并自带可视化监控台看日志与耗时。</li>
+          <li>一条命令本地起服务：装好 Hatchet CLI 后运行 <code>hatchet server start</code>，几分钟就能在 Docker 里拉起完整的本地队列和看板。</li>
+        </ul>
+      </div>
+      <div class="right-stack">
+        <div class="panel dark">
+          <h3>最突出的点</h3>
+          <div class="hl-title">直接复用 Postgres 做持久化和监控，省掉一整套重型中间件</div>
+          <p>过去想做可靠的后台任务编排，常常要在 Postgres 之外再搭 Redis、RabbitMQ、Celery 甚至 Temporal 集群，独立开发者光运维就头大。Hatchet 用 Go 写核心引擎，直接把 Postgres 当作任务状态与监控日志的持久层，既保证了高并发和故障不丢单，又让中小项目的技术栈保持极简。</p>
+        </div>
+        <div class="panel">
+          <h3>适合谁用</h3>
+          <p>后端已经在用 Postgres、同时开始出现耗时 AI 任务、定时同步、Webhook 处理或异步队列需求的独立开发者与全栈工程师。</p>
+        </div>
+      </div>
+    </div>
+    <div class="cons-panel">
+      <h3>缺点与应对</h3>
+      <ol>
+        <li><strong>缺点1：本地开发依赖 Docker，且需要理解 Worker（执行节点）与任务触发的概念。</strong>
+          <span class="fix">应对：第一天先注册官方 Hatchet Cloud 免费档看清界面和流程，觉得顺手再在本地用 <code>hatchet server start</code> 自托管。</span></li>
+        <li><strong>缺点2：对极小规模应用可能显得偏重。</strong>如果每天只有十几个简单异步任务，直接用框架自带后台任务或简单定时脚本就够。
+          <span class="fix">应对：等到你真正遇到「任务中途挂了没人知道、需要按用户限流、AI 多步流程老超时」这几个痛点时再引入。</span></li>
+        <li><strong>缺点3：服务端版本迭代较快，客户端 SDK 需要和引擎版本保持兼容。</strong>
+          <span class="fix">应对：自托管时把 Docker 镜像和 Python/TS SDK 锁定到同一稳定版本，升级前先看 Release Notes。</span></li>
+      </ol>
+    </div>
+    <div class="extend">
+      <!--SLOT:scenes-->
+      <details open>
+        <summary>技术含金量</summary>
+        <div class="inner">
+          <p>AI 应用落地后，传统 HTTP 请求-响应模型经常被长达几分钟的 LLM 推理和工具调用撑爆。Hatchet 走的是「Durable Execution（持久化执行）」路线：每一步执行状态都落盘进 Postgres，进程重启或网络闪断也能无缝接上，同时提供公平队列和并发上限控制，避免单个大任务把整个后端堵死。</p>
+          <p>引擎用 Go 编写，性能开销小，最新 Release 为 v0.123.4（2026-12-07 发布），2026-12-31 仍有代码提交，当前未解决 issue 28 个、待处理 PR 34 个，整体非常克制稳健。</p>
+        </div>
+      </details>
+      <details open>
+        <summary>技术关联</summary>
+        <div class="inner">
+          <p><strong>① 热门技术取舍：</strong>给个人电脑做可视化小工作流串联，用第五期的 nod 或 n8n 更顺手；想在自家生产后端代码里用 Python/TypeScript 写出可追踪、可重试、扛并发的后台任务与 AI Agent 流水线，Hatchet 是比 Celery + Redis 更现代的选择。</p>
+          <!--SLOT:mine-->
+        </div>
+      </details>
+      <details>
+        <summary>上榜原因 · 许可证与维护风险</summary>
+        <div class="inner">
+          <p><strong>上榜依据：</strong>GitHub Trending 日榜第 8（今日 +35，2027-01-01 抓取），总星数 8,788。随着独立开发者把越来越多 AI 异步任务搬进后端，「只需 Postgres 就能自托管的可靠任务引擎」口碑持续走高。</p>
+          <div class="risk"><strong>风险：</strong>核心仓库 MIT 协议，个人和商用均可放心自托管；官方同步运营 Hatchet Cloud 商业托管版，自托管时留意区分开源功能与云端专属功能。</div>
+        </div>
+      </details>
+    </div>
+<!--KIT-->
+  </article>

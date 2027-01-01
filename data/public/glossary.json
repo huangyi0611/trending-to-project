@@ -4973,6 +4973,546 @@
       "like": "中文独立开发者常逛的技术茶馆。",
       "why": "里面有很多真实的软件避坑贴和产品反馈。",
       "src": "v2ex.com。"
+    },
+    "DeerFlow": {
+      "what": "GitHub 开源项目，主要用于搭建带沙盒、记忆、子 Agent 和扩展 skill 的长程 SuperAgent 运行框架。",
+      "like": "像给 AI 配齐办公室、笔记本和助手团队的总控台。",
+      "why": "几十分钟的复杂调研和写报告靠单轮对话扛不住，需要拆步和沙盒兜底。",
+      "src": "字节跳动开源，MIT。"
+    },
+    "Hatchet": {
+      "what": "GitHub 开源项目，主要用于编排后端异步耗时任务、AI Agent 流程和持久工作流，直接用 Postgres 做持久层。",
+      "like": "像带自动重试、排队和实时大屏的后台任务调度室。",
+      "why": "耗时 AI 调用和定时任务放进同步接口会超时，需要可靠队列托底。",
+      "src": "Hatchet 团队开源，Go 编写，MIT。"
+    },
+    "MengTo/Skills": {
+      "what": "GitHub 开源项目，主要用于提供网页设计、微交互动效和 3D 场景的 Agent skill，每个 skill 带可双击预览的 HTML 演示。",
+      "like": "像一本附带成品样板间的 AI 设计配方书。",
+      "why": "有明确约束和样板对照，AI 做出来的页面才不千篇一律。",
+      "src": "DesignCode 创始人 Meng To 开源，MIT。"
+    },
+    "claude-code-best-practice": {
+      "what": "GitHub 开源项目，主要用于整理 Claude Code 从随手聊天到工程化协作的最佳实践手册与配置模板。",
+      "like": "像一本帮团队管好编程 AI 的实战操作手册。",
+      "why": "把规则拆进目录和钩子里，AI 才不会换个对话就忘事。",
+      "src": "作者 shanraisshan 维护，MIT。"
+    },
+    "LangBot": {
+      "what": "GitHub 开源项目，主要用于把 AI Agent、工作流和知识库接进企业微信、飞书、钉钉、QQ、Discord、Slack 等聊天软件。",
+      "like": "像把你的 AI 助手装进各个群聊的万能转接头。",
+      "why": "用户每天都开着聊天软件，在群里 @ 就能用比单独开网页更容易触达。",
+      "src": "LangBot 团队开源，Apache-2.0。"
+    },
+    "OFD": {
+      "what": "中国国家标准的版式文档格式，常见于电子发票、电子公文和政务档案。",
+      "like": "国内版的 PDF。",
+      "why": "处理中文发票和公文时经常遇到这种格式。",
+      "src": "中国电子技术标准化研究院制定。"
+    },
+    "LaTeX": {
+      "what": "学术界常用的代码排版系统，特别擅长排数学公式和论文。",
+      "like": "用代码写出来的专业出版排版机。",
+      "why": "科研论文和复杂公式几乎都用它表示。",
+      "src": "Leslie Lamport 1984 年发布。"
+    },
+    "ONNX Runtime": {
+      "what": "微软开源的跨平台 AI 模型推理引擎，让训练好的模型在 CPU 和各种显卡上都能快跑。",
+      "like": "让不同牌子零件都能顺利运转的通用发动机。",
+      "why": "不用折腾复杂深度学习框架也能在普通电脑上跑本地模型。",
+      "src": "Microsoft 开源，MIT。"
+    },
+    "llama.cpp": {
+      "what": "用 C/C++ 写的本地大模型推理引擎，主打轻量化和普通电脑 CPU / 苹果芯片加速。",
+      "like": "让大模型能在个人笔记本上跑起来的轻量引擎。",
+      "why": "不用买昂贵服务器显卡也能在本地离线跑模型。",
+      "src": "Georgi Gerganov 开源，MIT。"
+    },
+    "OmniDocBench": {
+      "what": "用来给文档解析工具打分的公开评测基准，覆盖双栏、表格、公式、扫描图等多种真实文档。",
+      "like": "文档解析工具的统一高考卷。",
+      "why": "有统一考卷，才能客观看出谁的表格和公式还原更准。",
+      "src": "OpenDataLab 发布。"
+    },
+    "vLLM": {
+      "what": "面向 NVIDIA 等显卡的高吞吐大模型推理加速引擎。",
+      "like": "给大模型服务器装上的高速并发车道。",
+      "why": "批量处理成千上万页文档时能大幅提速。",
+      "src": "UC Berkeley 团队开源，Apache-2.0。"
+    },
+    "LMDeploy": {
+      "what": "面向大模型压缩、部署和高速推理的开源工具包，支持 Windows 和 Linux 显卡加速。",
+      "like": "给本地显卡部署大模型准备的提速工具箱。",
+      "why": "高吞吐批量推理时能更充分压榨显卡算力。",
+      "src": "InternLM 团队开源，Apache-2.0。"
+    },
+    "CUDA": {
+      "what": "NVIDIA 推出的显卡并行计算平台，很多 AI 框架靠它调用 N 卡加速。",
+      "like": "跟 NVIDIA 显卡直接对话的专用驱动接口。",
+      "why": "用 N 卡跑高吞吐 AI 推理时经常需要匹配版本。",
+      "src": "NVIDIA 推出。"
+    },
+    "DocVortex": {
+      "what": "开源文档原生解析工具，用于解析 PDF 和 Office 文件并导出为 Markdown、HTML 等格式。",
+      "like": "专门拆解办公文档内部结构的拆件工。",
+      "why": "MinerU 在原生文本型文档解析上复用了它的能力。",
+      "src": "GitHub 开源项目 myhloli/docvortex。"
+    },
+    "PaddleOCR": {
+      "what": "百度飞桨开源的文字识别（OCR）工具库，支持中英文版面分析、文字检测和识别。",
+      "like": "认字又快又准的开源识图眼睛。",
+      "why": "遇到扫描图片 PDF 时，必须靠 OCR 把图片里的字认出来。",
+      "src": "百度 PaddlePaddle 开源，Apache-2.0。"
+    },
+    "HuggingFace": {
+      "what": "全球最大的开源 AI 模型、数据集和在线 Demo 托管平台。",
+      "like": "AI 模型界的 GitHub。",
+      "why": "很多新模型和工具都会在上面放免安装的在线试玩页面。",
+      "src": "Hugging Face 公司运营。"
+    },
+    "ModelScope": {
+      "what": "阿里达摩院推出的开源 AI 模型社区（魔搭），国内访问下载速度快。",
+      "like": "国内直连顺畅的 AI 模型商店与试玩场。",
+      "why": "国内下载模型权重和在线体验 Demo 通常比海外站点更稳。",
+      "src": "阿里达摩院推出。"
+    },
+    "Apple Silicon": {
+      "what": "苹果自研的 M 系列芯片（M1/M2/M3/M4 等），统一内存架构很适合跑中小尺寸本地 AI 模型。",
+      "like": "苹果电脑自带的节能又强悍的芯片全家桶。",
+      "why": "很多本地 AI 工具针对它做了专门加速。",
+      "src": "Apple 2020 年起推出。"
+    },
+    "mineru-kit": {
+      "what": "MinerU 4.x 提供的命令行工具，用来解析文档和启动浏览器复核界面。",
+      "like": "指挥 MinerU 干活的遥控器命令。",
+      "why": "一行命令就能把 PDF 转成 Markdown 或打开网页核对。",
+      "src": "opendatalab/MinerU。"
+    },
+    "mineru-kit webui": {
+      "what": "启动 MinerU 自带浏览器复核界面的命令，可以左右对照原页检查解析结果。",
+      "like": "给文档解析配的校对预览窗口。",
+      "why": "遇到重要文档时，肉眼对照原页抽检最放心。",
+      "src": "opendatalab/MinerU。"
+    },
+    "mineru[full]": {
+      "what": "MinerU 的完整扩展安装包，包含 vLLM 或 LMDeploy 等高吞吐显卡加速组件。",
+      "like": "带重型涡轮增压的高配安装包。",
+      "why": "只有大批量高并发处理文档时才需要装它。",
+      "src": "opendatalab/MinerU。"
+    },
+    "mineru>=4.0,<5": {
+      "what": "Python 包版本约束写法，表示只安装 4.x 系列、不跨到 5.0 大版本。",
+      "like": "买配件时注明只要第 4 代型号。",
+      "why": "防止大版本升级后命令参数突变导致脚本报错。",
+      "src": "Python PEP 440 版本规范。"
+    },
+    ">=3.11,<3.15": {
+      "what": "Python 版本要求：需要 3.11、3.12、3.13 或 3.14，不能太旧也不能太新。",
+      "like": "软件包装盒上写的系统兼容范围。",
+      "why": "版本对不上时底层依赖包经常装不上去。",
+      "src": "Python 版本要求。"
+    },
+    "SuperAgent": {
+      "what": "能自主拆解多步骤、调用沙盒、读写文件并调度子 Agent 完成长程任务的综合智能体。",
+      "like": "能自己带小团队把大项目从头做到尾的项目经理。",
+      "why": "复杂任务靠单轮问答搞不定，需要持续规划和执行。",
+      "src": "AI Agent 领域常用称呼。"
+    },
+    "LangGraph": {
+      "what": "用有向图和状态机来编排多步 AI Agent 流程的开源框架。",
+      "like": "给 AI 工作流画好的带分支和循环的轨道图。",
+      "why": "让长程 Agent 的每一步状态可控、可暂停、可回溯。",
+      "src": "LangChain 团队开源，MIT。"
+    },
+    "LangChain": {
+      "what": "把大模型、提示词、工具调用和外部数据源串起来的流行开源开发框架。",
+      "like": "连接 AI 模型与各种工具的通用转接积木。",
+      "why": "省去重复写模型调用和工具拼接胶水代码。",
+      "src": "LangChain 团队开源，MIT。"
+    },
+    "Corepack": {
+      "what": "Node.js 内置的包管理器版本协调工具，能按项目要求自动切到指定版本的 pnpm 或 yarn。",
+      "like": "自动帮你换对号螺丝刀的工具管家。",
+      "why": "避免本机全局 pnpm 版本和项目要求打架。",
+      "src": "Node.js 官方内置。"
+    },
+    "nginx": {
+      "what": "高性能的开源网页服务器和反向代理软件，常用来转发前后端请求。",
+      "like": "站在网站大门口负责分流接待的前台总机。",
+      "why": "前后端同域名转发、静态文件托管几乎都会用到它。",
+      "src": "Igor Sysoev 2004 年开源。"
+    },
+    "config.yaml": {
+      "what": "YAML 格式的项目配置文件，用来存放模型、插件和运行参数。",
+      "like": "软件启动前先翻看的参数登记表。",
+      "why": "改配置不用动源代码，方便按环境切换。",
+      "src": "通用配置约定。"
+    },
+    "make setup": {
+      "what": "通过 Makefile 运行的初始化命令，在 DeerFlow 里会启动交互向导生成配置。",
+      "like": "把一串复杂初始化步骤打包成的一键开机按钮。",
+      "why": "少敲十来条命令，降低首次配置出错率。",
+      "src": "GNU Make / bytedance/deer-flow。"
+    },
+    "make doctor": {
+      "what": "项目自带的环境体检命令，用来检查依赖、版本和密钥占位符有没有漏配。",
+      "like": "开车上路前的仪表盘一键自检。",
+      "why": "提前把缺依赖、忘填凭据的问题暴露出来。",
+      "src": "bytedance/deer-flow。"
+    },
+    "make docker-init": {
+      "what": "拉取并初始化 Docker 沙盒镜像的快捷命令。",
+      "like": "先给隔离实验室备齐设备和耗材。",
+      "why": "首次启动容器模式前需要先把沙盒镜像准备好。",
+      "src": "bytedance/deer-flow。"
+    },
+    "make docker-start": {
+      "what": "用 Docker 一键启动项目全套后台服务的命令。",
+      "like": "按下总电闸，把整套服务一次拉起来。",
+      "why": "不用在本机手动逐个启动前端、后端和网关。",
+      "src": "bytedance/deer-flow。"
+    },
+    "make check": {
+      "what": "检查本机是否装齐指定版本运行依赖的快捷命令。",
+      "like": "开工前对照清单清点工具箱。",
+      "why": "避免装到一半才发现少了某个软件。",
+      "src": "bytedance/deer-flow。"
+    },
+    "make install": {
+      "what": "安装项目前后端所需依赖包的快捷命令。",
+      "like": "一键把缺的零件全部配齐。",
+      "why": "把 Python 和前端多套安装命令合成一步。",
+      "src": "bytedance/deer-flow。"
+    },
+    "make dev": {
+      "what": "启动本地开发调试模式的快捷命令。",
+      "like": "打开边改边看的本地工作台。",
+      "why": "方便本地改代码实时看效果。",
+      "src": "bytedance/deer-flow。"
+    },
+    "SAST": {
+      "what": "Static Application Security Testing，静态应用安全测试：不运行程序，直接扫源代码找漏洞。",
+      "like": "施工前先盯着设计图纸查隐患。",
+      "why": "能尽早发现明显安全漏洞，但单独用容易产生不少误报。",
+      "src": "软件安全工程标准术语。"
+    },
+    "SSRF": {
+      "what": "Server-Side Request Forgery，服务端请求伪造：诱骗服务器替攻击者去访问内网或受保护地址。",
+      "like": "骗公司前台帮你把快递寄进机密档案室。",
+      "why": "后端若直接拿用户传入的网址去发请求，极易中招。",
+      "src": "OWASP 常见 Web 漏洞分类。"
+    },
+    "SARIF": {
+      "what": "Static Analysis Results Interchange Format，静态分析结果通用 JSON 格式。",
+      "like": "各家体检中心通用的标准化体检报告单。",
+      "why": "GitHub Security 和各种 CI 平台都能直接读取展示。",
+      "src": "OASIS 国际标准。"
+    },
+    "PoC": {
+      "what": "Proof of Concept，概念验证：在安全测试里指能实际证明漏洞可触发的最小复现步骤或脚本。",
+      "like": "用实际操作证明这把锁真的能被撬开的现场演示。",
+      "why": "有 PoC 就能区分真漏洞和假警报。",
+      "src": "软件与安全工程通用术语。"
+    },
+    "IDOR": {
+      "what": "Insecure Direct Object Reference，不安全的直接对象引用：改一下请求里的 ID 就能看到或改动别人的数据。",
+      "like": "酒店房卡只认房间号不认人，改个数字就能推开别人房门。",
+      "why": "协作类 App 和后端接口最常见也最致命的越权漏洞之一。",
+      "src": "OWASP 常见 Web 漏洞分类。"
+    },
+    "CI/CD": {
+      "what": "持续集成与持续交付，指代码提交后自动跑测试、扫安全和准备发布的流水线。",
+      "like": "代码进仓库后自动运转的质检与打包传送带。",
+      "why": "减少人工漏跑测试和手滑上线的风险。",
+      "src": "现代软件工程通用实践。"
+    },
+    "AWS Bedrock": {
+      "what": "亚马逊云（AWS）提供的托管大模型 API 平台，可统一调用 Claude、Llama 等多家模型。",
+      "like": "亚马逊云上的企业级大模型统一供电口。",
+      "why": "企业或合规团队常用它统一管账单和权限。",
+      "src": "Amazon Web Services。"
+    },
+    "docs/ai-providers.md": {
+      "what": "Shannon 仓库里说明各家大模型配置与安全测试白名单流程的文档路径。",
+      "like": "接通不同模型商的接线说明书。",
+      "why": "做渗透测试前不看这份文档，很容易被模型商半路拦截。",
+      "src": "KeygraphHQ/shannon。"
+    },
+    "Hatchet Cloud": {
+      "what": "Hatchet 官方提供的云端托管版本，不用自己装服务器就能直接使用。",
+      "like": "拎包入住的官方云端样板房。",
+      "why": "想快速体验界面和功能时最省事。",
+      "src": "Hatchet 官方服务。"
+    },
+    "Celery": {
+      "what": "Python 生态里历史悠久的老牌分布式异步任务队列，常搭配 Redis 或 RabbitMQ 使用。",
+      "like": "Python 后端圈用了十几年的传统任务调度老将。",
+      "why": "对比它就能理解 Hatchet 省掉额外中间件的价值。",
+      "src": "开源社区维护，BSD 协议。"
+    },
+    "RabbitMQ": {
+      "what": "常用的开源消息队列中间件，负责在系统组件间可靠传递异步消息。",
+      "like": "后端系统之间专门收发包裹的邮局分拣中心。",
+      "why": "功能强，但独立开发者自己多维护一套会增加运维负担。",
+      "src": "Broadcom / 开源社区维护。"
+    },
+    "Temporal": {
+      "what": "大厂常用的工业级持久工作流引擎，可靠性极高但架构与运维偏重。",
+      "like": "大型物流集团用的全自动立体分拣枢纽。",
+      "why": "个人项目往往杀鸡用牛刀，Hatchet 是更轻量的替代品。",
+      "src": "Temporal Technologies 开源，MIT。"
+    },
+    "Worker": {
+      "what": "在后台持续监听队列并真正动手执行任务的进程或容器节点。",
+      "like": "在后厨盯着订单打印机、来单就炒菜的厨师。",
+      "why": "把重活交给 Worker，前台接口就能秒回用户。",
+      "src": "后端异步架构通用术语。"
+    },
+    "Durable Execution": {
+      "what": "持久化执行：把多步任务的每一步状态都存进数据库，程序崩溃或重启后能接着上次断掉的地方继续跑。",
+      "like": "打游戏每过一小关自动存档，断电也不用从头打。",
+      "why": "跑长达几分钟的 AI 工作流时，断在最后一步重来太亏。",
+      "src": "分布式系统工程概念。"
+    },
+    "hatchet server start": {
+      "what": "使用 Hatchet CLI 在本机一键拉起开发版服务与监控面板的命令。",
+      "like": "启动本地任务调度室的开机键。",
+      "why": "几分钟就能在自己电脑上体验完整队列和日志界面。",
+      "src": "hatchet-dev/hatchet。"
+    },
+    "hatchet --version": {
+      "what": "查看本机已安装的 Hatchet CLI 版本号的命令。",
+      "like": "确认新装的工具是否真能正常喊应。",
+      "why": "装完命令行工具后习惯先跑一次验证路径生效。",
+      "src": "hatchet-dev/hatchet。"
+    },
+    "DesignCode": {
+      "what": "由设计师 Meng To 创办的知名设计与苹果生态开发教学平台。",
+      "like": "偏向视觉与交互审美的独立开发学院。",
+      "why": "MengTo/Skills 里的设计约束正是从它的实战作品里提炼的。",
+      "src": "designcode.io。"
+    },
+    "agent-skills/": {
+      "what": "MengTo/Skills 仓库里按分类存放各个设计 skill 的主目录。",
+      "like": "按菜系分好格子的设计配方书架。",
+      "why": "找具体某个动效或落地页 skill 时直接去这个目录挑。",
+      "src": "MengTo/Skills。"
+    },
+    "demo/index.html": {
+      "what": "每个设计 skill 自带的单文件 HTML 演示页，双击浏览器即可直接预览动效。",
+      "like": "附在菜谱旁边的成品实拍试吃样。",
+      "why": "不用配任何环境就能先看效果值不值得用。",
+      "src": "MengTo/Skills。"
+    },
+    "demo/PROMPT.md": {
+      "what": "每个设计 skill 配套的提示词文件，包含极简、复刻和二创三种写法。",
+      "like": "照着抄就能出效果的示范点单话术。",
+      "why": "直接改里面的产品名和卖点就能让 AI 复刻。",
+      "src": "MengTo/Skills。"
+    },
+    "ARTICLE.md": {
+      "what": "存放长篇设计原理和背景拆解的说明文件，与操作指令拆开存放。",
+      "like": "给人类慢慢看的幕后创作手记。",
+      "why": "不塞进 SKILL.md，能避免浪费 AI 的上下文窗口。",
+      "src": "MengTo/Skills 仓库规范。"
+    },
+    "REFERENCES.md": {
+      "what": "只放官方文档和延伸阅读链接的参考清单文件。",
+      "like": "书末的参考书目页。",
+      "why": "把参考资料和执行步骤分开，AI 读起来更干脆。",
+      "src": "MengTo/Skills 仓库规范。"
+    },
+    "Vibe Coding": {
+      "what": "泛指凭感觉跟 AI 对话让它一路生成代码、不太管架构约束与测试的随性写法。",
+      "like": "不画图纸直接跟装修师傅边聊边敲墙。",
+      "why": "做 10 分钟原型很爽，但项目变大后容易改一处崩三处。",
+      "src": "Andrej Karpathy 2025 年提出并流行。"
+    },
+    "Agentic Engineering": {
+      "what": "用工程化规范（文档、技能包、子代理、钩子和自动化测试）系统指挥编程 AI 开发软件的方法。",
+      "like": "先定图纸、流程和验收标准，再让 AI 团队施工。",
+      "why": "项目要长期迭代上线，靠工程纪律才能稳住代码质量。",
+      "src": "AI 编程工程领域通用说法。"
+    },
+    "Subagents": {
+      "what": "由主 Agent 按需派出去干专项小活的独立子代理，各自拥有干净上下文，干完只交回结果摘要。",
+      "like": "主厨把切菜和熬汤分给专职帮厨，案板各自干净。",
+      "why": "避免查资料、跑日志把主对话上下文塞满变笨。",
+      "src": "Claude Code 等 Agent 工具核心机制。"
+    },
+    "Commands": {
+      "what": "存放在项目里、用斜杠命令一键触发的常用 AI 指令模板。",
+      "like": "把每天要重复说的一长段话做成手机快捷指令。",
+      "why": "省去每次手动粘贴长提示词。",
+      "src": "Claude Code 规范。"
+    },
+    "CLAUDE.md": {
+      "what": "放在项目根目录给 Claude Code 每次开工前必读的项目说明书（技术栈、红线、测试命令）。",
+      "like": "贴在工位墙上的新员工入职必读守则。",
+      "why": "写清楚铁律后，不用每次开新对话重复交代。",
+      "src": "Anthropic Claude Code 约定。"
+    },
+    ".claude/agents/": {
+      "what": "存放项目专属 Subagent 定义文件的约定目录。",
+      "like": "专门挂各位专职帮厨岗位说明书的文件夹。",
+      "why": "让团队和 AI 都能按固定位置找到子代理配置。",
+      "src": "Claude Code 目录规范。"
+    },
+    ".claude/commands/": {
+      "what": "存放项目自定义斜杠命令模板的约定目录。",
+      "like": "放团队常用快捷指令卡的抽屉。",
+      "why": "把提 PR、做发布检查等重复动作固化成命令。",
+      "src": "Claude Code 目录规范。"
+    },
+    ".claude/skills/": {
+      "what": "存放按需加载的专项技能包（含 SKILL.md）的约定目录。",
+      "like": "需要时才翻开的专业技能手册架。",
+      "why": "平时不占上下文，用到特定任务时才加载。",
+      "src": "Claude Code 目录规范。"
+    },
+    "best-practice/": {
+      "what": "claude-code-best-practice 仓库里存放概念讲解与经验总结文档的目录。",
+      "like": "教材里的原理讲解章。",
+      "why": "先看懂为什么这样设计，再决定要不要抄进项目。",
+      "src": "shanraisshan/claude-code-best-practice。"
+    },
+    "implementation/": {
+      "what": "claude-code-best-practice 仓库里存放可直接参考落地的真实配置范本目录。",
+      "like": "教材后面的标准作业模板。",
+      "why": "对照着改两行就能用到自己仓库里。",
+      "src": "shanraisshan/claude-code-best-practice。"
+    },
+    "orchestration-workflow/": {
+      "what": "演示如何把需求、编码、测试、审查串成多步编排流程的范本目录。",
+      "like": "整条施工流水线的总装配图。",
+      "why": "适合想把多个 Agent 串联配合的开发者参考。",
+      "src": "shanraisshan/claude-code-best-practice。"
+    },
+    "lbctl": {
+      "what": "LangBot 官方命令行管理工具，用来安装、启动、停止和升级自托管机器人实例。",
+      "like": "管理 LangBot 服务开关的遥控器。",
+      "why": "把环境配置和启停封装成简单命令，省去手动折腾。",
+      "src": "langbot-app/langbot-cli。"
+    },
+    "Dify": {
+      "what": "流行的开源大模型应用与工作流可视化编排平台。",
+      "like": "用连线搭 AI 应用和知识库的积木工作台。",
+      "why": "LangBot 可以直接接上你在 Dify 里搭好的工作流。",
+      "src": "LangGenius 开源。"
+    },
+    "LangBot Cloud": {
+      "what": "LangBot 官方提供的云端托管版，免费档自带内置模型，免买服务器即可跑机器人。",
+      "like": "免装修直接开门营业的云端机器人托管柜台。",
+      "why": "非程序员或想快速验证想法的人几分钟就能跑通。",
+      "src": "cloud.langbot.app。"
+    },
+    "UEFI": {
+      "what": "现代电脑开机时最底层初始化硬件的固件界面（新一代 BIOS）。",
+      "like": "电脑通电后最早醒来清点硬件的底层管家。",
+      "why": "通常只和装系统、折腾底层硬件有关，日常应用开发碰不到。",
+      "src": "UEFI 论坛标准。"
+    },
+    "DOCX": {
+      "what": "微软 Word 的现代文档文件格式（.docx）。",
+      "like": "带排版样式的通用办公文稿文件。",
+      "why": "方便直接发给非程序员阅读、批注和打印。",
+      "src": "Microsoft / ECMA-376 标准。"
+    },
+    "localhost": {
+      "what": "指代「你当前这台电脑自己」的本地网络地址（通常是 127.0.0.1），外网访问不到。",
+      "like": "只有自家屋里能拨通的内线分机号。",
+      "why": "本地开发和安全测试都在这里跑，不干扰线上正式用户。",
+      "src": "互联网基础网络规范。"
+    },
+    "Ruby": {
+      "what": "语法优雅、注重开发体验的编程语言，曾凭 Ruby on Rails 风靡 Web 开发圈。",
+      "like": "写起来像英语句子一样顺滑的编程语言。",
+      "why": "Hatchet 除了 Python/TS/Go 外也提供 Ruby SDK。",
+      "src": "松本行弘 1995 年发布。"
+    },
+    "Discord": {
+      "what": "海外开发者、AI 工具和独立产品最常用的社群聊天软件。",
+      "like": "带分频道、语音房和丰富机器人生态的海外社群大本营。",
+      "why": "做面向海外用户的独立产品时，建 Discord 群几乎是标配。",
+      "src": "Discord Inc.。"
+    },
+    "LINE": {
+      "what": "日本、中国台湾和泰国最主流的即时通讯软件。",
+      "like": "日台泰地区的国民级聊天软件。",
+      "why": "产品面向东亚和东南亚市场时常用它做机器人触达。",
+      "src": "LY Corporation。"
+    },
+    "OpenAI": {
+      "what": "推出 ChatGPT 和 GPT 系列大模型的知名人工智能公司。",
+      "like": "大模型时代最常被接入的头部模型厂商之一。",
+      "why": "多数开源 Agent 工具默认都兼容它的 API 格式。",
+      "src": "OpenAI。"
+    },
+    "flash": {
+      "what": "MinerU 4.x 的极速解析档位，速度最快、资源占用最低，适合版面简单的文本型文档。",
+      "like": "相机的快速抓拍模式。",
+      "why": "简单文档不用开最重模型，省时间省电量。",
+      "src": "opendatalab/MinerU。"
+    },
+    "basic": {
+      "what": "MinerU 4.x 的轻量基础档位，4.5 版完整小模型约 400 MB，兼顾速度与表格识别。",
+      "like": "日常够用的轻便标准模式。",
+      "why": "普通笔记本离线跑起来最轻松。",
+      "src": "opendatalab/MinerU。"
+    },
+    "standard": {
+      "what": "MinerU 4.x 的标准高精度档位，在复杂多栏、公式和表格基准上综合表现很强。",
+      "like": "精修出片的主力模式。",
+      "why": "解析论文、扫描书和复杂研报时最推荐先用这一档。",
+      "src": "opendatalab/MinerU。"
+    },
+    "advanced": {
+      "what": "MinerU 4.x 的最高精度解析档位，针对极复杂版面与疑难扫描件。",
+      "like": "遇到难啃骨头时请出的顶配模式。",
+      "why": "普通档位偶尔认错极复杂版式时可以切这一档。",
+      "src": "opendatalab/MinerU。"
+    },
+    "uv pip install -U \"mineru>=4.0,<5\"": {
+      "what": "用 uv 在虚拟环境里安装或升级 MinerU 4.x 稳定版的命令。",
+      "like": "用高速快递给隔离文件夹装上第 4 代文档解析工具。",
+      "why": "锁定 4.x 版本，避免跨大版本命令不兼容。",
+      "src": "opendatalab/MinerU README。"
+    },
+    "mineru-kit parse document.pdf -o document.md --tier standard": {
+      "what": "MinerU 4.x 的基础解析命令：按 standard 档把 document.pdf 转成 document.md。",
+      "like": "把 PDF 放进扫描仪并指定「标准高清档」导出成文稿。",
+      "why": "一行命令即可完成 PDF 到 Markdown 的转换。",
+      "src": "opendatalab/MinerU README。"
+    },
+    "npx @keygraph/shannon@latest setup": {
+      "what": "用 npx 启动 Shannon 交互式配置向导的命令，用来设置大模型凭据。",
+      "like": "首次开机时的引导配置界面。",
+      "why": "免全局安装，直接配好本地测试所需凭据。",
+      "src": "KeygraphHQ/shannon README。"
+    },
+    "npx @keygraph/shannon@latest start -u <测试环境URL> -r <本地源码路径>": {
+      "what": "启动 Shannon 对指定本地/预发测试地址和只读源码目录跑一轮安全渗透验证的命令。",
+      "like": "告诉安全测试员「图纸在这、测试样板房在这，开始体检」。",
+      "why": "同时结合源码与运行态服务，只报真能复现的漏洞。",
+      "src": "KeygraphHQ/shannon README。"
+    },
+    "curl -fsSL https://install.hatchet.run/install.sh | bash": {
+      "what": "macOS / Linux / WSL 下一键下载并安装 Hatchet CLI 的官方脚本命令。",
+      "like": "一键自动安装命令行工具的快捷安装包。",
+      "why": "省去手动下载解压和配系统路径。",
+      "src": "hatchet-dev/hatchet README。"
+    },
+    "curl -fsSL https://langbot.app/install.sh | bash": {
+      "what": "macOS / Linux 下一键安装 LangBot 命令行工具 lbctl 并启动服务的官方脚本命令。",
+      "like": "一键部署自托管聊天机器人的自动安装脚本。",
+      "why": "会自动配好 Python 或 Docker 环境，不用自己逐项装。",
+      "src": "langbot-app/LangBot README。"
+    },
+    "irm https://langbot.app/install.ps1 | iex": {
+      "what": "Windows PowerShell 下一键下载并运行 LangBot 官方安装脚本的命令。",
+      "like": "Windows 版的自动一键安装指令。",
+      "why": "Windows 用户不用装 WSL 也能一键起 LangBot。",
+      "src": "langbot-app/LangBot README。"
     }
   },
   "aliases": {
@@ -5246,7 +5786,20 @@
     "limitations": "Monty",
     "openai-chatgpt": "Horizon",
     "config.json": "data/config.json",
-    "desktop_v2.0.22": "anarlog"
+    "desktop_v2.0.22": "anarlog",
+    "opendatalab/MinerU": "MinerU",
+    "bytedance/deer-flow": "DeerFlow",
+    "KeygraphHQ/shannon": "Shannon",
+    "hatchet-dev/hatchet": "Hatchet",
+    "shanraisshan/claude-code-best-practice": "claude-code-best-practice",
+    "langbot-app/LangBot": "LangBot",
+    "Subagent": "Subagents",
+    "mineru-kit parse --tier standard": "mineru-kit",
+    "mineru[webui]>=4.0,<5": "mineru-kit webui",
+    "PROMPT.md": "demo/PROMPT.md",
+    "docs/guide/security.md": "DeerFlow",
+    "docs/guide/skills-and-tools.md": "DeerFlow",
+    "mineru": "MinerU"
   },
   "nowrap": [
     "skills",

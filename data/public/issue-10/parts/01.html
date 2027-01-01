@@ -1,0 +1,84 @@
+  <article class="project featured" id="p01">
+    <div class="rank">#01</div>
+    <div class="rec-banner">★ 本期最推荐</div>
+    <section class="identity">
+      <div class="tags">
+        <span class="pill">文档解析</span>
+        <span class="pill">PDF 转 Markdown</span>
+        <span class="pill">实用 skills</span>
+      </div>
+      <div class="identity-row">
+        <div class="avatar">📄</div>
+        <div>
+          <h2 class="pname">MinerU</h2>
+          <p class="pdesc">GitHub 上的开源项目。一款把复杂 PDF、OFD（国内电子发票和公文常用版式）、扫描图片、Office、WPS、LaTeX 和 EPUB 文档精准转成 AI 可读 Markdown 和结构化 JSON 的解析引擎。哪怕是双栏论文、跨页复杂表格、歪斜手机拍图和数学公式，都能按阅读顺序还原，并保留原页码与区块溯源，方便 AI 边读长文档边核对出处。</p>
+          <p class="prepo"><a href="https://github.com/opendatalab/MinerU" target="_blank" rel="noopener">opendatalab/MinerU</a></p>
+          <span class="license">MinerU Open Source License（基于 Apache-2.0）</span>
+        </div>
+      </div>
+    </section>
+    <div class="metrics">
+      <div class="metric"><div class="label">★ STAR</div><div class="value">90,627</div></div>
+      <div class="metric"><div class="label">↗ 本周新增</div><div class="value">+4,706</div><div class="hint">日榜 +968 · 2027-01-01</div></div>
+      <div class="metric"><div class="label">&lt;/&gt; 语言</div><div class="value sm">Python</div></div>
+      <div class="metric"><div class="label">⑂ FORKS</div><div class="value">7,272</div></div>
+    </div>
+    <div class="body-grid">
+      <div class="panel soft">
+        <h3>它能做什么</h3>
+        <ul>
+          <li>高精度版面还原：自动去除页眉页脚和乱序栏位，把双栏 PDF、超长折页图、歪斜扫描件拉正并转成干净的 Markdown 或 JSON。</li>
+          <li>表格与公式强项：专门针对合并单元格、无框线表格和科学公式做结构识别，导出后直接可用于知识库检索或交给大模型精读。</li>
+          <li>四档速度与质量切换：4.x 版本提供 <code>flash</code>、<code>basic</code>、<code>standard</code>、<code>advanced</code> 四档，普通轻文档求快、复杂扫描件求准，按需挑选。</li>
+          <li>原生支持 Agent Skill：仓库根目录自带 <code>mineru</code> Skill，装好后可以直接让编程 AI 分段读取几百页长文档，并要求每条结论标出原文页码。</li>
+        </ul>
+      </div>
+      <div class="right-stack">
+        <div class="panel dark">
+          <h3>最突出的点</h3>
+          <div class="hl-title">400 MB 小模型包就能本机离线跑出高分表格与公式解析</div>
+          <p>4.5 版本把 <code>basic</code> 档完整小模型压缩到约 400 MB，在 OmniDocBench 1.6 基准上拿到 93.07 分，<code>standard</code> 档达 95.71 分。更实用的是默认基础包内置 ONNX Runtime 和 llama.cpp，个人笔记本靠 CPU、核显或 Apple Silicon 都能离线跑，还自带 <code>mineru-kit webui</code> 浏览器复核界面，边看原页边查解析结果。</p>
+        </div>
+        <div class="panel">
+          <h3>适合谁用</h3>
+          <p>需要把大量 PDF 电子书、行业研报、论文、合同和扫描件喂给 AI 做知识库的独立开发者、研究员和重度阅读者。</p>
+        </div>
+      </div>
+    </div>
+    <div class="cons-panel">
+      <h3>缺点与应对</h3>
+      <ol>
+        <li><strong>缺点1：首次本地运行需要下载几百 MB 起步的模型权重，对硬盘和网络有一定要求。</strong>
+          <span class="fix">应对：先去 HuggingFace 或 ModelScope 的在线 Demo 传两份代表性 PDF 试水，确认满足需求后再在独立虚拟环境里装本地版。</span></li>
+        <li><strong>缺点2：极高吞吐的批量解析需要额外装 vLLM 或 LMDeploy 与 CUDA 环境。</strong>
+          <span class="fix">应对：个人和中小规模日常处理直接用默认基础包（含 ONNX Runtime），只有每天要批处理几千页时再考虑 <code>mineru[full]</code>。</span></li>
+        <li><strong>缺点3：许可证在 Apache-2.0 基础上附加了超大规模商用门槛条款。</strong>月活超过 1 亿或月收入超过 2000 万美元需另购授权。
+          <span class="fix">应对：独立开发者和中小团队远低于门槛，可正常免费商用；若未来给大型企业做私有化交付，提前把 LICENSE.md 给法务过目。</span></li>
+      </ol>
+    </div>
+    <div class="extend">
+      <!--SLOT:scenes-->
+      <details open>
+        <summary>技术含金量</summary>
+        <div class="inner">
+          <p>很多轻量转换工具只抽 PDF 里的纯文本流，遇到双栏、公式或扫描图就会把文字拼成乱码。MinerU 把 DocVortex 原生文档解析、PaddleOCR（开源文字识别框架）、表格线结构识别和视觉语言模型串成一条分档流水线，在速度和精度之间给出了清晰的工程分级。</p>
+          <p>项目由上海人工智能实验室 OpenDataLab 团队维护，迭代节奏极快：最新版本 mineru-4.5.8-released（2026-12-30 发布），2027-01-01 当天仍有提交，当前未解决的 issue 12 个、待处理 PR 2 个，社区反馈清理得非常干净。</p>
+        </div>
+      </details>
+      <details open>
+        <summary>技术关联</summary>
+        <div class="inner">
+          <p><strong>① 热门技术取舍：</strong>日常随手把简单 Word、PPT 或纯文字 PDF 转成草稿，用第八期的 MarkItDown 最轻快（几乎零模型体积）；遇到扫描版图书、双栏论文、复杂表格和公式，或者需要让 AI 按页码溯源引用，用 MinerU 4.5 准确率高出一个量级。网页抓取继续交给第六期的 Firecrawl。</p>
+          <!--SLOT:mine-->
+        </div>
+      </details>
+      <details>
+        <summary>上榜原因 · 许可证与维护风险</summary>
+        <div class="inner">
+          <p><strong>上榜依据：</strong>GitHub Trending 日榜第 4（今日 +968）、周榜第 4（本周 +4,706，2027-01-01 抓取），总星数突破 90,627。4.5 版本发布后大幅缩小模型体积并原生支持 Agent Skill，直接戳中独立开发者搭建高质量文档知识库的刚需，选作本期最推荐。</p>
+          <div class="risk"><strong>风险：</strong>协议为基于 Apache-2.0 的 MinerU Open Source License，含 1 亿月活 / 2000 万美元月收入商用红线；4.x 与早期 2.x 命令参数变化较大，脚本集成时建议锁定 <code>mineru&gt;=4.0,&lt;5</code> 版本区间。</div>
+        </div>
+      </details>
+    </div>
+<!--KIT-->
+  </article>

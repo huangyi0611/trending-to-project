@@ -1,0 +1,83 @@
+  <article class="project" id="p06">
+    <div class="rank">#06</div>
+    <section class="identity">
+      <div class="tags">
+        <span class="pill">工程规范</span>
+        <span class="pill">Agent 工作流</span>
+        <span class="pill">实用 skills</span>
+      </div>
+      <div class="identity-row">
+        <div class="avatar">🧭</div>
+        <div>
+          <h2 class="pname">claude-code-best-practice</h2>
+          <p class="pdesc">GitHub 上的开源项目。一本被 7.7 万开发者收藏的「从 Vibe Coding（凭感觉聊代码）走向 Agentic Engineering（工程化指挥 AI）」实战手册与配置范本库。它把 Subagents（子代理）、Commands（快捷命令）、Skills（技能包）、Hooks（钩子）和 <code>CLAUDE.md</code> 的真实目录结构与最佳实践全部摊开讲透。</p>
+          <p class="prepo"><a href="https://github.com/shanraisshan/claude-code-best-practice" target="_blank" rel="noopener">shanraisshan/claude-code-best-practice</a></p>
+          <span class="license">开源协议 MIT</span>
+        </div>
+      </div>
+    </section>
+    <div class="metrics">
+      <div class="metric"><div class="label">★ STAR</div><div class="value">77,402</div></div>
+      <div class="metric"><div class="label">↗ 本月新增</div><div class="value">+8,042</div><div class="hint">月榜第 20 · 2027-01-01</div></div>
+      <div class="metric"><div class="label">&lt;/&gt; 语言</div><div class="value sm">HTML</div></div>
+      <div class="metric"><div class="label">⑂ FORKS</div><div class="value">7,428</div></div>
+    </div>
+    <div class="body-grid">
+      <div class="panel soft">
+        <h3>它能做什么</h3>
+        <ul>
+          <li>理清核心机制边界：用清晰对照表讲明白 <code>.claude/agents/</code>、<code>.claude/commands/</code>、<code>.claude/skills/</code> 和 Hooks 分别放什么，不再混为一谈。</li>
+          <li>提供可直接照抄的落地范本：每个概念都配对放了一份原理说明（<code>best-practice/</code>）和一份真实配置代码（<code>implementation/</code>）。</li>
+          <li>拆解完整编排流水线：仓库里的 <code>orchestration-workflow/</code> 演示了如何把需求分析、写代码、跑测试、代码审查串成可控步骤。</li>
+          <li>沉淀高频避坑技巧：汇总了官方团队和资深一线开发者的上下文管理、权限边界与提效习惯，随时当案头字典翻阅。</li>
+        </ul>
+      </div>
+      <div class="right-stack">
+        <div class="panel dark">
+          <h3>最突出的点</h3>
+          <div class="hl-title">把「怎么管好编程 AI」从玄学提示词变成可复用的目录规范</div>
+          <p>很多人用 AI 写代码越写越乱，根源在于把所有要求都堆在临时聊天框里，换个对话 AI 就忘。这个仓库的价值在于给出了一套清晰的项目级工程约定：什么该写进常驻 <code>CLAUDE.md</code>，什么该拆成按需加载的 Skill，什么该交给独立 Subagent 隔离上下文，什么该用 Hook 强制拦截风险操作，看完立刻能落地。</p>
+        </div>
+        <div class="panel">
+          <h3>适合谁用</h3>
+          <p>已经日常使用 Claude Code、Cursor 或 Codex 写项目，想让 AI 输出更稳定、少犯低级错误、少浪费上下文的独立开发者。</p>
+        </div>
+      </div>
+    </div>
+    <div class="cons-panel">
+      <h3>缺点与应对</h3>
+      <ol>
+        <li><strong>缺点1：内容非常全、篇幅很长，新手一口气全抄进项目反而会把上下文塞爆。</strong>
+          <span class="fix">应对：把它当工具书查阅，每次只挑当前最痛的 1–2 个点（比如先精简 <code>CLAUDE.md</code> 或加一个提交前检查 Hook）试一周。</span></li>
+        <li><strong>缺点2：以 Claude Code 目录规范为主，其他 AI 编程工具的配置路径略有差异。</strong>
+          <span class="fix">应对：方法论（分层上下文、子任务隔离、钩子校验）完全通用，换工具时只需把路径映射成对应工具的规则目录即可。</span></li>
+        <li><strong>缺点3：AI 编程工具版本更新极快，个别细枝末节的命令参数可能随新版微调。</strong>
+          <span class="fix">应对：仓库维护很勤（2026-12-31 刚更新），照抄具体命令前顺手核对一下本机客户端的 <code>--help</code> 输出。</span></li>
+      </ol>
+    </div>
+    <div class="extend">
+      <!--SLOT:scenes-->
+      <details open>
+        <summary>技术含金量</summary>
+        <div class="inner">
+          <p>这本手册本质上是在传递现代 Agentic Engineering 的共识：把「一次性对话」升级为「版本化的工程资产」。当你把项目约束、工作流和验收钩子都写进 Git 仓库里的结构化文件，AI 就能告别临场碰运气，像新入职的工程师一样按标准手册稳步干活。</p>
+          <p>仓库无单独 Release 标签，直接通过主分支高频滚动更新（2026-12-31 有新提交），总星数 77,402，近一个月新增 +8,042，当前未解决 issue 17 个、待处理 PR 76 个，MIT 许可。</p>
+        </div>
+      </details>
+      <details open>
+        <summary>技术关联</summary>
+        <div class="inner">
+          <p><strong>① 热门技术取舍：</strong>想要现成开箱即用的单个具体技能，去第二期 anthropics/skills、第三期 mattpocock/skills 或第八期 ponytail 里挑；想系统搭好自己项目的「总控台架构」（什么时候用 Skill、什么时候用 Subagent、怎么防上下文腐烂），先读 claude-code-best-practice 搭骨架最稳。</p>
+          <!--SLOT:mine-->
+        </div>
+      </details>
+      <details>
+        <summary>上榜原因 · 许可证与维护风险</summary>
+        <div class="inner">
+          <p><strong>上榜依据：</strong>GitHub Trending 月榜第 20（本月 +8,042，2027-01-01 抓取），总星数高达 77,402。几乎成为 Claude Code 与工程化 AI 编程圈的必读索引库。</p>
+          <div class="risk"><strong>风险：</strong>MIT 协议，纯文档与配置范本，无运行时依赖风险；唯一要注意的是别把任何个人密钥、真实域名凭据写进提交到 Git 的配置模板里。</div>
+        </div>
+      </details>
+    </div>
+<!--KIT-->
+  </article>
